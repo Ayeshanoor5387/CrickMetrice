@@ -1,0 +1,195 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 1993,348024,kraigg brathwaite,15,25,21,2,0,2,53.33333333,71.42,2,caught,2,West Indies,v Pakistan,Basseterre,20-May-11,,,,home,,
+Test # 1993,348024,kraigg brathwaite,0,10,5,0,0,0,-,0,2,bowled,4,West Indies,v Pakistan,Basseterre,20-May-11,,,,home,,
+Test # 2010,348024,kraigg brathwaite,33,175,135,2,0,2,24.24242424,24.44,2,caught,2,Bangladesh,v Bangladesh,Chattogram,21-Oct-11,,,,away,520.0,spin
+Test # 2010,348024,kraigg brathwaite,0,3,2,0,0,0,-,0,2,lbw,4,Bangladesh,v Bangladesh,Chattogram,21-Oct-11,,,,away,520.0,spin
+Test # 2012,348024,kraigg brathwaite,50,130,102,5,0,5,40,49.01,1,caught,1,Bangladesh,v Bangladesh,Mirpur,29-Oct-11,,,,away,480.0,spin
+Test # 2012,348024,kraigg brathwaite,0,1,2,0,0,0,-,0,1,run out,3,Bangladesh,v Bangladesh,Mirpur,29-Oct-11,,,,away,480.0,spin
+Test # 2015,348024,kraigg brathwaite,63,262,212,4,0,4,25.3968254,29.71,1,stumped,1,India,v India,Delhi,6-Nov-11,,,,away,640.0,spin
+Test # 2015,348024,kraigg brathwaite,2,38,41,0,0,0,0,4.87,1,lbw,3,India,v India,Delhi,6-Nov-11,,,,away,640.0,spin
+Test # 2017,348024,kraigg brathwaite,17,35,31,2,0,2,47.05882353,54.83,2,caught,2,India,v India,Eden Gardens,14-Nov-11,,,,away,,
+Test # 2017,348024,kraigg brathwaite,9,22,15,1,0,1,44.44444444,60,2,caught,3,India,v India,Eden Gardens,14-Nov-11,,,,away,,
+Test # 2019,348024,kraigg brathwaite,68,231,184,8,0,8,47.05882353,36.95,2,caught,1,India,v India,Wankhede,22-Nov-11,,,,away,487.0,spin
+Test # 2019,348024,kraigg brathwaite,35,147,115,2,0,2,22.85714286,30.43,2,caught,3,India,v India,Wankhede,22-Nov-11,,,,away,487.0,spin
+Test # 2040,348024,kraigg brathwaite,57,275,199,4,0,4,28.07017544,28.64,2,caught,1,West Indies,v Australia,Bridgetown,7-Apr-12,,,,home,514.0,spin
+Test # 2040,348024,kraigg brathwaite,0,13,7,0,0,0,-,0,2,caught,3,West Indies,v Australia,Bridgetown,7-Apr-12,,,,home,514.0,spin
+Test # 2041,348024,kraigg brathwaite,0,12,9,0,0,0,-,0,2,lbw,2,West Indies,v Australia,Port of Spain,15-Apr-12,,,,home,478.0,spin
+Test # 2041,348024,kraigg brathwaite,DNB,-,-,-,-,0,-,-,-,-,4,West Indies,v Australia,Port of Spain,15-Apr-12,,,,home,478.0,spin
+Test # 2042,348024,kraigg brathwaite,0,11,9,0,0,0,-,0,2,caught,2,West Indies,v Australia,Roseau,23-Apr-12,,,,home,345.0,spin
+Test # 2042,348024,kraigg brathwaite,14,65,49,1,0,1,28.57142857,28.57,2,lbw,4,West Indies,v Australia,Roseau,23-Apr-12,,,,home,345.0,spin
+Test # 2109,348024,kraigg brathwaite,45,133,105,6,0,6,53.33333333,42.85,1,caught,1,New Zealand,v New Zealand,Hamilton,19-Dec-13,,,,away,523.0,pace
+Test # 2109,348024,kraigg brathwaite,7,20,18,1,0,1,57.14285714,38.88,1,bowled,3,New Zealand,v New Zealand,Hamilton,19-Dec-13,,,,away,523.0,pace
+Test # 2125,348024,kraigg brathwaite,129,378,258,13,0,13,40.31007752,50,2,caught,2,West Indies,v New Zealand,Port of Spain,16-Jun-14,,,,home,478.0,spin
+Test # 2125,348024,kraigg brathwaite,14*,52,34,1,0,1,28.57142857,41.17,2,not out,4,West Indies,v New Zealand,Port of Spain,16-Jun-14,,,,home,478.0,spin
+Test # 2127,348024,kraigg brathwaite,68,144,116,10,0,10,58.82352941,58.62,2,caught,2,West Indies,v New Zealand,Bridgetown,26-Jun-14,,,,home,514.0,spin
+Test # 2127,348024,kraigg brathwaite,6,9,8,1,0,1,66.66666667,75,2,bowled,4,West Indies,v New Zealand,Bridgetown,26-Jun-14,,,,home,514.0,spin
+Test # 2138,348024,kraigg brathwaite,212,554,447,14,0,14,26.41509434,47.42,2,caught,1,West Indies,v Bangladesh,Kingstown,5-Sep-14,,,,home,,
+Test # 2138,348024,kraigg brathwaite,4*,9,6,1,0,1,100,66.66,2,not out,4,West Indies,v Bangladesh,Kingstown,5-Sep-14,,,,home,,
+Test # 2139,348024,kraigg brathwaite,63,214,150,5,0,5,31.74603175,42,1,caught,1,West Indies,v Bangladesh,Gros Islet,13-Sep-14,,,,home,339.0,spin
+Test # 2139,348024,kraigg brathwaite,45,139,112,3,1,4,40,40.17,1,caught,3,West Indies,v Bangladesh,Gros Islet,13-Sep-14,,,,home,339.0,spin
+Test # 2150,348024,kraigg brathwaite,34,109,61,5,0,5,58.82352941,55.73,1,caught,2,South Africa,v South Africa,Centurion,17-Dec-14,,,,away,506.0,pace
+Test # 2150,348024,kraigg brathwaite,20,87,54,3,0,3,60,37.03,1,caught,3,South Africa,v South Africa,Centurion,17-Dec-14,,,,away,506.0,pace
+Test # 2153,348024,kraigg brathwaite,106,287,186,12,0,12,45.28301887,56.98,1,caught,2,South Africa,v South Africa,Gqeberha,26-Dec-14,,,,away,456.0,pace
+Test # 2154,348024,kraigg brathwaite,7,58,35,1,0,1,57.14285714,20,1,caught,1,South Africa,v South Africa,Cape Town,2-Jan-15,,,,away,565.0,pace
+Test # 2154,348024,kraigg brathwaite,16,64,45,1,0,1,25,35.55,1,bowled,3,South Africa,v South Africa,Cape Town,2-Jan-15,,,,away,565.0,pace
+Test # 2157,348024,kraigg brathwaite,39,157,102,4,0,4,41.02564103,38.23,1,caught,2,West Indies,v England,North Sound,13-Apr-15,,,,home,490.0,spin
+Test # 2157,348024,kraigg brathwaite,5,8,6,0,0,0,0,83.33,1,caught,4,West Indies,v England,North Sound,13-Apr-15,,,,home,490.0,spin
+Test # 2158,348024,kraigg brathwaite,1,8,11,0,0,0,0,9.09,1,bowled,1,West Indies,v England,St George's,21-Apr-15,,,,home,380.0,spin
+Test # 2158,348024,kraigg brathwaite,116,321,252,14,0,14,48.27586207,46.03,1,caught,3,West Indies,v England,St George's,21-Apr-15,,,,home,380.0,spin
+Test # 2160,348024,kraigg brathwaite,0,1,2,0,0,0,-,0,1,caught,2,West Indies,v England,Bridgetown,1-May-15,,,,home,514.0,spin
+Test # 2160,348024,kraigg brathwaite,25,59,36,3,0,3,48,69.44,1,caught,4,West Indies,v England,Bridgetown,1-May-15,,,,home,514.0,spin
+Test # 2164,348024,kraigg brathwaite,10,27,22,0,0,0,0,45.45,1,caught,1,West Indies,v Australia,Roseau,3-Jun-15,,,,home,345.0,spin
+Test # 2164,348024,kraigg brathwaite,15,25,17,1,0,1,26.66666667,88.23,1,bowled,3,West Indies,v Australia,Roseau,3-Jun-15,,,,home,345.0,spin
+Test # 2166,348024,kraigg brathwaite,4,33,27,1,0,1,100,14.81,1,bowled,2,West Indies,v Australia,Kingston,11-Jun-15,,,,home,382.0,spin
+Test # 2166,348024,kraigg brathwaite,0,2,3,0,0,0,-,0,1,bowled,4,West Indies,v Australia,Kingston,11-Jun-15,,,,home,382.0,spin
+Test # 2181,348024,kraigg brathwaite,19,37,24,4,0,4,84.21052632,79.16,1,lbw,2,Sri Lanka,v Sri Lanka,Galle,14-Oct-15,,,,away,518.0,spin
+Test # 2181,348024,kraigg brathwaite,34,87,75,3,0,3,35.29411765,45.33,1,lbw,3,Sri Lanka,v Sri Lanka,Galle,14-Oct-15,,,,away,518.0,spin
+Test # 2182,348024,kraigg brathwaite,47,163,101,3,0,3,25.53191489,46.53,1,caught,2,Sri Lanka,v Sri Lanka,Colombo (PSS),22-Oct-15,,,,away,,
+Test # 2182,348024,kraigg brathwaite,3,38,26,0,0,0,0,11.53,1,lbw,4,Sri Lanka,v Sri Lanka,Colombo (PSS),22-Oct-15,,,,away,,
+Test # 2193,348024,kraigg brathwaite,2,35,26,0,0,0,0,7.69,1,lbw,2,Austrailia,v Australia,Hobart,10-Dec-15,,,,away,385.0,pace
+Test # 2193,348024,kraigg brathwaite,94,165,122,13,1,14,61.70212766,77.04,1,bowled,3,Austrailia,v Australia,Hobart,10-Dec-15,,,,away,385.0,pace
+Test # 2195,348024,kraigg brathwaite,17,58,48,0,0,0,0,35.41,1,caught,2,Austrailia,v Australia,Melbourne,26-Dec-15,,,,away,260.0,pace
+Test # 2195,348024,kraigg brathwaite,31,46,34,2,0,2,25.80645161,91.17,1,caught,4,Austrailia,v Australia,Melbourne,26-Dec-15,,,,away,260.0,pace
+Test # 2198,348024,kraigg brathwaite,85,225,174,10,0,10,47.05882353,48.85,1,caught,1,Austrailia,v Australia,Sydney,3-Jan-16,,,,away,622.0,pace
+Test # 2207,348024,kraigg brathwaite,74,291,218,7,0,7,37.83783784,33.94,1,caught,2,West Indies,v India,North Sound,21-Jul-16,,,,home,490.0,spin
+Test # 2207,348024,kraigg brathwaite,2,6,5,0,0,0,0,40,1,lbw,3,West Indies,v India,North Sound,21-Jul-16,,,,home,490.0,spin
+Test # 2211,348024,kraigg brathwaite,1,15,6,0,0,0,0,16.66,1,caught,1,West Indies,v India,Kingston,30-Jul-16,,,,home,382.0,spin
+Test # 2211,348024,kraigg brathwaite,23,63,45,3,0,3,52.17391304,51.11,1,caught,3,West Indies,v India,Kingston,30-Jul-16,,,,home,382.0,spin
+Test # 2215,348024,kraigg brathwaite,64,242,163,6,0,6,37.5,39.26,1,caught,2,West Indies,v India,Gros Islet,9-Aug-16,,,,home,339.0,spin
+Test # 2215,348024,kraigg brathwaite,4,20,20,0,0,0,0,20,1,lbw,4,West Indies,v India,Gros Islet,9-Aug-16,,,,home,339.0,spin
+Test # 2218,348024,kraigg brathwaite,32*,102,78,5,0,5,62.5,41.02,1,not out,1,West Indies,v India,Port of Spain,18-Aug-16,,,,home,478.0,spin
+Test # 2224,348024,kraigg brathwaite,32,99,77,4,0,4,50,41.55,1,bowled,2,UAE,v Pakistan,Dubai (DICS),13-Oct-16,,,,away,,
+Test # 2224,348024,kraigg brathwaite,6,36,30,0,0,0,0,20,1,bowled,4,UAE,v Pakistan,Dubai (DICS),13-Oct-16,,,,away,,
+Test # 2226,348024,kraigg brathwaite,21,137,82,1,0,1,19.04761905,25.6,3,run out,2,UAE,v Pakistan,Abu Dhabi,21-Oct-16,,,,away,,
+Test # 2226,348024,kraigg brathwaite,67,179,133,6,1,7,44.7761194,50.37,1,lbw,4,UAE,v Pakistan,Abu Dhabi,21-Oct-16,,,,away,,
+Test # 2229,348024,kraigg brathwaite,142*,495,318,11,0,11,30.98591549,44.65,1,not out,2,UAE,v Pakistan,Sharjah,30-Oct-16,,,,away,,
+Test # 2229,348024,kraigg brathwaite,60*,201,109,6,0,6,40,55.04,1,not out,4,UAE,v Pakistan,Sharjah,30-Oct-16,,,,away,,
+Test # 2259,348024,kraigg brathwaite,0,7,5,0,0,0,-,0,1,caught,1,West Indies,v Pakistan,Kingston,21-Apr-17,,,,home,382.0,spin
+Test # 2259,348024,kraigg brathwaite,14,47,28,1,0,1,28.57142857,50,1,bowled,3,West Indies,v Pakistan,Kingston,21-Apr-17,,,,home,382.0,spin
+Test # 2260,348024,kraigg brathwaite,9,23,18,1,0,1,44.44444444,50,1,caught,1,West Indies,v Pakistan,Bridgetown,30-Apr-17,,,,home,514.0,spin
+Test # 2260,348024,kraigg brathwaite,43,143,111,4,0,4,37.20930233,38.73,1,caught,3,West Indies,v Pakistan,Bridgetown,30-Apr-17,,,,home,514.0,spin
+Test # 2261,348024,kraigg brathwaite,29,190,123,1,0,1,13.79310345,23.57,1,caught,2,West Indies,v Pakistan,Roseau,10-May-17,,,,home,345.0,spin
+Test # 2261,348024,kraigg brathwaite,6,44,34,0,0,0,0,17.64,1,caught,4,West Indies,v Pakistan,Roseau,10-May-17,,,,home,345.0,spin
+Test # 2270,348024,kraigg brathwaite,0,11,8,0,0,0,-,0,1,caught,2,England,v England,Birmingham,17-Aug-17,,,,away,586.0,pace
+Test # 2270,348024,kraigg brathwaite,40,111,76,7,0,7,70,52.63,1,lbw,3,England,v England,Birmingham,17-Aug-17,,,,away,586.0,pace
+Test # 2271,348024,kraigg brathwaite,134,376,249,17,2,19,59.70149254,53.81,1,bowled,2,England,v England,Leeds,25-Aug-17,,,,away,646.0,pace
+Test # 2271,348024,kraigg brathwaite,95,260,180,12,0,12,50.52631579,52.77,1,caught,4,England,v England,Leeds,25-Aug-17,,,,away,646.0,pace
+Test # 2274,348024,kraigg brathwaite,10,44,36,0,0,0,0,27.77,1,caught,1,England,v England,Lord's,7-Sep-17,,,,away,495.0,pace
+Test # 2274,348024,kraigg brathwaite,4,14,11,1,0,1,100,36.36,1,bowled,3,England,v England,Lord's,7-Sep-17,,,,away,495.0,pace
+Test # 2279,348024,kraigg brathwaite,3,38,22,0,0,0,0,13.63,1,caught,1,Zimbabwe,v Zimbabwe,Bulawayo,21-Oct-17,,,,away,456.0,spin
+Test # 2279,348024,kraigg brathwaite,86,278,229,4,1,5,25.58139535,37.55,1,lbw,3,Zimbabwe,v Zimbabwe,Bulawayo,21-Oct-17,,,,away,456.0,spin
+Test # 2280,348024,kraigg brathwaite,32,170,160,2,0,2,25,20,1,caught,2,Zimbabwe,v Zimbabwe,Bulawayo,29-Oct-17,,,,away,456.0,spin
+Test # 2284,348024,kraigg brathwaite,24,90,70,0,1,1,25,34.28,1,caught,1,New Zealand,v New Zealand,Wellington,1-Dec-17,,,,away,533.0,pace
+Test # 2284,348024,kraigg brathwaite,91,317,221,8,1,9,41.75824176,41.17,1,lbw,3,New Zealand,v New Zealand,Wellington,1-Dec-17,,,,away,533.0,pace
+Test # 2287,348024,kraigg brathwaite,66,174,116,9,1,10,63.63636364,56.89,1,caught,2,New Zealand,v New Zealand,Hamilton,9-Dec-17,,,,away,523.0,pace
+Test # 2287,348024,kraigg brathwaite,20,58,37,2,0,2,40,54.05,1,caught,4,New Zealand,v New Zealand,Hamilton,9-Dec-17,,,,away,523.0,pace
+Test # 2306,348024,kraigg brathwaite,3,13,13,0,0,0,0,23.07,1,caught,1,West Indies,v Sri Lanka,Port of Spain,6-Jun-18,,,,home,478.0,spin
+Test # 2306,348024,kraigg brathwaite,16,79,56,1,0,1,25,28.57,1,caught,3,West Indies,v Sri Lanka,Port of Spain,6-Jun-18,,,,home,478.0,spin
+Test # 2308,348024,kraigg brathwaite,22,-,79,2,0,2,36.36363636,27.84,1,caught,2,West Indies,v Sri Lanka,Gros Islet,14-Jun-18,,,,home,339.0,spin
+Test # 2308,348024,kraigg brathwaite,59*,-,172,6,0,6,40.6779661,34.3,1,not out,4,West Indies,v Sri Lanka,Gros Islet,14-Jun-18,,,,home,339.0,spin
+Test # 2309,348024,kraigg brathwaite,2,-,14,0,0,0,0,14.28,1,caught,1,West Indies,v Sri Lanka,Bridgetown,23-Jun-18,,,,home,514.0,spin
+Test # 2309,348024,kraigg brathwaite,2,-,9,0,0,0,0,22.22,1,caught,3,West Indies,v Sri Lanka,Bridgetown,23-Jun-18,,,,home,514.0,spin
+Test # 2310,348024,kraigg brathwaite,121,-,291,11,0,11,36.36363636,41.58,1,caught,2,West Indies,v Bangladesh,North Sound,4-Jul-18,,,,home,490.0,spin
+Test # 2312,348024,kraigg brathwaite,110,-,279,9,0,9,32.72727273,39.42,1,caught,1,West Indies,v Bangladesh,Kingston,12-Jul-18,,,,home,382.0,spin
+Test # 2312,348024,kraigg brathwaite,8,-,26,0,0,0,0,30.76,1,bowled,3,West Indies,v Bangladesh,Kingston,12-Jul-18,,,,home,382.0,spin
+Test # 2319,348024,kraigg brathwaite,2,11,10,0,0,0,0,20,1,bowled,2,India,v India,Rajkot,4-Oct-18,,,,away,658.0,spin
+Test # 2319,348024,kraigg brathwaite,10,31,30,2,0,2,80,33.33,1,caught,3,India,v India,Rajkot,4-Oct-18,,,,away,658.0,spin
+Test # 2321,348024,kraigg brathwaite,14,85,68,2,0,2,57.14285714,20.58,1,lbw,1,India,v India,Hyderabad,12-Oct-18,,,,away,652.0,spin
+Test # 2321,348024,kraigg brathwaite,0,2,2,0,0,0,-,0,1,caught,3,India,v India,Hyderabad,12-Oct-18,,,,away,652.0,spin
+Test # 2328,348024,kraigg brathwaite,13,54,47,2,0,2,61.53846154,27.65,1,caught,2,Bangladesh,v Bangladesh,Chattogram,22-Nov-18,,,,away,520.0,spin
+Test # 2328,348024,kraigg brathwaite,8,20,23,0,0,0,0,34.78,1,lbw,4,Bangladesh,v Bangladesh,Chattogram,22-Nov-18,,,,away,520.0,spin
+Test # 2331,348024,kraigg brathwaite,0,-,6,0,0,0,-,0,1,bowled,2,Bangladesh,v Bangladesh,Mirpur,30-Nov-18,,,,away,480.0,spin
+Test # 2331,348024,kraigg brathwaite,1,-,4,0,0,0,0,25,1,lbw,3,Bangladesh,v Bangladesh,Mirpur,30-Nov-18,,,,away,480.0,spin
+Test # 2342,348024,kraigg brathwaite,40,182,130,3,1,4,45,30.76,1,caught,1,West Indies,v England,Bridgetown,23-Jan-19,,,,home,514.0,spin
+Test # 2342,348024,kraigg brathwaite,24,66,49,3,0,3,50,48.97,1,lbw,3,West Indies,v England,Bridgetown,23-Jan-19,,,,home,514.0,spin
+Test # 2344,348024,kraigg brathwaite,49,225,156,3,0,3,24.48979592,31.41,1,caught,2,West Indies,v England,North Sound,31-Jan-19,,,,home,490.0,spin
+Test # 2344,348024,kraigg brathwaite,5*,9,7,1,0,1,80,71.42,1,not out,4,West Indies,v England,North Sound,31-Jan-19,,,,home,490.0,spin
+Test # 2346,348024,kraigg brathwaite,12,86,50,1,0,1,33.33333333,24,1,caught,2,West Indies,v England,Gros Islet,9-Feb-19,,,,home,339.0,spin
+Test # 2346,348024,kraigg brathwaite,8,14,6,1,0,1,50,133.33,1,caught,4,West Indies,v England,Gros Islet,9-Feb-19,,,,home,339.0,spin
+Test # 2358,348024,kraigg brathwaite,14,-,51,1,0,1,28.57142857,27.45,1,caught,2,West Indies,v India,North Sound,22-Aug-19,,,,home,490.0,spin
+Test # 2358,348024,kraigg brathwaite,1,-,4,0,0,0,0,25,1,caught,4,West Indies,v India,North Sound,22-Aug-19,,,,home,490.0,spin
+Test # 2359,348024,kraigg brathwaite,10,75,38,1,0,1,40,26.31,1,caught,2,West Indies,v India,Kingston,30-Aug-19,,,,home,382.0,spin
+Test # 2359,348024,kraigg brathwaite,3,14,7,0,0,0,0,42.85,2,caught,4,West Indies,v India,Kingston,30-Aug-19,,,,home,382.0,spin
+Test # 2370,348024,kraigg brathwaite,11,35,32,2,0,2,72.72727273,34.37,1,lbw,2,India,v Afghanistan,Lucknow,27-Nov-19,,,,away,,
+Test # 2370,348024,kraigg brathwaite,8,15,16,2,0,2,100,50,1,caught,4,India,v Afghanistan,Lucknow,27-Nov-19,,,,away,,
+Test # 2388,348024,kraigg brathwaite,65,184,125,6,0,6,36.92307692,52,1,lbw,2,England,v England,Southampton,8-Jul-20,stokes,right_arm_medium_fast,522.0,away,559.0,pace
+Test # 2388,348024,kraigg brathwaite,4,27,18,0,0,0,0,22.22,1,bowled,4,England,v England,Southampton,8-Jul-20,archer,right_arm_fast,513.0,away,559.0,pace
+Test # 2389,348024,kraigg brathwaite,75,283,165,8,0,8,42.66666667,45.45,1,caught,2,England,v England,Manchester,16-Jul-20,stokes,right_arm_medium_fast,756.0,away,531.0,pace
+Test # 2389,348024,kraigg brathwaite,12,35,23,1,0,1,33.33333333,52.17,1,lbw,4,England,v England,Manchester,16-Jul-20,woakes,right_arm_medium_fast,327.0,away,531.0,pace
+Test # 2390,348024,kraigg brathwaite,1,9,10,0,0,0,0,10,1,caught,2,England,v England,Manchester,24-Jul-20,broad,right_arm_fast,566.0,away,531.0,pace
+Test # 2390,348024,kraigg brathwaite,19,61,44,3,0,3,63.15789474,43.18,1,lbw,4,England,v England,Manchester,24-Jul-20,broad,right_arm_fast,355.0,away,531.0,pace
+Test # 2394,348024,kraigg brathwaite,21,131,92,1,0,1,19.04761905,22.82,1,caught,2,New Zealand,v New Zealand,Hamilton,3-Dec-20,boult,left_arm_medium_fast,657.0,away,523.0,pace
+Test # 2394,348024,kraigg brathwaite,10,40,23,1,0,1,40,43.47,1,caught,3,New Zealand,v New Zealand,Hamilton,3-Dec-20,southee,right_arm_medium_fast,247.0,away,523.0,pace
+Test # 2395,348024,kraigg brathwaite,0,9,8,0,0,0,-,0,1,caught,2,New Zealand,v New Zealand,Wellington,11-Dec-20,southee,right_arm_medium_fast,591.0,away,533.0,pace
+Test # 2395,348024,kraigg brathwaite,24,48,42,3,0,3,50,57.14,1,caught,3,New Zealand,v New Zealand,Wellington,11-Dec-20,boult,left_arm_medium_fast,317.0,away,533.0,pace
+Test # 2407,348024,kraigg brathwaite,76,173,111,12,0,12,63.15789474,68.46,1,bowled,2,Bangladesh,v Bangladesh,Chattogram,3-Feb-21,nayeem hasan,right_arm_off,259.0,away,520.0,spin
+Test # 2407,348024,kraigg brathwaite,20,73,53,2,0,2,40,37.73,1,caught,4,Bangladesh,v Bangladesh,Chattogram,3-Feb-21,mehidy hasan miraz,right_arm_off,618.0,away,520.0,spin
+Test # 2410,348024,kraigg brathwaite,47,170,122,4,0,4,34.04255319,38.52,1,caught,1,Bangladesh,v Bangladesh,Mirpur,11-Feb-21,mehidy hasan miraz,right_arm_off,705.0,away,480.0,spin
+Test # 2410,348024,kraigg brathwaite,6,14,13,1,0,1,66.66666667,46.15,1,caught,3,Bangladesh,v Bangladesh,Mirpur,11-Feb-21,nayeem hasan,right_arm_off,330.0,away,480.0,spin
+Test # 2416,348024,kraigg brathwaite,3,73,43,0,0,0,0,6.97,1,caught,2,West Indies,v Sri Lanka,North Sound,21-Mar-21,cornwall,right_arm_off,271.0,home,490.0,spin
+Test # 2416,348024,kraigg brathwaite,23,185,124,0,0,0,0,18.54,1,bowled,4,West Indies,v Sri Lanka,North Sound,21-Mar-21,embuldeniya,left_arm_orthodox,712.0,home,490.0,spin
+Test # 2417,348024,kraigg brathwaite,126,514,311,13,0,13,41.26984127,40.51,1,bowled,1,West Indies,v Sri Lanka,North Sound,29-Mar-21,chameera,right_arm_fast,612.0,home,490.0,spin
+Test # 2417,348024,kraigg brathwaite,85,299,196,4,0,4,18.82352941,43.36,1,bowled,3,West Indies,v Sri Lanka,North Sound,29-Mar-21,chameera,right_arm_fast,473.0,home,490.0,spin
+Test # 2424,348024,kraigg brathwaite,15,58,45,2,0,2,53.33333333,33.33,1,bowled,1,West Indies,v South Africa,Gros Islet,10-Jun-21,nortje,right_arm_fast,419.0,home,339.0,spin
+Test # 2424,348024,kraigg brathwaite,7,21,13,1,0,1,57.14285714,53.84,1,lbw,3,West Indies,v South Africa,Gros Islet,10-Jun-21,rabada,right_arm_fast,162.0,home,339.0,spin
+Test # 2426,348024,kraigg brathwaite,0,3,1,0,0,0,-,0,1,caught,2,West Indies,v South Africa,Gros Islet,18-Jun-21,rabada,right_arm_fast,447.0,home,339.0,spin
+Test # 2426,348024,kraigg brathwaite,6,37,17,0,0,0,0,35.29,1,caught,4,West Indies,v South Africa,Gros Islet,18-Jun-21,rabada,right_arm_fast,165.0,home,339.0,spin
+Test # 2430,348024,kraigg brathwaite,97,361,221,12,0,12,49.48453608,43.89,1,run out,2,West Indies,v Pakistan,Kingston,12-Aug-21,hasan ali,right_arm_medium_fast,470.0,home,382.0,spin
+Test # 2430,348024,kraigg brathwaite,2,31,17,0,0,0,0,11.76,1,caught,4,West Indies,v Pakistan,Kingston,12-Aug-21,shaheen shah afridi,left_arm_fast,371.0,home,382.0,spin
+Test # 2431,348024,kraigg brathwaite,4,28,17,0,0,0,0,23.52,1,bowled,2,West Indies,v Pakistan,Kingston,20-Aug-21,shaheen shah afridi,left_arm_fast,452.0,home,382.0,spin
+Test # 2431,348024,kraigg brathwaite,39,250,147,5,0,5,51.28205128,26.53,1,caught,4,West Indies,v Pakistan,Kingston,20-Aug-21,nauman ali,left_arm_orthodox,219.0,home,382.0,spin
+Test # 2434,348024,kraigg brathwaite,41,128,115,7,0,7,68.29268293,35.65,1,caught,2,Sri Lanka,v Sri Lanka,Galle,21-Nov-21,mendis,right_arm_off,616.0,away,518.0,spin
+Test # 2434,348024,kraigg brathwaite,0,13,14,0,0,0,-,0,1,lbw,4,Sri Lanka,v Sri Lanka,Galle,21-Nov-21,mendis,right_arm_off,160.0,away,518.0,spin
+Test # 2437,348024,kraigg brathwaite,72,269,185,9,0,9,50,38.91,1,bowled,2,Sri Lanka,v Sri Lanka,Galle,29-Nov-21,embuldeniya,left_arm_orthodox,457.0,away,518.0,spin
+Test # 2437,348024,kraigg brathwaite,6,25,21,1,0,1,66.66666667,28.57,1,lbw,4,Sri Lanka,v Sri Lanka,Galle,29-Nov-21,mendis,right_arm_off,477.0,away,518.0,spin
+Test # 2454,348024,kraigg brathwaite,55,108,70,7,1,8,61.81818182,78.57,1,caught,2,West Indies,v England,North Sound,8-Mar-22,wood,right_arm_fast,686.0,home,490.0,spin
+Test # 2454,348024,kraigg brathwaite,33,100,82,3,0,3,36.36363636,40.24,1,lbw,4,West Indies,v England,North Sound,8-Mar-22,stokes,right_arm_medium_fast,496.0,home,490.0,spin
+Test # 2457,348024,kraigg brathwaite,160,710,489,17,0,17,42.5,32.71,1,bowled,2,West Indies,v England,Bridgetown,16-Mar-22,leach,left_arm_orthodox,918.0,home,514.0,spin
+Test # 2457,348024,kraigg brathwaite,56*,245,184,4,0,4,28.57142857,30.43,1,not out,4,West Indies,v England,Bridgetown,16-Mar-22,,,320.0,home,514.0,spin
+Test # 2459,348024,kraigg brathwaite,17,74,56,1,0,1,23.52941176,30.35,1,lbw,2,West Indies,v England,St George's,24-Mar-22,stokes,right_arm_medium_fast,501.0,home,380.0,spin
+Test # 2459,348024,kraigg brathwaite,20*,22,21,3,0,3,60,95.23,1,not out,4,West Indies,v England,St George's,24-Mar-22,,,148.0,home,380.0,spin
+Test # 2466,348024,kraigg brathwaite,94,400,268,9,0,9,38.29787234,35.07,1,lbw,2,West Indies,v Bangladesh,North Sound,16-Jun-22,khaled ahmed,right_arm_medium_fast,368.0,home,490.0,spin
+Test # 2466,348024,kraigg brathwaite,1,8,2,0,0,0,0,50,1,caught,4,West Indies,v Bangladesh,North Sound,16-Jun-22,khaled ahmed,right_arm_medium_fast,333.0,home,490.0,spin
+Test # 2468,348024,kraigg brathwaite,51,174,107,7,0,7,54.90196078,47.66,1,bowled,2,West Indies,v Bangladesh,Gros Islet,24-Jun-22,mehidy hasan miraz,right_arm_off,642.0,home,339.0,spin
+Test # 2468,348024,kraigg brathwaite,4*,13,6,0,0,0,0,66.66,1,not out,4,West Indies,v Bangladesh,Gros Islet,24-Jun-22,not out,,199.0,home,339.0,spin
+Test # 2477,348024,kraigg brathwaite,64,252,166,5,1,6,40.625,38.55,1,bowled,2,Austrailia,v Australia,Perth,30-Nov-22,cummins,right_arm_fast,881.0,away,698.0,pace
+Test # 2477,348024,kraigg brathwaite,110,311,188,13,0,13,47.27272727,58.51,1,bowled,4,Austrailia,v Australia,Perth,30-Nov-22,lyon,right_arm_off,515.0,away,698.0,pace
+Test # 2479,348024,kraigg brathwaite,19,62,48,2,0,2,42.10526316,39.58,1,caught,2,Austrailia,v Australia,Adelaide,8-Dec-22,neser,right_arm_medium_fast,725.0,away,491.0,pace
+Test # 2479,348024,kraigg brathwaite,3,25,13,0,0,0,0,23.07,1,caught,4,Austrailia,v Australia,Adelaide,8-Dec-22,boland,right_arm_medium_fast,276.0,away,491.0,pace
+Test # 2489,348024,kraigg brathwaite,182,488,312,18,0,18,39.56043956,58.33,1,lbw,1,Zimbabwe,v Zimbabwe,Bulawayo,4-Feb-23,masakadza,right_arm_medium_fast,826.0,away,456.0,spin
+Test # 2489,348024,kraigg brathwaite,25,101,77,3,0,3,48,32.46,1,lbw,3,Zimbabwe,v Zimbabwe,Bulawayo,4-Feb-23,masakadza,right_arm_medium_fast,337.0,away,456.0,spin
+Test # 2491,348024,kraigg brathwaite,7,28,27,1,0,1,57.14285714,25.92,1,lbw,2,Zimbabwe,v Zimbabwe,Bulawayo,12-Feb-23,masakadza,right_arm_medium_fast,407.0,away,456.0,spin
+Test # 2495,348024,kraigg brathwaite,11,28,25,1,0,1,36.36363636,44,1,bowled,2,South Africa,v South Africa,Centurion,28-Feb-23,rabada,right_arm_fast,554.0,away,506.0,pace
+Test # 2495,348024,kraigg brathwaite,0,4,3,0,0,0,-,0,1,caught,4,South Africa,v South Africa,Centurion,28-Feb-23,rabada,right_arm_fast,275.0,away,506.0,pace
+Test # 2497,348024,kraigg brathwaite,17,45,42,3,0,3,70.58823529,40.47,1,caught,2,South Africa,v South Africa,Johannesburg,8-Mar-23,rabada,right_arm_fast,571.0,away,473.0,pace
+Test # 2497,348024,kraigg brathwaite,18,36,38,3,0,3,66.66666667,47.36,1,lbw,4,South Africa,v South Africa,Johannesburg,8-Mar-23,rabada,right_arm_fast,427.0,away,473.0,pace
+Test # 2510,348024,kraigg brathwaite,20,70,46,3,0,3,60,43.47,1,caught,1,West Indies,v India,Roseau,12-Jul-23,ashwin,right_arm_off,571.0,home,345.0,spin
+Test # 2510,348024,kraigg brathwaite,7,60,47,0,0,0,0,14.89,1,caught,3,West Indies,v India,Roseau,12-Jul-23,ashwin,right_arm_off,120.0,home,345.0,spin
+Test # 2513,348024,kraigg brathwaite,75,303,235,5,1,6,34.66666667,31.91,1,bowled,2,West Indies,v India,Port of Spain,20-Jul-23,ashwin,right_arm_off,693.0,home,478.0,spin
+Test # 2513,348024,kraigg brathwaite,28,78,52,5,0,5,71.42857143,53.84,1,caught,4,West Indies,v India,Port of Spain,20-Jul-23,ashwin,right_arm_off,257.0,home,478.0,spin
+Test # 2523,348024,kraigg brathwaite,13,62,45,2,0,2,61.53846154,28.88,1,bowled,1,Austrailia,v Australia,Adelaide,17-Jan-24,cummins,right_arm_fast,471.0,away,491.0,pace
+Test # 2523,348024,kraigg brathwaite,1,16,11,0,0,0,0,9.09,1,caught,3,Austrailia,v Australia,Adelaide,17-Jan-24,hazlewood,right_arm_medium_fast,146.0,away,491.0,pace
+Test # 2524,348024,kraigg brathwaite,4,34,25,0,0,0,0,16,1,caught,1,Austrailia,v Australia,Brisbane,25-Jan-24,hazlewood,right_arm_medium_fast,600.0,away,472.0,pace
+Test # 2524,348024,kraigg brathwaite,16,92,54,2,0,2,50,29.62,1,caught,3,Austrailia,v Australia,Brisbane,25-Jan-24,green,right_arm_medium_fast,400.0,away,472.0,pace
+Test # 2538,348024,kraigg brathwaite,6,44,33,0,0,0,0,18.18,1,bowled,1,England,v England,Lord's,10-Jul-24,atkinson,right_arm_medium_fast,492.0,away,495.0,pace
+Test # 2538,348024,kraigg brathwaite,4,33,26,1,0,1,100,15.38,1,bowled,3,England,v England,Lord's,10-Jul-24,anderson,right_arm_medium_fast,136.0,away,495.0,pace
+Test # 2539,348024,kraigg brathwaite,48,94,72,8,0,8,66.66666667,66.66,1,caught,2,England,v England,Nottingham,18-Jul-24,atkinson,right_arm_medium_fast,873.0,away,568.0,pace
+Test # 2539,348024,kraigg brathwaite,47,75,48,8,0,8,68.08510638,97.91,1,caught,4,England,v England,Nottingham,18-Jul-24,woakes,right_arm_medium_fast,568.0,away,568.0,pace
+Test # 2541,348024,kraigg brathwaite,61,130,86,8,0,8,52.45901639,70.93,1,caught,1,England,v England,Birmingham,26-Jul-24,wood,right_arm_fast,658.0,away,586.0,pace
+Test # 2541,348024,kraigg brathwaite,0,3,6,0,0,0,-,0,1,bowled,3,England,v England,Birmingham,26-Jul-24,woakes,right_arm_medium_fast,262.0,away,586.0,pace
+Test # 2542,348024,kraigg brathwaite,35,337,131,2,1,3,40,26.71,1,run out,2,West Indies,v South Africa,Port of Spain,7-Aug-24,mulder,right_arm_medium_fast,590.0,home,478.0,spin
+Test # 2542,348024,kraigg brathwaite,0,1,3,0,0,0,-,0,1,caught,4,West Indies,v South Africa,Port of Spain,7-Aug-24,maharaj,left_arm_orthodox,374.0,home,478.0,spin
+Test # 2543,348024,kraigg brathwaite,3,32,19,0,0,0,0,15.78,1,bowled,2,West Indies,v South Africa,Providence,15-Aug-24,mulder,right_arm_medium_fast,304.0,home,386.0,spin
+Test # 2543,348024,kraigg brathwaite,25,117,55,3,0,3,48,45.45,1,lbw,4,West Indies,v South Africa,Providence,15-Aug-24,mulder,right_arm_medium_fast,468.0,home,386.0,spin
+Test # 2562,348024,kraigg brathwaite,4,70,38,0,0,0,0,10.52,1,lbw,1,West Indies,v Bangladesh,North Sound,22-Nov-24,taskin ahmed,right_arm_fast,719.0,home,490.0,spin
+Test # 2562,348024,kraigg brathwaite,23,58,35,1,0,1,17.39130435,65.71,1,caught,3,West Indies,v Bangladesh,North Sound,22-Nov-24,shoriful islam,left_arm_medium_fast,284.0,home,490.0,spin
+Test # 2565,348024,kraigg brathwaite,39,187,129,3,0,3,30.76923077,30.23,1,caught,2,West Indies,v Bangladesh,Kingston,30-Nov-24,nahid rana,right_arm_fast,310.0,home,382.0,spin
+Test # 2565,348024,kraigg brathwaite,43,119,63,2,1,3,32.55813953,68.25,1,caught,4,West Indies,v Bangladesh,Kingston,30-Nov-24,taijul islam,left_arm_orthodox,471.0,home,382.0,spin
+Test # 2577,348024,kraigg brathwaite,11,21,17,1,0,1,36.36363636,64.7,1,bowled,2,Pakistan,v Pakistan,Multan,17-Jan-25,sajid khan,right_arm_off,367.0,away,504.0,spin
+Test # 2577,348024,kraigg brathwaite,12,15,13,2,0,2,66.66666667,92.3,1,caught,4,Pakistan,v Pakistan,Multan,17-Jan-25,sajid khan,right_arm_off,280.0,away,504.0,spin
+Test # 2578,348024,kraigg brathwaite,9,43,19,1,0,1,44.44444444,47.36,1,lbw,1,Pakistan,v Pakistan,Multan,25-Jan-25,noman ali,left_arm_orthodox,317.0,away,504.0,spin
+Test # 2578,348024,kraigg brathwaite,52,97,74,4,2,6,53.84615385,70.27,1,stumped,3,Pakistan,v Pakistan,Multan,25-Jan-25,noman ali,left_arm_orthodox,377.0,away,504.0,spin
+Test # 2589,348024,kraigg brathwaite,4,21,15,0,0,0,0,26.66,1,caught,2,West Indies,v Australia,Bridgetown,25-Jun-25,starc,left_arm_fast,370.0,home,514.0,spin
+Test # 2589,348024,kraigg brathwaite,4,5,6,0,0,0,0,66.66,1,caught,4,West Indies,v Australia,Bridgetown,25-Jun-25,starc,left_arm_fast,451.0,home,514.0,spin
+Test # 2592,348024,kraigg brathwaite,0,8,8,0,0,0,-,0,1,caught,2,West Indies,v Australia,St George's,3-Jul-25,hazlewood,right_arm_medium_fast,539.0,home,380.0,spin
+Test # 2592,348024,kraigg brathwaite,7,51,26,0,0,0,0,26.92,1,caught,4,West Indies,v Australia,St George's,3-Jul-25,webster,right_arm_medium_fast,386.0,home,380.0,spin

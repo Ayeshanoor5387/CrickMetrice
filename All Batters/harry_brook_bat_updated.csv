@@ -1,0 +1,56 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2476,911707,harry brook,12,29,20,2,0,2,66.66666666666666,60,5,caught,2,England,v South Africa,The Oval,8-Sep-22,marco jansen,left_arm_fast,276,home,523,pace
+Test # 2476,911707,harry brook,DNB,-,-,-,-,0,-,-,-,-,4,England,v South Africa,The Oval,8-Sep-22,,,299,home,523,pace
+Test # 2478,911707,harry brook,153,172,116,19,5,24,69.28104575163398,131.89,5,caught,1,Pakistan,v Pakistan,Rawalpindi,1-Dec-22,naseem shah,right_arm_fast,1236,away,545,spin
+Test # 2478,911707,harry brook,87,96,65,11,3,14,71.26436781609196,133.84,5,bowled,3,Pakistan,v Pakistan,Rawalpindi,1-Dec-22,naseem shah,right_arm_fast,532,away,545,spin
+Test # 2480,911707,harry brook,9,24,21,1,0,1,44.44444444444444,42.85,5,caught,1,Pakistan,v Pakistan,Multan,9-Dec-22,abrar ahmed,right_arm_leg,483,away,504,spin
+Test # 2480,911707,harry brook,108,172,149,14,1,15,57.407407407407405,72.48,5,caught,3,Pakistan,v Pakistan,Multan,9-Dec-22,zahid mahmood,right_arm_leg,603,away,504,spin
+Test # 2483,911707,harry brook,111,210,150,8,3,11,45.04504504504504,74,5,lbw,2,Pakistan,v Pakistan,Karachi,17-Dec-22,mohammad wasim,right_arm_medium_fast,658,away,657,spin
+Test # 2483,911707,harry brook,DNB,-,-,-,-,0,-,-,-,-,4,Pakistan,v Pakistan,Karachi,17-Dec-22,,,386,away,657,spin
+Test # 2492,911707,harry brook,89,129,81,15,1,16,74.15730337078652,109.87,5,bowled,1,New Zealand,v New Zealand,Mount Maunganui,16-Feb-23,neil wagner,left_arm_medium_fast,631,away,523,pace
+Test # 2492,911707,harry brook,54,55,41,7,2,9,74.07407407407408,131.7,6,caught,3,New Zealand,v New Zealand,Mount Maunganui,16-Feb-23,blaire tickner,right_arm_medium_fast,500,away,523,pace
+Test # 2494,911707,harry brook,186,270,176,24,5,29,67.74193548387096,105.68,5,caught,1,New Zealand,v New Zealand,Wellington,24-Feb-23,matt henry,right_arm_medium_fast,644,away,533,pace
+Test # 2494,911707,harry brook,0,2,0,0,0,0,-,-,6,run out,4,New Zealand,v New Zealand,Wellington,24-Feb-23,,,739,away,533,pace
+Test # 2504,911707,harry brook,9*,9,7,1,0,1,44.44444444444444,128.57,5,not out,2,England,v Ireland,Lord's,1-Jun-23,andy mcbrine,right_arm_off,696,home,495,pace
+Test # 2504,911707,harry brook,DNB,-,-,-,-,0,-,-,-,-,4,England,v Ireland,Lord's,1-Jun-23,,,374,home,495,pace
+Test # 2507,911707,harry brook,32,45,37,4,0,4,50.0,86.48,5,bowled,1,England,v Australia,Birmingham,16-Jun-23,nathan lyon,right_arm_off,779,home,586,pace
+Test # 2507,911707,harry brook,46,81,52,5,0,5,43.47826086956522,88.46,5,caught,3,England,v Australia,Birmingham,16-Jun-23,nathan lyon,right_arm_off,555,home,586,pace
+Test # 2508,911707,harry brook,50,116,68,4,0,4,32.0,73.52,5,caught,2,England,v Australia,Lord's,28-Jun-23,mitchell starc,left_arm_fast,741,home,495,pace
+Test # 2508,911707,harry brook,4,4,3,1,0,1,100.0,133.33,5,bowled,4,England,v Australia,Lord's,28-Jun-23,patt cummins,right_arm_fast,606,home,495,pace
+Test # 2509,911707,harry brook,3,9,11,0,0,0,0.0,27.27,3,caught,2,England,v Australia,Leeds,6-Jul-23,patt cummins,right_arm_fast,500,home,646,pace
+Test # 2509,911707,harry brook,75,139,93,9,0,9,48.0,80.64,5,caught,4,England,v Australia,Leeds,6-Jul-23,mitchell starc,left_arm_fast,478,home,646,pace
+Test # 2512,911707,harry brook,61,163,100,5,0,5,32.78688524590164,61,5,caught,2,England,v Australia,Manchester,19-Jul-23,josh hazlewood,right_arm_medium_fast,909,home,531,pace
+Test # 2515,911707,harry brook,85,125,91,11,2,13,65.88235294117646,93.4,5,caught,1,England,v Australia,The Oval,27-Jul-23,mitchell starc,left_arm_fast,578,home,523,pace
+Test # 2515,911707,harry brook,7,7,6,0,1,1,85.71428571428571,116.66,5,caught,3,England,v Australia,The Oval,27-Jul-23,josh hazlewood,right_arm_medium_fast,729,home,523,pace
+Test # 2538,911707,harry brook,50,94,64,5,1,6,52.0,78.12,5,caught,2,England,v West Indies,Lord's,10-Jul-24,alzarri joseph,right_arm_fast,492,home,495,pace
+Test # 2539,911707,harry brook,36,53,34,5,1,6,72.22222222222221,105.88,5,caught,1,England,v West Indies,Nottingham,18-Jul-24,kevin sinclair,right_arm_off,873,home,568,pace
+Test # 2539,911707,harry brook,109,188,132,13,0,13,47.706422018348626,82.57,5,caught,3,England,v West Indies,Nottingham,18-Jul-24,jayden seales,right_arm_medium_fast,568,home,568,pace
+Test # 2541,911707,harry brook,2,4,3,0,0,0,0.0,66.66,6,caught,2,England,v West Indies,Birmingham,26-Jul-24,jayden seales,right_arm_medium_fast,658,home,586,pace
+Test # 2541,911707,harry brook,DNB,-,-,-,-,0,-,-,-,-,4,England,v West Indies,Birmingham,26-Jul-24,,,262,home,586,pace
+Test # 2545,911707,harry brook,56,114,73,4,0,4,28.57142857142857,76.71,5,bowled,2,England,v Sri Lanka,Manchester,21-Aug-24,prabath jayasuriya,left_arm_orthodox,594,home,531,pace
+Test # 2545,911707,harry brook,32,76,68,3,0,3,37.5,47.05,5,caught,4,England,v Sri Lanka,Manchester,21-Aug-24,prabath jayasuriya,left_arm_orthodox,531,home,531,pace
+Test # 2546,911707,harry brook,33,92,45,5,0,5,60.60606060606061,73.33,5,lbw,1,England,v Sri Lanka,Lord's,29-Aug-24,asitha fernando,right_arm_medium_fast,623,home,495,pace
+Test # 2546,911707,harry brook,37,39,36,4,1,5,59.45945945945946,102.77,5,caught,3,England,v Sri Lanka,Lord's,29-Aug-24,prabath jayasuriya,left_arm_orthodox,543,home,495,pace
+Test # 2548,911707,harry brook,19,68,39,1,0,1,21.052631578947366,48.71,5,caught,1,England,v Sri Lanka,The Oval,6-Sep-24,milan rathnayake,right_arm_medium_fast,588,home,523,pace
+Test # 2548,911707,harry brook,3,27,14,0,0,0,0.0,21.42,5,lbw,3,England,v Sri Lanka,The Oval,6-Sep-24,vishwa fernando,left_arm_medium_fast,375,home,523,pace
+Test # 2553,911707,harry brook,317,418,322,29,3,32,42.27129337539432,98.44,5,caught,2,Pakistan,v Pakistan,Multan,7-Oct-24,saim ayub,left_arm_orthodox,1379,away,504,spin
+Test # 2554,911707,harry brook,9,10,9,2,0,2,88.88888888888889,100,5,bowled,2,Pakistan,v Pakistan,Multan,15-Oct-24,sajid khan,right_arm_off,657,away,504,spin
+Test # 2554,911707,harry brook,16,32,21,1,0,1,25.0,76.19,5,lbw,4,Pakistan,v Pakistan,Multan,15-Oct-24,noman ali,left_arm_orthodox,365,away,504,spin
+Test # 2558,911707,harry brook,5,23,14,0,0,0,0.0,35.71,5,bowled,1,Pakistan,v Pakistan,Rawalpindi,24-Oct-24,sajid khan,right_arm_off,611,away,545,spin
+Test # 2558,911707,harry brook,26,37,40,2,0,2,30.76923076923077,65,5,caught,3,Pakistan,v Pakistan,Rawalpindi,24-Oct-24,noman ali,left_arm_orthodox,149,away,545,spin
+Test # 2564,911707,harry brook,171,323,197,15,3,18,45.614035087719294,86.8,5,caught,2,New Zealand,v New Zealand,Christchurch,28-Nov-24,matt henry,right_arm_medium_fast,847,away,548,pace
+Test # 2564,911707,harry brook,DNB,-,-,-,-,0,-,-,-,-,4,New Zealand,v New Zealand,Christchurch,28-Nov-24,,,358,away,548,pace
+Test # 2567,911707,harry brook,123,194,115,11,5,16,60.16260162601627,106.95,5,run out,1,New Zealand,v New Zealand,Wellington,6-Dec-24,,,405,away,533,pace
+Test # 2567,911707,harry brook,55,93,61,5,0,5,36.36363636363637,90.16,5,caught,3,New Zealand,v New Zealand,Wellington,6-Dec-24,glenn phillips,right_arm_off,686,away,533,pace
+Test # 2569,911707,harry brook,0,2,1,0,0,0,-,0,5,bowled,2,New Zealand,v New Zealand,Hamilton,14-Dec-24,will o'rourke,right_arm_fast,490,away,523,pace
+Test # 2569,911707,harry brook,1,12,6,0,0,0,0.0,16.66,5,caught,4,New Zealand,v New Zealand,Hamilton,14-Dec-24,will o'rourke,right_arm_fast,687,away,523,pace
+Test # 2584,911707,harry brook,58,71,50,6,3,9,72.41379310344827,116,5,bowled,1,England,v Zimbabwe,Nottingham,22-May-25,blessing muzarabani,right_arm_medium_fast,830,home,568,pace
+Test # 2587,911707,harry brook,99,184,112,11,2,13,56.56565656565656,88.39,5,caught,2,England,v India,Leeds,20-Jun-25,prasidh krishna,right_arm_medium_fast,936,home,646,pace
+Test # 2587,911707,harry brook,0,1,1,0,0,0,-,0,5,caught,4,England,v India,Leeds,20-Jun-25,shardul thakur,right_arm_medium_fast,737,home,646,pace
+Test # 2591,911707,harry brook,158,323,234,17,1,18,46.835443037974684,67.52,5,bowled,2,England,v India,Birmingham,2-Jul-25,akash deep,right_arm_medium_fast,994,home,586,pace
+Test # 2591,911707,harry brook,23,49,31,3,0,3,52.17391304347826,74.19,5,lbw,4,England,v India,Birmingham,2-Jul-25,akash deep,right_arm_medium_fast,698,home,586,pace
+Test # 2594,911707,harry brook,11,20,20,2,0,2,72.72727272727273,55,5,bowled,1,England,v India,Lord's,10-Jul-25,jasprit bumrah,right_arm_fast,774,home,495,pace
+Test # 2594,911707,harry brook,23,31,19,4,1,5,95.65217391304348,121.05,5,bowled,3,England,v India,Lord's,10-Jul-25,akash deep,right_arm_medium_fast,362,home,495,pace
+Test # 2596,911707,harry brook,3,11,12,0,0,0,0.0,25,5,stumped,2,England,v India,Manchester,23-Jul-25,washington sundar,right_arm_off,1027,home,531,pace
+Test # 2598,911707,harry brook,53,128,64,5,1,6,49.056603773584904,82.81,5,bowled,2,England,v India,The Oval,31-Jul-25,mohammed siraj,right_arm_medium_fast,471,home,523,pace
+Test # 2598,911707,harry brook,111,160,98,14,2,16,61.261261261261254,113.26,5,caught,4,England,v India,The Oval,31-Jul-25,akash deep,right_arm_medium_fast,763,home,523,pace

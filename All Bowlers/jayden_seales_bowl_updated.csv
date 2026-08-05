@@ -1,0 +1,44 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Country_x,Ground,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2424,21.0,1199304,jayden seales,6,75,3,3.57,3,2,v South Africa,West Indies,Gros Islet,10-Jun-21,,"right_hand_bat,right_hand_bat,right_hand_bat",419,home,West Indies,339,spin
+Test # 2426,19.0,1199304,jayden seales,4,44,1,2.31,3,1,v South Africa,West Indies,Gros Islet,18-Jun-21,,right_hand_bat,447,home,West Indies,339,spin
+Test # 2426,11.0,1199304,jayden seales,3,34,1,3.09,3,3,v South Africa,West Indies,Gros Islet,18-Jun-21,,right_hand_bat,165,home,West Indies,339,spin
+Test # 2430,16.0,1199304,jayden seales,3,70,3,4.37,2,1,v Pakistan,West Indies,Kingston,12-Aug-21,"abid ali,azhar ali,hasan ali","right_hand_bat,right_hand_bat,left_hand_bat",470,home,West Indies,382,spin
+Test # 2430,15.4,1199304,jayden seales,3,55,5,3.51,2,3,v Pakistan,West Indies,Kingston,12-Aug-21,"abid ali,fawad alam,yasir ali,hasan ali","right_hand_bat,left_hand_bat,right_hand_bat,right_hand_bat,right_hand_bat,",371,home,West Indies,382,spin
+Test # 2431,15.0,1199304,jayden seales,4,31,3,2.06,2,1,v Pakistan,West Indies,Kingston,20-Aug-21,"imran butt,faheem ashraf,shaheen shah afridi","right_hand_bat,left_hand_bat,left_hand_bat",452,home,West Indies,382,spin
+Test # 2431,3.0,1199304,jayden seales,0,32,0,10.66,2,3,v Pakistan,West Indies,Kingston,20-Aug-21,,,219,home,West Indies,382,spin
+Test # 2454,22.0,1199304,jayden seales,6,79,4,3.59,2,1,v England,West Indies,North Sound,8-Mar-22,,"right_hand_bat,left_hand_bat,right_hand_bat,right_hand_bat",686,home,West Indies,490,spin
+Test # 2454,13.0,1199304,jayden seales,2,57,0,4.38,2,3,v England,West Indies,North Sound,8-Mar-22,,,496,home,West Indies,490,spin
+Test # 2457,24.0,1199304,jayden seales,4,55,1,2.29,2,1,v England,West Indies,Bridgetown,16-Mar-22,,right_hand_bat,918,home,West Indies,514,spin
+Test # 2457,6.0,1199304,jayden seales,0,34,2,5.66,3,3,v England,West Indies,Bridgetown,16-Mar-22,,"right_hand_bat,right_hand_bat",320,home,West Indies,514,spin
+Test # 2459,17.0,1199304,jayden seales,4,40,3,2.35,2,1,v England,West Indies,St George's,24-Mar-22,,"right_hand_bat,right_hand_bat,right_hand_bat",501,home,West Indies,380,spin
+Test # 2459,12.0,1199304,jayden seales,2,26,1,2.16,2,3,v England,West Indies,St George's,24-Mar-22,,right_hand_bat,148,home,West Indies,380,spin
+Test # 2466,10.0,1199304,jayden seales,2,33,3,3.3,2,1,v Bangladesh,West Indies,North Sound,16-Jun-22,,"left_hand_bat,left_hand_bat,right_hand_bat",368,home,West Indies,490,spin
+Test # 2466,14.0,1199304,jayden seales,1,45,0,3.21,2,3,v Bangladesh,West Indies,North Sound,16-Jun-22,,,333,home,West Indies,490,spin
+Test # 2468,14.2,1199304,jayden seales,4,53,3,3.69,2,1,v Bangladesh,West Indies,Gros Islet,24-Jun-22,,"left_hand_bat,left_hand_bat,right_hand_bat",642,home,West Indies,339,spin
+Test # 2468,8.0,1199304,jayden seales,2,21,3,2.62,4,3,v Bangladesh,West Indies,Gros Islet,24-Jun-22,,"left_hand_bat,right_hand_bat,right_hand_bat",199,home,West Indies,339,spin
+Test # 2477,21.0,1199304,jayden seales,3,95,1,4.52,2,1,v Australia,Austrailia,Perth,30-Nov-22,,left_hand_bat,881,away,Australia,698,pace
+Test # 2477,3.0,1199304,jayden seales,0,18,0,6.0,5,3,v Australia,Austrailia,Perth,30-Nov-22,,,515,away,Australia,698,pace
+Test # 2538,20.0,1199304,jayden seales,5,77,4,3.85,2,2,v England,England,Lord's,10-Jul-24,,"right_hand_bat,left_hand_bat,right_hand_bat,right_hand_bat,",492,away,England,495,pace
+Test # 2539,15.0,1199304,jayden seales,1,90,2,6.0,2,1,v England,England,Nottingham,18-Jul-24,,"right_hand_bat,right_hand_bat,",873,away,England,568,pace
+Test # 2539,22.2,1199304,jayden seales,1,97,4,4.34,2,3,v England,England,Nottingham,18-Jul-24,,"right_hand_bat,right_hand_bat,right_hand_bat,left_hand_bat,right_hand_bat",568,away,England,568,pace
+Test # 2541,19.0,1199304,jayden seales,1,79,3,4.15,2,2,v England,England,Birmingham,26-Jul-24,,"right_hand_bat,right_hand_bat,right_hand_bat",658,away,England,586,pace
+Test # 2541,1.0,1199304,jayden seales,0,11,0,11.0,2,4,v England,England,Birmingham,26-Jul-24,,,262,away,England,586,pace
+Test # 2542,24.4,1199304,jayden seales,5,67,3,2.71,2,1,v South Africa,West Indies,Port of Spain,7-Aug-24,,"right_hand_bat,right_hand_bat,right_hand_bat",590,home,West Indies,478,spin
+Test # 2542,7.0,1199304,jayden seales,0,44,0,6.28,3,3,v South Africa,West Indies,Port of Spain,7-Aug-24,,,374,home,West Indies,478,spin
+Test # 2543,14.0,1199304,jayden seales,3,45,3,3.21,2,1,v South Africa,West Indies,Providence,15-Aug-24,,"left_hand_bat,left_hand_bat",304,home,West Indies,386,spin
+Test # 2543,18.4,1199304,jayden seales,4,61,6,3.26,1,3,v South Africa,West Indies,Providence,15-Aug-24,,"right_hand_bat,right_hand_bat,right_hand_bat,left_hand_bat,right_hand_bat,left_hand_bat",468,home,West Indies,386,spin
+Test # 2562,17.0,1199304,jayden seales,7,42,2,2.47,2,2,v Bangladesh,West Indies,North Sound,22-Nov-24,,"left_hand_bat,left_hand_bat",719,home,West Indies,490,spin
+Test # 2562,13.0,1199304,jayden seales,3,45,3,3.46,2,4,v Bangladesh,West Indies,North Sound,22-Nov-24,,"right_hand_bat,right_hand_bat,right_hand_bat",284,home,West Indies,490,spin
+Test # 2565,15.5,1199304,jayden seales,10,5,4,0.31,2,1,v Bangladesh,West Indies,Kingston,30-Nov-24,,"right_hand_bat,right_hand_bat,left_hand_bat",310,home,West Indies,382,spin
+Test # 2565,13.0,1199304,jayden seales,3,46,1,3.53,1,3,v Bangladesh,West Indies,Kingston,30-Nov-24,,"right_hand_bat,",471,home,West Indies,382,spin
+Test # 2577,14.0,1199304,jayden seales,2,27,3,1.92,2,1,v Pakistan,Pakistan,Multan,17-Jan-25,,"right_hand_bat,right_hand_bat,right_hand_bat,",367,away,Pakistan,504,spin
+Test # 2577,10.0,1199304,jayden seales,0,37,0,3.7,2,3,v Pakistan,Pakistan,Multan,17-Jan-25,,,280,away,Pakistan,504,spin
+Test # 2589,15.5,1199304,jayden seales,1,60,5,3.78,1,1,v Australia,West Indies,Bridgetown,25-Jun-25,,"right_hand_bat,left_hand_bat,right_hand_bat,left_hand_bat,left_hand_bat,",370,home,West Indies,514,spin
+Test # 2589,18.0,1199304,jayden seales,4,70,1,3.88,1,3,v Australia,West Indies,Bridgetown,25-Jun-25,,"right_hand_bat,",451,home,West Indies,514,spin
+Test # 2592,14.0,1199304,jayden seales,3,45,2,3.21,1,1,v Australia,West Indies,St George's,3-Jul-25,,"right_hand_bat,left_hand_bat,",539,home,West Indies,380,spin
+Test # 2592,16.0,1199304,jayden seales,6,29,2,1.81,1,3,v Australia,West Indies,St George's,3-Jul-25,,"right_hand_bat,left_hand_bat,",386,home,West Indies,380,spin
+Test # 2595,16.0,1199304,jayden seales,3,59,3,3.68,1,1,v Australia,West Indies,Kingston,12-Jul-25,,"right_hand_bat,left_hand_bat,right_hand_bat",368,home,West Indies,382,spin
+Test # 2595,8.0,1199304,jayden seales,2,32,0,4.0,1,3,v Australia,West Indies,Kingston,12-Jul-25,,,148,home,West Indies,382,spin
+Test # 2600,19.0,1199304,jayden seales,2,53,1,2.78,1,2,v India,India,Ahmedabad,2-Oct-25,,left_hand_bat,610,away,India,308,spin
+Test # 2601,22.0,1199304,jayden seales,2,88,0,4.0,1,1,v India,India,Delhi,10-Oct-25,,,766,away,India,640,spin
+Test # 2601,3.0,1199304,jayden seales,0,14,0,4.66,1,4,v India,India,Delhi,10-Oct-25,,,514,away,India,640,spin

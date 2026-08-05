@@ -1,0 +1,33 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Ground,Country_x,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2246,29.0,538506,taskin ahmed,4,141,1,4.86,3,2,v New Zealand,Wellington,New Zealand,12-Jan-17,,,,away,New Zealand,533.0,pace
+Test # 2246,6.0,538506,taskin ahmed,0,38,0,6.33,4,4,v New Zealand,Wellington,New Zealand,12-Jan-17,,,,away,New Zealand,533.0,pace
+Test # 2248,22.0,538506,taskin ahmed,2,86,1,3.9,1,2,v New Zealand,Christchurch,New Zealand,20-Jan-17,,,,away,New Zealand,548.0,pace
+Test # 2248,5.0,538506,taskin ahmed,0,21,0,4.2,1,4,v New Zealand,Christchurch,New Zealand,20-Jan-17,,,,away,New Zealand,548.0,pace
+Test # 2249,25.0,538506,taskin ahmed,2,127,1,5.08,1,1,v India,Hyderabad,India,9-Feb-17,,,,away,India,652.0,spin
+Test # 2249,7.0,538506,taskin ahmed,0,43,2,6.14,2,3,v India,Hyderabad,India,9-Feb-17,,,,away,India,652.0,spin
+Test # 2252,21.0,538506,taskin ahmed,3,77,1,3.66,2,1,v Sri Lanka,Galle,Sri Lanka,7-Mar-17,,,,away,Sri Lanka,518.0,spin
+Test # 2252,8.0,538506,taskin ahmed,0,32,1,4.0,5,3,v Sri Lanka,Galle,Sri Lanka,7-Mar-17,,,,away,Sri Lanka,518.0,spin
+Test # 2276,26.0,538506,taskin ahmed,5,88,0,3.38,4,1,v South Africa,Potchefstroom,,28-Sep-17,,,,away,,,
+Test # 2276,6.0,538506,taskin ahmed,0,29,0,4.83,4,3,v South Africa,Potchefstroom,,28-Sep-17,,,,away,,,
+Test # 2418,30.0,538506,taskin ahmed,6,112,3,3.73,2,2,v Sri Lanka,Pallekele,Sri Lanka,21/4/2021,,"left_hand_bat,right_hand_bat,right_hand_bat",1189.0,away,Sri Lanka,603.0,spin
+Test # 2419,34.2,538506,taskin ahmed,7,127,4,3.69,2,1,v Sri Lanka,Pallekele,Sri Lanka,29-Apr-21,,"right_hand_bat,left_hand_bat,right_hand_bat,right_hand_bat,",744.0,away,Sri Lanka,603.0,spin
+Test # 2419,4.0,538506,taskin ahmed,0,26,1,6.5,4,3,v Sri Lanka,Pallekele,Sri Lanka,29-Apr-21,,right_hand_bat,421.0,away,Sri Lanka,603.0,spin
+Test # 2427,24.0,538506,taskin ahmed,10,46,1,1.91,1,2,v Zimbabwe,Harare,Zimbabwe,7-Jul-21,,right_hand_bat,744.0,away,Zimbabwe,563.0,spin
+Test # 2427,24.0,538506,taskin ahmed,4,82,4,3.41,3,4,v Zimbabwe,Harare,Zimbabwe,7-Jul-21,,"right_hand_bat,left_hand_bat,right_hand_bat,right_hand_bat,",540.0,away,Zimbabwe,563.0,spin
+Test # 2444,26.0,538506,taskin ahmed,7,77,0,2.96,1,1,v New Zealand,Mount Maunganui,New Zealand,1-Jan-22,,,786.0,away,New Zealand,523.0,pace
+Test # 2444,14.0,538506,taskin ahmed,3,36,3,2.57,1,3,v New Zealand,Mount Maunganui,New Zealand,1-Jan-22,,"left_hand_bat,right_hand_bat,right_hand_bat",211.0,away,New Zealand,523.0,pace
+Test # 2447,32.5,538506,taskin ahmed,5,117,0,3.56,1,1,v New Zealand,Christchurch,New Zealand,9-Jan-22,,,647.0,away,New Zealand,548.0,pace
+Test # 2460,23.0,538506,taskin ahmed,4,69,0,3.0,1,1,v South Africa,Durban,South Africa,31-Mar-22,,,665.0,away,South Africa,450.0,pace
+Test # 2460,11.0,538506,taskin ahmed,1,24,2,2.18,6,3,v South Africa,Durban,South Africa,31-Mar-22,,left_hand_bat,257.0,away,South Africa,450.0,pace
+Test # 2484,15.0,538506,taskin ahmed,2,58,1,3.86,1,2,v India,Mirpur,Bangladesh,22-Dec-22,,left_hand_bat,541.0,home,Bangladesh,480.0,spin
+Test # 2484,1.0,538506,taskin ahmed,0,4,0,4.0,4,4,v India,Mirpur,Bangladesh,22-Dec-22,,,376.0,home,Bangladesh,480.0,spin
+Test # 2506,7.0,538506,taskin ahmed,0,48,0,6.85,1,2,v Afghanistan,Mirpur,Bangladesh,14-Jun-23,,,528.0,home,Bangladesh,480.0,spin
+Test # 2506,9.0,538506,taskin ahmed,2,37,4,4.11,2,4,v Afghanistan,Mirpur,Bangladesh,14-Jun-23,,"right_hand_bat,left_hand_bat,right_hand_bat,right_hand_bat,",540.0,home,Bangladesh,480.0,spin
+Test # 2547,17.0,538506,taskin ahmed,2,57,3,3.35,1,1,v Pakistan,Rawalpindi,Pakistan,30-Aug-24,"saud shakeel,abdullah shafique,salman ali agha","left_hand_bat,right_hand_bat,right_hand_bat",536.0,away,Pakistan,545.0,spin
+Test # 2547,10.0,538506,taskin ahmed,1,40,1,4.0,1,3,v Pakistan,Rawalpindi,Pakistan,30-Aug-24,saim ayub,left_hand_bat,357.0,away,Pakistan,545.0,spin
+Test # 2550,21.0,538506,taskin ahmed,4,55,3,2.61,1,1,v India,Chennai,India,19-Sep-24,,"left_hand_bat,right_hand_bat,left_hand_bat",525.0,away,India,540.0,spin
+Test # 2550,7.0,538506,taskin ahmed,1,22,1,3.14,1,3,v India,Chennai,India,19-Sep-24,,"right_hand_bat,",521.0,away,India,540.0,spin
+Test # 2562,26.0,538506,taskin ahmed,3,76,2,2.92,3,1,v West Indies,North Sound,West Indies,22-Nov-24,,"left_hand_bat,right_hand_bat",719.0,away,West Indies,490.0,spin
+Test # 2562,14.1,538506,taskin ahmed,1,64,6,4.51,1,3,v West Indies,North Sound,West Indies,22-Nov-24,,"left_hand_bat,right_hand_bat,right_hand_bat,right_hand_bat,right_hand_bat,left_hand_bat,",284.0,away,West Indies,490.0,spin
+Test # 2565,14.0,538506,taskin ahmed,7,20,1,1.42,2,2,v West Indies,Kingston,West Indies,30-Nov-24,,"left_hand_bat,",310.0,away,West Indies,382.0,spin
+Test # 2565,10.0,538506,taskin ahmed,0,45,2,4.5,2,4,v West Indies,Kingston,West Indies,30-Nov-24,,"left_hand_bat,right_hand_bat",453.0,away,West Indies,382.0,spin

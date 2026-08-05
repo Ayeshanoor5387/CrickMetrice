@@ -1,0 +1,18 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2465,326968,michael bracewell,49,111,87,9,0,9,73.46938775510205,56.32,7,caught,1,England,v England,Nottingham,2022-06-10,mark wood,right_arm_fast,519,away,568,pace
+Test # 2466,326968,michael bracewell,25,23,17,4,1,5,88.0,147.05,7,caught,3,England,v England,Nottingham,2022-06-10,matthew potts,right_arm_fast,352,away,568,pace
+Test # 2467,326968,michael bracewell,13,58,46,2,0,2,61.53846153846154,28.26,8,caught,1,England,v England,Leeds,2022-06-23,matthew potts,right_arm_fast,283,away,646,pace
+Test # 2468,326968,michael bracewell,9,19,13,0,1,1,66.66666666666666,69.23,8,caught,3,England,v England,Leeds,2022-06-23,stuart broad,right_arm_fast,673,away,646,pace
+Test # 2469,326968,michael bracewell,5,23,13,1,0,1,80.0,38.46,7,caught,2,Pakistan,v Pakistan,Karachi,2022-12-26,naseem shah,right_arm_fast,426,away,657,spin
+Test # 2470,326968,michael bracewell,3,4,5,0,0,0,0.0,60,1,bowled,4,Pakistan,v Pakistan,Karachi,2022-12-26,abrar ahmed,right_arm_leg,453,away,657,spin
+Test # 2471,326968,michael bracewell,0,5,2,0,0,0,-,0,7,lbw,1,Pakistan,v Pakistan,Karachi,2023-01-02,naseem shah,right_arm_fast,504,away,657,spin
+Test # 2472,326968,michael bracewell,74*,159,119,11,0,11,59.45945945945946,62.18,6,not out,3,Pakistan,v Pakistan,Karachi,2023-01-02,,,562,away,657,spin
+Test # 2473,326968,michael bracewell,7,27,14,1,0,1,57.14285714285714,50,8,caught,2,New Zealand,v England,Mount Maunganui,2023-02-16,james anderson,right_arm_fast,360,home,523,pace
+Test # 2474,326968,michael bracewell,25,59,42,2,0,2,32.0,59.52,7,caught,4,New Zealand,v England,Mount Maunganui,2023-02-16,james anderson,right_arm_fast,418,home,523,pace
+Test # 2475,326968,michael bracewell,6,11,9,1,0,1,66.66666666666666,66.66,8,caught,2,New Zealand,v England,Wellington,2023-02-24,harry  brook,right_arm_medium_fast,653,home,533,pace
+Test # 2476,326968,michael bracewell,8,27,19,0,0,0,0.0,42.1,8,run out,3,New Zealand,v England,Wellington,2023-02-24,,,645,home,533,pace
+Test # 2477,326968,michael bracewell,25,77,57,2,0,2,32.0,43.85,7,caught,2,New Zealand,v Sri Lanka,Christchurch,2023-03-09,lahiru kumara,right_arm_fast,520,home,548,pace
+Test # 2478,326968,michael bracewell,10,22,11,1,0,1,40.0,90.9,7,caught,4,New Zealand,v Sri Lanka,Christchurch,2023-03-09,prabath jayasuriya,left_arm_orthodox,690,home,548,pace
+Test # 2479,326968,michael bracewell,DNB,-,-,-,-,0,-,-,-,-,1,New Zealand,v Sri Lanka,Wellington,2023-03-17,,,360,home,533,pace
+Test # 2480,326968,michael bracewell,9,24,23,1,0,1,44.44444444444444,39.13,7,caught,2,Zimbabwe,v Zimbabwe,Bulawayo,2025-07-30,blessing muzarabani,right_arm_fast,847,away,456,spin
+Test # 2481,326968,michael bracewell,DNB,-,-,-,-,0,-,-,-,-,4,Zimbabwe,v Zimbabwe,Bulawayo,2025-07-30,,,358,away,456,spin

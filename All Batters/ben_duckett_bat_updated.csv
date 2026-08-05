@@ -1,0 +1,72 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2225,521637,ben duckett,14,34,35,2,0,2,57.14285714285714,40,2,bowled,1,Bangladesh,v Bangladesh,Chattogram,20-Oct-16,,,,away,520,spin
+Test # 2225,521637,ben duckett,15,42,34,1,0,1,26.666666666666668,44.11,2,caught,3,Bangladesh,v Bangladesh,Chattogram,20-Oct-16,,,,away,520,spin
+Test # 2227,521637,ben duckett,7,5,5,0,1,1,85.71428571428571,140,2,caught,2,Bangladesh,v Bangladesh,Mirpur,28-Oct-16,,,,away,480,spin
+Test # 2227,521637,ben duckett,56,82,64,7,1,8,60.71428571428571,87.5,2,bowled,4,Bangladesh,v Bangladesh,Mirpur,28-Oct-16,,,,away,480,spin
+Test # 2232,521637,ben duckett,13,21,17,3,0,3,92.3076923076923,76.47,4,caught,1,India,v India,Rajkot,9-Nov-16,,,,away,658,spin
+Test # 2232,521637,ben duckett,DNB,-,-,-,-,0,-,-,-,-,3,India,v India,Rajkot,9-Nov-16,,,,away,658,spin
+Test # 2235,521637,ben duckett,5,21,19,0,0,0,0.0,26.31,4,bowled,2,India,v India,Visakhapatnam,17-Nov-16,,,,away,598,spin
+Test # 2235,521637,ben duckett,0,15,16,0,0,0,-,0,4,caught,4,India,v India,Visakhapatnam,17-Nov-16,,,,away,598,spin
+Test # 2478,521637,ben duckett,107,162,110,15,0,15,56.074766355140184,97.27,2,lbw,1,Pakistan,v Pakistan,Rawalpindi,1-Dec-22,zahid mehmood,right_arm_leg,1236.0,away,545,spin
+Test # 2478,521637,ben duckett,0,3,1,0,0,0,-,0,2,caught,3,Pakistan,v Pakistan,Rawalpindi,1-Dec-22,naseem shah,right_arm_fast,532.0,away,545,spin
+Test # 2480,521637,ben duckett,63,93,49,9,1,10,66.66666666666666,128.57,2,lbw,1,Pakistan,v Pakistan,Multan,9-Dec-22,abrar ahmed,right_arm_leg,483.0,away,504,spin
+Test # 2480,521637,ben duckett,79,147,98,6,0,6,30.37974683544304,80.61,2,bowled,3,Pakistan,v Pakistan,Multan,9-Dec-22,abrar ahmed,right_arm_leg,603.0,away,504,spin
+Test # 2483,521637,ben duckett,26,57,37,1,1,2,38.46153846153847,70.27,2,lbw,2,Pakistan,v Pakistan,Karachi,17-Dec-22,noman ali,left_arm_orthodox,658.0,away,657,spin
+Test # 2483,521637,ben duckett,82*,111,78,12,0,12,58.536585365853654,105.12,2,not out,4,Pakistan,v Pakistan,Karachi,17-Dec-22,,,386.0,away,657,spin
+Test # 2492,521637,ben duckett,84,102,68,14,0,14,66.66666666666666,123.52,2,caught,1,New Zealand,v New Zealand,Mount Maunganui,16-Feb-23,blaire tickner,right_arm_medium_fast,631.0,away,523,pace
+Test # 2492,521637,ben duckett,25,39,27,4,0,4,64.0,92.59,2,caught,3,New Zealand,v New Zealand,Mount Maunganui,16-Feb-23,blaire tickner,right_arm_medium_fast,500.0,away,523,pace
+Test # 2494,521637,ben duckett,9,33,21,0,0,0,0.0,42.85,2,caught,1,New Zealand,v New Zealand,Wellington,24-Feb-23,tim southee,right_arm_medium_fast,644.0,away,533,pace
+Test # 2494,521637,ben duckett,33,71,43,2,1,3,42.42424242424242,76.74,2,caught,4,New Zealand,v New Zealand,Wellington,24-Feb-23,matt henry,right_arm_medium_fast,739.0,away,533,pace
+Test # 2504,521637,ben duckett,182,255,178,24,1,25,56.043956043956044,102.24,2,bowled,2,England,v Ireland,Lord's,1-Jun-23,graham hume,right_arm_medium_fast,696.0,home,495,pace
+Test # 2504,521637,ben duckett,0*,2,0,0,0,0,-,-,2,not out,4,England,v Ireland,Lord's,1-Jun-23,,,374.0,home,495,pace
+Test # 2507,521637,ben duckett,12,18,10,2,0,2,66.66666666666666,120,2,caught,1,England,v Australia,Birmingham,16-Jun-23,josh hazlewood,right_arm_medium_fast,779.0,home,586,pace
+Test # 2507,521637,ben duckett,19,46,28,1,0,1,21.052631578947366,67.85,2,caught,3,England,v Australia,Birmingham,16-Jun-23,pat cummins,right_arm_fast,555.0,home,586,pace
+Test # 2508,521637,ben duckett,98,199,134,9,0,9,36.734693877551024,73.13,2,caught,2,England,v Australia,Lord's,28-Jun-23,josh hazlewood,right_arm_medium_fast,741.0,home,495,pace
+Test # 2508,521637,ben duckett,83,224,112,9,0,9,43.373493975903614,74.1,2,caught,4,England,v Australia,Lord's,28-Jun-23,josh hazlewood,right_arm_medium_fast,606.0,home,495,pace
+Test # 2509,521637,ben duckett,2,15,6,0,0,0,0.0,33.33,2,caught,2,England,v Australia,Leeds,6-Jul-23,pat cummins,right_arm_fast,500.0,home,646,pace
+Test # 2509,521637,ben duckett,23,46,31,3,0,3,52.17391304347826,74.19,2,lbw,4,England,v Australia,Leeds,6-Jul-23,mitchell starc,left_arm_fast,478.0,home,646,pace
+Test # 2512,521637,ben duckett,1,10,6,0,0,0,0.0,16.66,2,caught,2,England,v Australia,Manchester,19-Jul-23,mitchell starc,left_arm_fast,592.0,home,531,pace
+Test # 2515,521637,ben duckett,41,58,41,3,0,3,29.268292682926827,100,2,caught,1,England,v Australia,The Oval,27-Jul-23,mitchell marsh,right_arm_medium_fast,578.0,home,523,pace
+Test # 2515,521637,ben duckett,42,82,55,7,0,7,66.66666666666666,76.36,2,caught,3,England,v Australia,The Oval,27-Jul-23,mitchell starc,left_arm_fast,729.0,home,523,pace
+Test # 2525,521637,ben duckett,35,53,39,7,0,7,80.0,89.74,2,lbw,1,India,v India,Hyderabad,25-Jan-24,ashwin,right_arm_off,682.0,away,652,spin
+Test # 2525,521637,ben duckett,47,73,52,7,0,7,59.57446808510638,90.38,2,bowled,3,India,v India,Hyderabad,25-Jan-24,jasprit bumrah,right_arm_fast,622.0,away,652,spin
+Test # 2526,521637,ben duckett,21,44,17,4,0,4,76.19047619047619,123.52,2,caught,2,India,v India,Visakhapatnam,2-Feb-24,kuldeep yadav,left_arm_unorthodox,649.0,away,598,spin
+Test # 2526,521637,ben duckett,28,51,27,6,0,6,85.71428571428571,103.7,2,caught,4,India,v India,Visakhapatnam,2-Feb-24,ashwin,right_arm_off,547.0,away,598,spin
+Test # 2530,521637,ben duckett,153,251,151,23,2,25,67.97385620915033,101.32,2,caught,2,India,v India,Rajkot,15-Feb-24,kuldeep yadav,left_arm_unorthodox,764.0,away,658,spin
+Test # 2530,521637,ben duckett,4,41,15,0,0,0,0.0,26.66,2,run out,4,India,v India,Rajkot,15-Feb-24,,,552.0,away,658,spin
+Test # 2531,521637,ben duckett,11,46,21,1,0,1,36.36363636363637,52.38,2,caught,1,India,v India,Ranchi,23-Feb-24,akash deep,right_arm_medium_fast,660.0,away,498,spin
+Test # 2531,521637,ben duckett,15,13,15,2,0,2,53.333333333333336,100,2,caught,3,India,v India,Ranchi,23-Feb-24,ashwin,right_arm_off,337.0,away,498,spin
+Test # 2534,521637,ben duckett,27,88,58,4,0,4,59.25925925925925,46.55,2,caught,1,India,v India,Dharamsala,7-Mar-24,kuldeep yadav,left_arm_unorthodox,695.0,away,445,spin
+Test # 2534,521637,ben duckett,2,10,5,0,0,0,0.0,40,2,bowled,3,India,v India,Dharamsala,7-Mar-24,ashwin,right_arm_off,195.0,away,445,spin
+Test # 2538,521637,ben duckett,3,33,13,0,0,0,0.0,23.07,2,caught,2,England,v West Indies,Lord's,10-Jul-24,jayden seales,right_arm_medium_fast,492.0,home,495,pace
+Test # 2539,521637,ben duckett,71,86,59,14,0,14,78.87323943661971,120.33,2,caught,1,England,v West Indies,Nottingham,18-Jul-24,shamar joseph,right_arm_fast,873.0,home,568,pace
+Test # 2539,521637,ben duckett,76,137,92,11,0,11,57.89473684210527,82.6,2,lbw,3,England,v West Indies,Nottingham,18-Jul-24,alzarri joseph,right_arm_fast,568.0,home,568,pace
+Test # 2541,521637,ben duckett,3,20,12,0,0,0,0.0,25,2,bowled,2,England,v West Indies,Birmingham,26-Jul-24,alzarri joseph,right_arm_fast,658.0,home,586,pace
+Test # 2541,521637,ben duckett,25*,36,16,4,0,4,64.0,156.25,2,not out,4,England,v West Indies,Birmingham,26-Jul-24,,,262.0,home,586,pace
+Test # 2545,521637,ben duckett,18,29,20,2,0,2,44.44444444444444,90,1,lbw,2,England,v Sri Lanka,Manchester,21-Aug-24,asitha fernando,right_arm_medium_fast,594.0,home,531,pace
+Test # 2545,521637,ben duckett,11,26,14,1,0,1,36.36363636363637,78.57,1,caught,4,England,v Sri Lanka,Manchester,21-Aug-24,asitha fernando,right_arm_medium_fast,531.0,home,531,pace
+Test # 2546,521637,ben duckett,40,92,47,4,0,4,40.0,85.1,1,caught,1,England,v Sri Lanka,Lord's,29-Aug-24,prabath jayasuriya,left_arm_orthodox,623.0,home,495,pace
+Test # 2546,521637,ben duckett,24,54,38,2,0,2,33.33333333333333,63.15,1,caught,3,England,v Sri Lanka,Lord's,29-Aug-24,milan rathnayake,right_arm_medium_fast,543.0,home,495,pace
+Test # 2548,521637,ben duckett,86,127,79,9,2,11,55.81395348837209,108.86,1,caught,1,England,v Sri Lanka,The Oval,6-Sep-24,milan rathnayake,right_arm_medium_fast,588.0,home,523,pace
+Test # 2548,521637,ben duckett,7,13,8,1,0,1,57.14285714285714,87.5,1,caught,3,England,v Sri Lanka,The Oval,6-Sep-24,asitha fernando,right_arm_medium_fast,375.0,home,523,pace
+Test # 2553,521637,ben duckett,84,117,75,11,0,11,52.38095238095239,112,4,lbw,2,Pakistan,v Pakistan,Multan,7-Oct-24,aamer jamal,right_arm_medium_fast,1379.0,away,504,spin
+Test # 2554,521637,ben duckett,114,184,129,16,0,16,56.14035087719298,88.37,2,caught,2,Pakistan,v Pakistan,Multan,15-Oct-24,sajid khan,right_arm_off,657.0,away,504,spin
+Test # 2554,521637,ben duckett,0,2,2,0,0,0,-,0,2,caught,4,Pakistan,v Pakistan,Multan,15-Oct-24,sajid khan,right_arm_off,365.0,away,504,spin
+Test # 2558,521637,ben duckett,52,100,84,4,1,5,42.30769230769231,61.9,2,lbw,1,Pakistan,v Pakistan,Rawalpindi,24-Oct-24,noman ali,left_arm_orthodox,611.0,away,545,spin
+Test # 2558,521637,ben duckett,12,15,15,2,0,2,66.66666666666666,80,2,lbw,3,Pakistan,v Pakistan,Rawalpindi,24-Oct-24,sajid khan,right_arm_off,149.0,away,545,spin
+Test # 2564,521637,ben duckett,46,101,62,6,0,6,52.17391304347826,74.19,2,caught,2,New Zealand,v New Zealand,Christchurch,28-Nov-24,will o'rourke,right_arm_fast,847.0,away,548,pace
+Test # 2564,521637,ben duckett,27,27,18,4,1,5,81.48148148148148,150,2,caught,4,New Zealand,v New Zealand,Christchurch,28-Nov-24,will o'rourke,right_arm_fast,358.0,away,548,pace
+Test # 2567,521637,ben duckett,0,14,8,0,0,0,-,0,2,caught,1,New Zealand,v New Zealand,Wellington,6-Dec-24,matt henry,right_arm_medium_fast,405.0,away,533,pace
+Test # 2567,521637,ben duckett,92,179,112,6,1,7,32.608695652173914,82.14,2,bowled,3,New Zealand,v New Zealand,Wellington,6-Dec-24,tim southee,right_arm_medium_fast,686.0,away,533,pace
+Test # 2569,521637,ben duckett,11,23,13,1,0,1,36.36363636363637,84.61,2,lbw,2,New Zealand,v New Zealand,Hamilton,14-Dec-24,matt henry,right_arm_medium_fast,490.0,away,523,pace
+Test # 2569,521637,ben duckett,4,7,4,1,0,1,100.0,100,2,bowled,4,New Zealand,v New Zealand,Hamilton,14-Dec-24,tim southee,right_arm_medium_fast,687.0,away,523,pace
+Test # 2584,521637,ben duckett,140,188,134,20,2,22,65.71428571428571,104.47,2,caught,1,England,v Zimbabwe,Nottingham,22-May-25,wessly madhevere,right_arm_off,830.0,home,568,pace
+Test # 2587,521637,ben duckett,62,129,94,9,0,9,58.06451612903226,65.95,2,bowled,2,England,v India,Leeds,20-Jun-25,jasprit bumrah,right_arm_fast,936.0,home,646,pace
+Test # 2587,521637,ben duckett,149,255,170,21,1,22,60.40268456375839,87.64,2,caught,4,England,v India,Leeds,20-Jun-25,shardul thakur,right_arm_medium_fast,737.0,home,646,pace
+Test # 2591,521637,ben duckett,0,14,5,0,0,0,-,0,2,caught,2,England,v India,Birmingham,2-Jul-25,akash deep,right_arm_medium_fast,994.0,home,586,pace
+Test # 2591,521637,ben duckett,25,8,15,5,0,5,80.0,166.66,1,bowled,4,England,v India,Birmingham,2-Jul-25,akash deep,right_arm_medium_fast,698.0,home,586,pace
+Test # 2594,521637,ben duckett,23,64,40,3,0,3,52.17391304347826,57.5,2,caught,1,England,v India,Lord's,10-Jul-25,nitish kumar reddy,right_arm_medium_fast,774.0,home,495,pace
+Test # 2594,521637,ben duckett,12,31,12,1,0,1,33.33333333333333,100,2,caught,3,England,v India,Lord's,10-Jul-25,mohammad siraj,right_arm_fast,362.0,home,495,pace
+Test # 2596,521637,ben duckett,94,204,100,13,0,13,55.319148936170215,94,2,caught,2,England,v India,Manchester,23-Jul-25,anshul kamboj,right_arm_medium_fast,1027.0,home,531,pace
+Test # 2598,521637,ben duckett,43,66,38,5,2,7,74.4186046511628,113.15,2,caught,2,England,v India,The Oval,31-Jul-25,akash deep,right_arm_medium_fast,471.0,home,523,pace
+Test # 2598,521637,ben duckett,54,112,83,6,0,6,44.44444444444444,65.06,2,caught,4,England,v India,The Oval,31-Jul-25,prasidh krishna,right_arm_medium_fast,763.0,home,523,pace

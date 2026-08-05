@@ -1,0 +1,39 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Country_x,Ground,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2385,16,625960,kyle jamieson,3,39,4,2.43,4,1,v India,New Zealand,Wellington,2020-02-21,,"left_hand,right_hand,right_hand,left_hand",560,home,New Zealand,533,pace
+Test # 2386,19,625960,kyle jamieson,7,45,0,2.36,4,3,v India,New Zealand,Wellington,2020-02-21,,,612,home,New Zealand,533,pace
+Test # 2387,14,625960,kyle jamieson,3,45,5,3.21,4,1,v India,New Zealand,Christchurch,2020-02-29,,"left_hand,right_hand,right_hand,left_hand,right_hand",412,home,New Zealand,548,pace
+Test # 2388,8,625960,kyle jamieson,4,18,0,2.25,3,3,v India,New Zealand,Christchurch,2020-02-29,,,455,home,New Zealand,548,pace
+Test # 2389,13,625960,kyle jamieson,3,25,2,1.92,3,2,v West Indies,New Zealand,Hamilton,2020-12-03,,"right_hand,right_hand",345,home,New Zealand,523,pace
+Test # 2390,12,625960,kyle jamieson,2,42,2,3.5,4,3,v West Indies,New Zealand,Hamilton,2020-12-03,,"left_hand,right_hand",510,home,New Zealand,523,pace
+Test # 2391,13,625960,kyle jamieson,4,34,5,2.61,4,2,v West Indies,New Zealand,Wellington,2020-12-11,,"left_hand,right_hand,right_hand,left_hand,right_hand",542,home,New Zealand,533,pace
+Test # 2392,15,625960,kyle jamieson,4,43,2,2.86,3,3,v West Indies,New Zealand,Wellington,2020-12-11,,"right_hand,right_hand",443,home,New Zealand,533,pace
+Test # 2393,23.2,625960,kyle jamieson,13,35,3,1.5,3,2,v Pakistan,New Zealand,Mount Maunganui,2020-12-26,"shan masood,muhammad rizwan,yasir shah","left_hand,right_hand,right_hand",434,home,New Zealand,523,pace
+Test # 2394,26,625960,kyle jamieson,13,35,2,1.34,3,4,v Pakistan,New Zealand,Mount Maunganui,2020-12-26,"haris sohail,yasir shah","left_hand,right_hand",870,home,New Zealand,523,pace
+Test # 2395,21,625960,kyle jamieson,8,69,5,3.28,3,1,v Pakistan,New Zealand,Christchurch,2021-01-03,"shan masood,muhammad rizwan,yasir shah,fawad alam,azhar ali","left_hand,right_hand,right_hand,left_hand,right_hand",662,home,New Zealand,548,pace
+Test # 2396,20,625960,kyle jamieson,6,48,6,2.4,3,3,v Pakistan,New Zealand,Christchurch,2021-01-03,"fawad alam,muhammad rizwan,azhar ali,shan masood,faheem ashraf,yasir shah","left_hand,right_hand,right_hand,left_hand,left_hand,right_hand",343,home,New Zealand,548,pace
+Test # 2397,26,625960,kyle jamieson,8,85,3,3.26,2,2,v England,England,Lord's,2021-06-02,,"left_hand,right_hand,right_hand",432,away,England,495,pace
+Test # 2398,15,625960,kyle jamieson,6,28,0,1.86,2,4,v England,England,Lord's,2021-06-02,,,536,away,England,495,pace
+Test # 2399,22,625960,kyle jamieson,12,31,5,1.4,3,1,v India,England,Southampton,2021-06-18,,"left_hand,right_hand,right_hand,left_hand,right_hand",643,away,England,559,pace
+Test # 2400,24,625960,kyle jamieson,10,30,2,1.25,3,3,v India,England,Southampton,2021-06-18,,"right_hand,right_hand",621,away,England,559,pace
+Test # 2401,23.2,625960,kyle jamieson,6,91,3,3.9,2,1,v India,India,Kanpur,2021-11-25,,"left_hand,right_hand,right_hand",765,away,India,381,spin
+Test # 2402,17,625960,kyle jamieson,6,40,3,2.35,2,3,v India,India,Kanpur,2021-11-25,,"right_hand,right_hand,right_hand",252,away,India,381,spin
+Test # 2403,12,625960,kyle jamieson,3,36,0,3,2,1,v India,India,Wankhede,2021-12-03,,,732,away,India,487,spin
+Test # 2404,8,625960,kyle jamieson,2,15,0,1.87,3,3,v India,India,Wankhede,2021-12-03,,,654,away,India,487,spin
+Test # 2405,35,625960,kyle jamieson,11,78,1,2.22,3,2,v Bangladesh,New Zealand,Mount Maunganui,2022-01-01,,left_hand,576,home,New Zealand,523,pace
+Test # 2406,3.5,625960,kyle jamieson,1,12,1,3.13,3,4,v Bangladesh,New Zealand,Mount Maunganui,2022-01-01,,left_hand,854,home,New Zealand,523,pace
+Test # 2407,9,625960,kyle jamieson,3,32,2,3.55,3,2,v Bangladesh,New Zealand,Christchurch,2022-01-09,,"right_hand,right_hand",921,home,New Zealand,548,pace
+Test # 2408,18,625960,kyle jamieson,4,82,4,4.55,3,3,v Bangladesh,New Zealand,Christchurch,2022-01-09,,"left_hand,right_hand,right_hand,left_hand",298,home,New Zealand,548,pace
+Test # 2409,11,625960,kyle jamieson,4,19,1,1.72,3,1,v South Africa,New Zealand,Christchurch,2022-02-17,,right_hand,789,home,New Zealand,548,pace
+Test # 2410,6,625960,kyle jamieson,0,24,1,4,3,3,v South Africa,New Zealand,Christchurch,2022-02-17,,right_hand,654,home,New Zealand,548,pace
+Test # 2411,27,625960,kyle jamieson,10,74,2,2.74,3,1,v South Africa,New Zealand,Christchurch,2022-02-25,,"left_hand,right_hand",664,home,New Zealand,548,pace
+Test # 2412,21,625960,kyle jamieson,2,81,2,3.85,3,3,v South Africa,New Zealand,Christchurch,2022-02-25,,"left_hand,right_hand",442,home,New Zealand,548,pace
+Test # 2413,7,625960,kyle jamieson,3,20,2,2.85,4,2,v England,England,Lord's,2022-06-02,,"right_hand,right_hand",843,away,England,495,pace
+Test # 2414,25,625960,kyle jamieson,4,79,4,3.16,3,4,v England,England,Lord's,2022-06-02,,"left_hand,right_hand,right_hand,left_hand",583,away,England,495,pace
+Test # 2415,16.3,625960,kyle jamieson,3,66,0,4,4,2,v England,England,Nottingham,2022-06-10,,,589,away,England,568,pace
+Test # 2416,DNB,625960,kyle jamieson,-,-,-,-,-,4,v England,England,Nottingham,2022-06-10,,,364,away,England,568,pace
+Test # 2417,17,625960,kyle jamieson,5,52,2,3.05,2,1,v Bangladesh,Bangladesh,Sylhet,2023-11-28,,"right_hand,right_hand",765,away,Bangladesh,543,spin
+Test # 2418,13,625960,kyle jamieson,3,25,0,1.92,2,3,v Bangladesh,Bangladesh,Sylhet,2023-11-28,,,353,away,Bangladesh,543,spin
+Test # 2419,4,625960,kyle jamieson,2,8,0,2,2,1,v Bangladesh,Bangladesh,Mirpur,2023-12-06,,,897,away,Bangladesh,480,spin
+Test # 2420,DNB,625960,kyle jamieson,-,-,-,-,-,3,v Bangladesh,Bangladesh,Mirpur,2023-12-06,,,766,away,Bangladesh,480,spin
+Test # 2421,15,625960,kyle jamieson,6,35,2,2.33,3,2,v South Africa,New Zealand,Mount Maunganui,2024-02-04,,"left_hand,right_hand",554,home,New Zealand,523,pace
+Test # 2422,17,625960,kyle jamieson,3,58,4,3.41,3,4,v South Africa,New Zealand,Mount Maunganui,2024-02-04,,"left_hand,right_hand,right_hand,left_hand",665,home,New Zealand,523,pace

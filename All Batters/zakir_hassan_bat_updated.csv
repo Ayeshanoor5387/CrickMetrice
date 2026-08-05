@@ -1,0 +1,27 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Opposition,Country_x,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2481,697059.0,zakir hassan,20,77,45.0,3.0,0.0,3,60.0,44.44,2.0,caught,2.0,v India,Bangladesh,Chattogram,14-Dec-22,mohammed siraj,right_arm_fast,554.0,home,520,spin
+Test # 2481,697059.0,zakir hassan,100,315,224.0,13.0,1.0,14,57.99999999999999,44.64,2.0,caught,4.0,v India,Bangladesh,Chattogram,14-Dec-22,ravichandran ashwin,right_arm_off,582.0,home,520,spin
+Test # 2484,697059.0,zakir hassan,15,71,34.0,1.0,0.0,1,26.666666666666668,44.11,2.0,caught,1.0,v India,Bangladesh,Mirpur,22-Dec-22,jaydev unadkat,left_arm_medium_fast,541.0,home,480,spin
+Test # 2484,697059.0,zakir hassan,51,188,135.0,5.0,0.0,5,39.21568627450981,37.77,2.0,caught,3.0,v India,Bangladesh,Mirpur,22-Dec-22,umesh yadav,right_arm_fast,376.0,home,480,spin
+Test # 2506,697059.0,zakir hassan,1,8,2.0,0.0,0.0,0,0.0,50.0,2.0,caught,1.0,v Afghanistan,Bangladesh,Mirpur,14-Jun-23,nijat masood,right_arm_medium_fast,528.0,home,480,spin
+Test # 2506,697059.0,zakir hassan,71,185,95.0,8.0,0.0,8,45.07042253521127,74.73,2.0,run out,3.0,v Afghanistan,Bangladesh,Mirpur,14-Jun-23,,,540.0,home,480,spin
+Test # 2516,697059.0,zakir hassan,12,60,41.0,1.0,0.0,1,33.33333333333333,29.26,2.0,bowled,1.0,v New Zealand,Bangladesh,Sylhet,28-Nov-23,ajaz patel,left_arm_orthodox,627.0,home,543,spin
+Test # 2516,697059.0,zakir hassan,17,53,30.0,2.0,0.0,2,47.05882352941176,56.66,2.0,lbw,3.0,v New Zealand,Bangladesh,Sylhet,28-Nov-23,ajaz patel,left_arm_orthodox,519.0,home,543,spin
+Test # 2517,697059.0,zakir hassan,8,45,24.0,1.0,0.0,1,50.0,33.33,2.0,caught,1.0,v New Zealand,Bangladesh,Mirpur,06-Dec-23,mitchell santner,left_arm_orthodox,352.0,home,480,spin
+Test # 2517,697059.0,zakir hassan,59,143,86.0,6.0,1.0,7,50.847457627118644,68.6,1.0,caught,3.0,v New Zealand,Bangladesh,Mirpur,06-Dec-23,ajaz patel,left_arm_orthodox,283.0,home,480,spin
+Test # 2536,697059.0,zakir hassan,9,12,8.0,2.0,0.0,2,88.88888888888889,112.5,2.0,lbw,2.0,v Sri Lanka,Bangladesh,Sylhet,22-Mar-24,vishwa fernando,left_arm_medium_fast,468.0,home,543,spin
+Test # 2536,697059.0,zakir hassan,19,39,22.0,2.0,0.0,2,42.10526315789473,86.36,2.0,caught,4.0,v Sri Lanka,Bangladesh,Sylhet,22-Mar-24,lahiru kumara,right_arm_fast,600.0,home,543,spin
+Test # 2537,697059.0,zakir hassan,54,152,104.0,8.0,0.0,8,59.25925925925925,51.92,2.0,bowled,2.0,v Sri Lanka,Bangladesh,Chattogram,30-Mar-24,vishwa fernando,left_arm_medium_fast,709.0,home,520,spin
+Test # 2537,697059.0,zakir hassan,19,69,39.0,2.0,0.0,2,42.10526315789473,48.71,2.0,caught,4.0,v Sri Lanka,Bangladesh,Chattogram,30-Mar-24,vishwa fernando,left_arm_medium_fast,475.0,home,520,spin
+Test # 2544,697059.0,zakir hassan,12,81,58.0,1.0,0.0,1,33.33333333333333,20.68,2.0,caught,2.0,v Pakistan,Pakistan,Rawalpindi,21-Aug-24,naseem shah,right_arm_medium_fast,1013.0,away,545,spin
+Test # 2544,697059.0,zakir hassan,15*,29,26.0,3.0,0.0,3,80.0,57.69,1.0,not out,4.0,v Pakistan,Pakistan,Rawalpindi,21-Aug-24,,,176.0,away,545,spin
+Test # 2547,697059.0,zakir hassan,1,28,16.0,0.0,0.0,0,0.0,6.25,2.0,caught,2.0,v Pakistan,Pakistan,Rawalpindi,30-Aug-24,khurram shahzad,right_arm_medium_fast,536.0,away,545,spin
+Test # 2547,697059.0,zakir hassan,40,60,39.0,3.0,2.0,5,60.0,102.56,1.0,bowled,4.0,v Pakistan,Pakistan,Rawalpindi,30-Aug-24,mir hamza,left_arm_medium_fast,357.0,away,545,spin
+Test # 2550,697059.0,zakir hassan,3,38,22.0,0.0,0.0,0,0.0,13.63,2.0,bowled,2.0,v India,India,Chennai,19-Sept-24,akash deep,right_arm_medium_fast,525.0,away,540,spin
+Test # 2550,697059.0,zakir hassan,33,72,47.0,5.0,1.0,6,78.78787878787878,70.21,1.0,caught,4.0,v India,India,Chennai,19-Sept-24,jasprit bumrah,right_arm_fast,521.0,away,540,spin
+Test # 2552,697059.0,zakir hassan,0,39,24.0,0.0,0.0,0,-,0.0,1.0,caught,1.0,v India,India,Kanpur,27-Sept-24,akash deep,right_arm_medium_fast,518.0,away,381,spin
+Test # 2552,697059.0,zakir hassan,10,30,15.0,1.0,0.0,1,40.0,66.66,2.0,lbw,3.0,v India,India,Kanpur,27-Sept-24,ravichandran ashwin,right_arm_off,244.0,away,381,spin
+Test # 2559,697059.0,zakir hassan,2,18,8.0,0.0,0.0,0,0.0,25.0,3.0,caught,2.0,v South Africa,Bangladesh,Chattogram,29-Oct-24,kagiso rabada,right_arm_fast,734.0,home,520,spin
+Test # 2559,697059.0,zakir hassan,7,-,26.0,0.0,0.0,0,0.0,26.92,3.0,stumped,3.0,v South Africa,Bangladesh,Chattogram,29-Oct-24,senuran muthusamy,left_arm_orthodox,143.0,home,520,spin
+Test # 2562,697059.0,zakir hassan,15,45,34.0,3.0,0.0,3,80.0,44.11,2.0,bowled,2.0,v West Indies,West Indies,North Sound,22-Nov-24,jayden  seales,right_arm_medium_fast,719.0,away,490,spin
+Test # 2562,697059.0,zakir hassan,0,3,4.0,0.0,0.0,0,-,0.0,2.0,bowled,4.0,v West Indies,West Indies,North Sound,22-Nov-24,kemar roach,right_arm_medium_fast,284.0,away,490,spin

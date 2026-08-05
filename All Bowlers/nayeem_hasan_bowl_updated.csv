@@ -1,0 +1,27 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Ground,Country_x,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2328,14,932635,nayeem hasan,2,61,5,4.35,5,2,v West Indies,Chattogram,Bangladesh,22-Nov-18,,,,home,Bangladesh,520.0,spin
+Test # 2328,7,932635,nayeem hasan,1,29,0,4.14,2,4,v West Indies,Chattogram,Bangladesh,22-Nov-18,,,,home,Bangladesh,520.0,spin
+Test # 2331,3,932635,nayeem hasan,0,9,0,3,3,2,v West Indies,Mirpur,Bangladesh,30-Nov-18,,,,home,Bangladesh,480.0,spin
+Test # 2331,14,932635,nayeem hasan,2,34,1,2.42,5,3,v West Indies,Mirpur,Bangladesh,30-Nov-18,,,,home,Bangladesh,480.0,spin
+Test # 2361,13,932635,nayeem hasan,0,43,2,3.3,4,1,v Afghanistan,Chattogram,Bangladesh,5-Sep-19,,,,home,Bangladesh,520.0,spin
+Test # 2361,17,932635,nayeem hasan,2,61,2,3.58,4,3,v Afghanistan,Chattogram,Bangladesh,5-Sep-19,,,,home,Bangladesh,520.0,spin
+Test # 2369,DNB,932635,nayeem hasan,-,-,-,-,-,2,v India,Eden Gardens,India,22-Nov-19,,,,away,,,
+Test # 2386,38,932635,nayeem hasan,9,70,4,1.84,3,1,v Zimbabwe,Mirpur,Bangladesh,22-Feb-20,,"right_hand_bat,right_hand_bat,right_hand_bat,left_hand_bat,",825.0,home,Bangladesh,480.0,spin
+Test # 2386,24,932635,nayeem hasan,6,82,5,3.41,1,3,v Zimbabwe,Mirpur,Bangladesh,22-Feb-20,,"right_hand_bat,right_hand_bat,right_hand_bat,left_hand_bat,left_hand_bat,",189.0,home,Bangladesh,480.0,spin
+Test # 2407,16,932635,nayeem hasan,1,54,2,3.37,5,2,v West Indies,Chattogram,Bangladesh,3-Feb-21,,"left_hand_bat,left_hand_bat,",689.0,home,Bangladesh,520.0,spin
+Test # 2407,34.3,932635,nayeem hasan,4,105,1,3.04,4,4,v West Indies,Chattogram,Bangladesh,3-Feb-21,,"left_hand_bat,",618.0,home,Bangladesh,520.0,spin
+Test # 2410,24,932635,nayeem hasan,3,74,0,3.08,3,1,v West Indies,Mirpur,Bangladesh,11-Feb-21,,,705.0,home,Bangladesh,480.0,spin
+Test # 2410,15.5,932635,nayeem hasan,5,34,3,2.14,2,3,v West Indies,Mirpur,Bangladesh,11-Feb-21,,"left_hand_bat,right_hand_bat,right_hand_bat,",330.0,home,Bangladesh,480.0,spin
+Test # 2462,30,932635,nayeem hasan,4,105,6,3.5,3,1,v Sri Lanka,Chattogram,Bangladesh,15-May-22,,"right_hand_bat,right_hand_bat,right_hand_bat,left_hand_bat,left_hand_bat,left_hand_bat",862.0,home,Bangladesh,520.0,spin
+Test # 2462,23,932635,nayeem hasan,5,79,0,3.43,1,3,v Sri Lanka,Chattogram,Bangladesh,15-May-22,,,260.0,home,Bangladesh,520.0,spin
+Test # 2516,24,932635,nayeem hasan,3,73,1,3.04,4,2,v New Zealand,Sylhet,Bangladesh,28-Nov-23,,left_hand_bat,627.0,home,Bangladesh,543.0,spin
+Test # 2516,17,932635,nayeem hasan,3,40,2,2.35,4,4,v New Zealand,Sylhet,Bangladesh,28-Nov-23,,"right_hand_bat,right_hand_bat,",627.0,home,Bangladesh,543.0,spin
+Test # 2517,4,932635,nayeem hasan,0,21,2,5.25,4,2,v New Zealand,Mirpur,Bangladesh,6-Dec-23,,"right_hand_bat,left_hand_bat,",352.0,home,Bangladesh,480.0,spin
+Test # 2517,3,932635,nayeem hasan,0,15,0,5,4,4,v New Zealand,Mirpur,Bangladesh,6-Dec-23,,,283.0,home,Bangladesh,480.0,spin
+Test # 2556,18,932635,nayeem hasan,1,49,0,2.72,4,2,v South Africa,Mirpur,Bangladesh,21-Oct-24,,,414.0,home,Bangladesh,480.0,spin
+Test # 2556,2,932635,nayeem hasan,0,20,0,10,4,4,v South Africa,Mirpur,Bangladesh,21-Oct-24,,,413.0,home,Bangladesh,480.0,spin
+Test # 2583,20,932635,nayeem hasan,9,42,2,2.1,5,1,v Zimbabwe,Chattogram,Bangladesh,28-Apr-25,,"left_hand_bat,left_hand_bat,",671.0,home,Bangladesh,520.0,spin
+Test # 2583,7,932635,nayeem hasan,1,34,1,4.85,4,3,v Zimbabwe,Chattogram,Bangladesh,28-Apr-25,,"right_hand_bat,",111.0,home,Bangladesh,520.0,spin
+Test # 2586,43.2,932635,nayeem hasan,4,121,5,2.79,4,2,v Sri Lanka,Galle,Sri Lanka,17-Jun-25,,"right_hand_bat,right_hand_bat,right_hand_bat,left_hand_bat,left_hand_bat,",980.0,away,Sri Lanka,518.0,spin
+Test # 2586,13,932635,nayeem hasan,4,29,1,2.23,3,4,v Sri Lanka,Galle,Sri Lanka,17-Jun-25,,right_hand_bat,357.0,away,Sri Lanka,518.0,spin
+Test # 2588,18,932635,nayeem hasan,4,87,3,4.83,5,2,v Sri Lanka,Colombo (SSC),Sri Lanka,25-Jun-25,,"right_hand_bat,right_hand_bat,left_hand_bat,",705.0,away,Sri Lanka,484.0,spin

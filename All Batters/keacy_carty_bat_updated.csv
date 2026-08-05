@@ -1,0 +1,15 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2542,820677,keacy carty,42,89,81,5,0,5,47.61904762,51.85,3,lbw,2,West Indies,v South Africa,Port of Spain,7-Aug-24,maharaj,left_arm_orthodox,590,home,478,spin
+Test # 2542,820677,keacy carty,31,170,54,4,0,4,51.61290323,57.4,3,caught,4,West Indies,v South Africa,Port of Spain,7-Aug-24,maharaj,left_arm_orthodox,374,home,478,spin
+Test # 2543,820677,keacy carty,26,48,37,4,1,5,84.61538462,70.27,3,caught,2,West Indies,v South Africa,Providence,15-Aug-24,burger,left_arm_medium_fast,304,home,386,spin
+Test # 2543,820677,keacy carty,17,114,47,3,0,3,70.58823529,36.17,3,bowled,4,West Indies,v South Africa,Providence,15-Aug-24,mulder,right_arm_medium_fast,468,home,386,spin
+Test # 2562,820677,keacy carty,0,13,8,0,0,0,-,0,3,caught,1,West Indies,v Bangladesh,North Sound,22-Nov-24,taskin ahmed,right_arm_fast,719,home,490,spin
+Test # 2562,820677,keacy carty,3,28,13,0,0,0,0,23.07,3,caught,3,West Indies,v Bangladesh,North Sound,22-Nov-24,taskin ahmed,right_arm_fast,284,home,490,spin
+Test # 2565,820677,keacy carty,40,199,115,1,0,1,10,34.78,3,caught,2,West Indies,v Bangladesh,Kingston,30-Nov-24,hasan mahmud,right_arm_medium_fast,310,home,382,spin
+Test # 2565,820677,keacy carty,14,48,43,1,0,1,28.57142857,32.55,3,caught,4,West Indies,v Bangladesh,Kingston,30-Nov-24,taskin ahmed,right_arm_fast,453,home,382,spin
+Test # 2577,820677,keacy carty,0,1,1,0,0,0,-,0,3,caught,2,Pakistan,v Pakistan,Multan,17-Jan-25,sajid khan,right_arm_off,367,away,504,spin
+Test # 2577,820677,keacy carty,6,7,6,1,0,1,66.66666667,100,3,caught,4,Pakistan,v Pakistan,Multan,17-Jan-25,sajid khan,right_arm_off,280,away,504,spin
+Test # 2589,820677,keacy carty,20,58,40,2,0,2,40,50,3,caught,2,West Indies,v Australia,Bridgetown,25-Jun-25,cummins,right_arm_fast,370,home,514,spin
+Test # 2589,820677,keacy carty,20,74,36,1,0,1,20,55.55,3,bowled,4,West Indies,v Australia,Bridgetown,25-Jun-25,hazlewood,left_arm_fast,451,home,514,spin
+Test # 2592,820677,keacy carty,6,34,12,0,0,0,0,50,3,caught,2,West Indies,v Australia,St George's,3-Jul-25,cummins,right_arm_fast,539,home,380,spin
+Test # 2592,820677,keacy carty,10,27,20,1,0,1,40,50,3,caught,4,West Indies,v Australia,St George's,3-Jul-25,starc,left_arm_fast,386,home,380,spin

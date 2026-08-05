@@ -1,0 +1,22 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Country_x,Ground,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2529,18.2,1211825,will o'rourke,4,59,4,3.21,3,1,v South Africa,New Zealand,Hamilton,2/13/2024,,"left_hand,right_hand,right_hand,right_hand",457,home,New Zealand,523,pace
+Test # 2529,13.5,1211825,will o'rourke,4,34,5,2.45,4,3,v South Africa,New Zealand,Hamilton,2/13/2024,,"left_hand,right_hand,right_hand,right_hand,right_hand",494,home,New Zealand,523,pace
+Test # 2533,27,1211825,will o'rourke,10,87,2,3.22,3,1,v Australia,New Zealand,Wellington,2/29/2024,,"right_hand,right_hand",567,home,New Zealand,533,pace
+Test # 2533,7.5,1211825,will o'rourke,4,11,0,1.4,4,3,v Australia,New Zealand,Wellington,2/29/2024,,,423,home,New Zealand,533,pace
+Test # 2549,18.5,1211825,will o'rourke,4,55,5,2.92,2,1,v Sri Lanka,Sri Lanka,Galle,9/18/2024,,"left_hand,right_hand,right_hand,right_hand,right_hand",432,away,Sri Lanka,518,spin
+Test # 2549,17,1211825,will o'rourke,2,49,3,2.88,1,3,v Sri Lanka,Sri Lanka,Galle,9/18/2024,,"left_hand,right_hand,right_hand",566,away,Sri Lanka,518,spin
+Test # 2551,17,1211825,will o'rourke,1,81,0,4.76,2,1,v Sri Lanka,Sri Lanka,Galle,9/26/2024,,,343,away,Sri Lanka,518,spin
+Test # 2555,12,1211825,will o'rourke,6,22,4,1.83,3,1,v India,India,Bengaluru,10/16/2024,,"right_hand,right_hand,left_hand,left_hand",785,away,India,548,spin
+Test # 2555,21,1211825,will o'rourke,4,92,3,4.38,3,3,v India,India,Bengaluru,10/16/2024,,"left_hand,right_hand,right_hand",423,away,India,548,spin
+Test # 2557,3,1211825,will o'rourke,2,5,0,1.66,2,2,v India,India,Pune,10/24/2024,,,643,away,India,645,spin
+Test # 2557,1,1211825,will o'rourke,0,5,0,5,2,4,v India,India,Pune,10/24/2024,,,733,away,India,645,spin
+Test # 2560,2,1211825,will o'rourke,1,5,0,2.5,2,2,v India,India,Wankhede,11/1/2024,,,467,away,India,487,spin
+Test # 2560,DNB,1211825,will o'rourke,-,-,-,-,-,4,v India,India,Wankhede,11/1/2024,,,574,away,India,487,spin
+Test # 2564,25,1211825,will o'rourke,2,138,1,5.52,4,2,v England,New Zealand,Christchurch,11/28/2024,,right_hand,735,home,New Zealand,548,pace
+Test # 2564,3,1211825,will o'rourke,0,27,1,9,4,4,v England,New Zealand,Christchurch,11/28/2024,,left_hand,263,home,New Zealand,548,pace
+Test # 2567,12,1211825,will o'rourke,1,49,3,4.08,4,1,v England,New Zealand,Wellington,12/6/2024,,"right_hand,right_hand,left_hand,left_hand",533,home,New Zealand,533,pace
+Test # 2567,18.3,1211825,will o'rourke,0,104,1,5.62,4,3,v England,New Zealand,Wellington,12/6/2024,,left_hand,432,home,New Zealand,533,pace
+Test # 2569,8,1211825,will o'rourke,2,33,3,4.12,3,2,v England,New Zealand,Hamilton,12/14/2024,,"left_hand,right_hand,right_hand",684,home,New Zealand,523,pace
+Test # 2569,12,1211825,will o'rourke,5,37,1,3.08,3,4,v England,New Zealand,Hamilton,12/14/2024,,right_hand,456,home,New Zealand,523,pace
+Test # 2597,13,1211825,will o'rourke,3,26,0,2,2,1,v Zimbabwe,Zimbabwe,Bulawayo,7/30/2025,,,411,away,Zimbabwe,456,spin
+Test # 2597,10,1211825,will o'rourke,4,28,3,2.8,2,3,v Zimbabwe,Zimbabwe,Bulawayo,7/30/2025,,"left_hand,right_hand,right_hand",311,away,Zimbabwe,456,spin

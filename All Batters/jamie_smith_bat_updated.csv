@@ -1,0 +1,27 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2538,1096092,jamie smith,70,148,119,8,2,10,62.857142857142854,58.82,7,caught,2,England,v West Indies,Lord's,10-Jul-24,jayden seales,right_arm_medium_fast,492,home,495,pace
+Test # 2539,1096092,jamie smith,36,80,54,2,2,4,55.55555555555556,66.66,7,caught,1,England,v West Indies,Nottingham,18-Jul-24,kavem hodge,left_arm_orthodox,873,home,568,pace
+Test # 2539,1096092,jamie smith,6,7,7,0,0,0,0.0,85.71,7,caught,3,England,v West Indies,Nottingham,18-Jul-24,kevin sinclair,right_arm_off,568,home,568,pace
+Test # 2541,1096092,jamie smith,95,155,109,12,1,13,56.84210526315789,87.15,8,bowled,2,England,v West Indies,Birmingham,26-Jul-24,shamar joseph,left_arm_fast,658,home,586,pace
+Test # 2541,1096092,jamie smith,DNB,-,-,-,-,0,-,-,-,-,4,England,v West Indies,Birmingham,26-Jul-24,,,262,home,586,pace
+Test # 2545,1096092,jamie smith,111,225,148,8,1,9,34.234234234234236,75,6,caught,2,England,v Sri Lanka,Manchester,21-Aug-24,prabath jayasuriya,left_arm_orthodox,594,home,531,pace
+Test # 2545,1096092,jamie smith,39,63,48,4,1,5,56.41025641025641,81.25,6,bowled,4,England,v Sri Lanka,Manchester,21-Aug-24,asitha fernando,right_arm_medium_fast,531,home,531,pace
+Test # 2546,1096092,jamie smith,21,67,57,4,0,4,76.19047619047619,36.84,6,caught,1,England,v Sri Lanka,Lord's,29-Aug-24,milan rathnayake,right_arm_medium_fast,623,home,495,pace
+Test # 2546,1096092,jamie smith,26,36,34,3,0,3,46.15384615384615,76.47,6,lbw,3,England,v Sri Lanka,Lord's,29-Aug-24,prabath jayasuriya,left_arm_orthodox,543,home,495,pace
+Test # 2548,1096092,jamie smith,16,33,31,2,0,2,50.0,51.61,6,caught,1,England,v Sri Lanka,The Oval,6-Sep-24,vishwa fernando,left_arm_medium_fast,588,home,523,pace
+Test # 2548,1096092,jamie smith,67,84,50,10,1,11,68.65671641791045,134,6,caught,3,England,v Sri Lanka,The Oval,6-Sep-24,vishwa fernando,left_arm_medium_fast,375,home,523,pace
+Test # 2553,1096092,jamie smith,31,31,24,2,1,3,45.16129032258064,129.16,6,caught,2,Pakistan,v Pakistan,Multan,7-Oct-24,naseem shah,right_arm_fast,1379,away,504,spin
+Test # 2554,1096092,jamie smith,21,58,55,2,0,2,38.095238095238095,38.18,7,caught,2,Pakistan,v Pakistan,Multan,15-Oct-24,noman ali,left_arm_orthodox,657,away,504,spin
+Test # 2554,1096092,jamie smith,6,10,10,1,0,1,66.66666666666666,60,7,caught,4,Pakistan,v Pakistan,Multan,15-Oct-24,noman ali,left_arm_orthodox,365,away,504,spin
+Test # 2558,1096092,jamie smith,89,123,119,5,6,11,62.92134831460674,74.78,7,caught,1,Pakistan,v Pakistan,Rawalpindi,24-Oct-24,zahid mahmood,right_arm_leg,611,away,545,spin
+Test # 2558,1096092,jamie smith,3,10,16,0,0,0,0.0,18.75,7,bowled,3,Pakistan,v Pakistan,Rawalpindi,24-Oct-24,sajid khan,right_arm_off,149,away,545,spin
+Test # 2584,1096092,jamie smith,4*,8,4,1,0,1,100.0,100,7,not out,1,England,v Zimbabwe,Nottingham,22-May-25,,,830,home,568,pace
+Test # 2587,1096092,jamie smith,40,59,52,5,1,6,65.0,76.92,7,caught,2,England,v India,Leeds,20-Jun-25,prasidh krishna,right_arm_medium_fast,936,home,646,pace
+Test # 2587,1096092,jamie smith,44*,54,55,4,2,6,63.63636363636363,80,7,not out,4,England,v India,Leeds,20-Jun-25,,,737,home,646,pace
+Test # 2591,1096092,jamie smith,184*,295,207,21,4,25,58.69565217391305,88.88,7,not out,2,England,v India,Birmingham,2-Jul-25,,,994,home,586,pace
+Test # 2591,1096092,jamie smith,88,145,99,9,4,13,68.18181818181817,88.88,7,caught,4,England,v India,Birmingham,2-Jul-25,akash deep,right_arm_medium_fast,698,home,586,pace
+Test # 2594,1096092,jamie smith,51,106,56,6,0,6,47.05882352941176,91.07,7,caught,1,England,v India,Lord's,10-Jul-25,mohammed siraj,right_arm_medium_fast,774,home,495,pace
+Test # 2594,1096092,jamie smith,8,12,14,0,0,0,0.0,57.14,7,bowled,3,England,v India,Lord's,10-Jul-25,washington sundar,right_arm_off,362,home,495,pace
+Test # 2596,1096092,jamie smith,9,27,19,1,0,1,44.44444444444444,47.36,7,caught,2,England,v India,Manchester,23-Jul-25,jasprit bumrah,right_arm_off,1027,home,531,pace
+Test # 2598,1096092,jamie smith,8,21,22,1,0,1,50.0,36.36,7,caught,2,England,v India,The Oval,31-Jul-25,prasidh krishna,right_arm_medium_fast,471,home,523,pace
+Test # 2598,1096092,jamie smith,2,39,20,0,0,0,0.0,10,7,caught,4,England,v India,The Oval,31-Jul-25,mohammed siraj,right_arm_medium_fast,763,home,523,pace

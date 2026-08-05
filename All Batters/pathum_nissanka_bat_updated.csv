@@ -1,0 +1,33 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2416,1028655.0,pathum nissanka,9,24,12,2,0,2,88.88888888888889,75,6,caught,1.0,West Indies,v West Indies,North Sound,21-Mar-21,kemar roach,right_arm_medium_fast,440.0,away,490,spin
+Test # 2416,1028655.0,pathum nissanka,103,341,252,6,0,6,23.300970873786408,40.87,6,caught,3.0,West Indies,v West Indies,North Sound,21-Mar-21,rahkeem cornwall,right_arm_off,712.0,away,490,spin
+Test # 2417,1028655.0,pathum nissanka,51,192,131,4,0,4,31.372549019607842,38.93,6,caught,2.0,West Indies,v West Indies,North Sound,29-Mar-21,kemar roach,right_arm_medium_fast,612.0,away,490,spin
+Test # 2417,1028655.0,pathum nissanka,DNB,-,-,-,-,0,-,-,-,-,4.0,West Indies,v West Indies,North Sound,29-Mar-21,-,,473.0,away,490,spin
+Test # 2418,1028655.0,pathum nissanka,12,34,23,1,0,1,33.33333333333333,52.17,6,caught,2.0,Sri Lanka,v Bangladesh,Pallekele,21-Apr-21,ebadot hossain,right_arm_medium_fast,1189.0,home,603,spin
+Test # 2419,1028655.0,pathum nissanka,30,85,84,3,0,3,40.0,35.71,6,bowled,1.0,Sri Lanka,v Bangladesh,Pallekele,29-Apr-21,taskin ahmed,right_arm_fast,744.0,home,603,spin
+Test # 2419,1028655.0,pathum nissanka,24,44,31,2,0,2,33.33333333333333,77.41,6,caught,3.0,Sri Lanka,v Bangladesh,Pallekele,29-Apr-21,taijul islam,left_arm_orthodox,421.0,home,603,spin
+Test # 2434,1028655.0,pathum nissanka,56,206,140,7,0,7,50.0,40,1,caught,1.0,Sri Lanka,v West Indies,Galle,21-Nov-21,shannon gabriel,right_arm_fast,616.0,home,518,spin
+Test # 2434,1028655.0,pathum nissanka,3,12,11,0,0,0,0.0,27.27,1,caught,3.0,Sri Lanka,v West Indies,Galle,21-Nov-21,rahkeem cornwall,right_arm_off,351.0,home,518,spin
+Test # 2437,1028655.0,pathum nissanka,73,199,148,5,1,6,35.61643835616438,49.32,1,lbw,1.0,Sri Lanka,v West Indies,Galle,29-Nov-21,veerasammy permaul,left_arm_orthodox,457.0,home,518,spin
+Test # 2437,1028655.0,pathum nissanka,66,217,154,4,0,4,24.242424242424242,42.85,2,lbw,3.0,Sri Lanka,v West Indies,Galle,29-Nov-21,roston chase,right_arm_off,477.0,home,518,spin
+Test # 2452,1028655.0,pathum nissanka,61*,202,133,11,0,11,72.1311475409836,45.86,3,not out,2.0,India,v India,Mohali,04-Mar-22,,,748.0,away,463,spin
+Test # 2452,1028655.0,pathum nissanka,6,16,19,1,0,1,66.66666666666666,31.57,3,caught,3.0,India,v India,Mohali,04-Mar-22,ravichandran ashwin,right_arm_off,178.0,away,463,spin
+Test # 2469,1028655.0,pathum nissanka,23,55,44,3,0,3,52.17391304347826,52.27,1,caught,1.0,Sri Lanka,v Australia,Galle,29-Jun-22,pat cummins,right_arm_fast,533.0,home,518,spin
+Test # 2469,1028655.0,pathum nissanka,14,32,19,1,0,1,28.57142857142857,73.68,1,lbw,3.0,Sri Lanka,v Australia,Galle,29-Jun-22,mitchell swepson,right_arm_leg,123.0,home,518,spin
+Test # 2471,1028655.0,pathum nissanka,6,38,25,0,0,0,0.0,24,1,caught,2.0,Sri Lanka,v Australia,Galle,08-Jul-22,nathan lyon,right_arm_off,918.0,home,518,spin
+Test # 2546,1028655.0,pathum nissanka,12,15,18,1,0,1,33.33333333333333,66.66,3,caught,2.0,England,v England,Lord's,29-Aug-24,olly stone,right_arm_off,623.0,away,495,pace
+Test # 2546,1028655.0,pathum nissanka,14,31,24,3,0,3,85.71428571428571,58.33,3,caught,4.0,England,v England,Lord's,29-Aug-24,olly stone,right_arm_off,543.0,away,495,pace
+Test # 2548,1028655.0,pathum nissanka,64,75,51,9,0,9,56.25,125.49,1,caught,2.0,England,v England,The Oval,06-Sept-24,josh hull,left_arm_medium_fast,588.0,away,523,pace
+Test # 2548,1028655.0,pathum nissanka,127*,190,124,13,2,15,50.39370078740157,102.41,1,not out,4.0,England,v England,The Oval,06-Sept-24,gus atkinson,right_arm_medium_fast,375.0,away,523,pace
+Test # 2549,1028655.0,pathum nissanka,27,31,25,5,0,5,74.07407407407408,108,1,bowled,1.0,Sri Lanka,v New Zealand,Galle,18-Sept-24,glenn phillips,right_arm_off,645.0,home,518,spin
+Test # 2549,1028655.0,pathum nissanka,2,12,10,0,0,0,0.0,20,1,caught,3.0,Sri Lanka,v New Zealand,Galle,18-Sept-24,will o�rourke,right_arm_fast,520.0,home,518,spin
+Test # 2551,1028655.0,pathum nissanka,1,5,3,0,0,0,0.0,33.33,1,caught,1.0,Sri Lanka,v New Zealand,Galle,26-Sept-24,tim southee,right_arm_medium_fast,690.0,home,518,spin
+Test # 2563,1028655.0,pathum nissanka,3,15,12,0,0,0,0.0,25,1,caught,2.0,South Africa,v South Africa,Durban,27-Nov-24,marco jansen,left_arm_fast,233.0,away,450,pace
+Test # 2563,1028655.0,pathum nissanka,23,47,31,4,0,4,69.56521739130434,74.19,1,lbw,4.0,South Africa,v South Africa,Durban,27-Nov-24,gerald coetzee,right_arm_fast,648.0,away,450,pace
+Test # 2566,1028655.0,pathum nissanka,89,236,157,11,1,12,56.17977528089888,56.68,1,bowled,2.0,South Africa,v South Africa,Gqeberha,05-Dec-24,keshav maharaj,left_arm_orthodox,686.0,away,456,pace
+Test # 2566,1028655.0,pathum nissanka,18,54,44,4,0,4,88.88888888888889,40.9,1,caught,4.0,South Africa,v South Africa,Gqeberha,05-Dec-24,dane paterson,right_arm_medium_fast,555.0,away,456,pace
+Test # 2580,1028655.0,pathum nissanka,11,33,31,2,0,2,72.72727272727273,35.48,1,bowled,1.0,Sri Lanka,v Australia,Galle,06-Feb-25,nathan lyon,right_arm_off,671.0,home,518,spin
+Test # 2580,1028655.0,pathum nissanka,8,7,8,2,0,2,100.0,100,1,bowled,3.0,Sri Lanka,v Australia,Galle,06-Feb-25,matthew kuhnemann,left_arm_orthodox,306.0,home,518,spin
+Test # 2586,1028655.0,pathum nissanka,187,344,256,23,1,24,52.406417112299465,73.04,1,bowled,2.0,Sri Lanka,v Bangladesh,Galle,17-Jun-25,hasan mahmud,right_arm_medium_fast,980.0,home,518,spin
+Test # 2586,1028655.0,pathum nissanka,24,27,25,4,0,4,66.66666666666666,96,1,caught,4.0,Sri Lanka,v Bangladesh,Galle,17-Jun-25,nayeem hasan,right_arm_off,357.0,home,518,spin
+Test # 2588,1028655.0,pathum nissanka,158,377,254,19,0,19,48.10126582278481,62.2,1,caught,2.0,Sri Lanka,v Bangladesh,Colombo (SSC),25-Jun-25,taijul islam,left_arm_orthodox,705.0,home,484,spin

@@ -1,0 +1,76 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Country_x,Ground,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2215,24.0,670031,alzarri joseph,6,69,3,2.87,2,1,v India,West Indies,Gros Islet,9-Aug-16,,,,home,West Indies,339.0,spin
+Test # 2215,4.0,670031,alzarri joseph,0,23,0,5.75,2,3,v India,West Indies,Gros Islet,9-Aug-16,,,,home,West Indies,339.0,spin
+Test # 2229,16.5,670031,alzarri joseph,5,57,2,3.38,2,1,v Pakistan,UAE,Sharjah,30-Oct-16,,,,away,,,
+Test # 2229,14.0,670031,alzarri joseph,3,41,0,2.92,2,3,v Pakistan,UAE,Sharjah,30-Oct-16,,,,away,,,
+Test # 2259,31.0,670031,alzarri joseph,8,71,3,2.29,2,2,v Pakistan,West Indies,Kingston,21-Apr-17,,,,home,West Indies,382.0,spin
+Test # 2259,3.0,670031,alzarri joseph,1,6,1,2.0,2,4,v Pakistan,West Indies,Kingston,21-Apr-17,,,,home,West Indies,382.0,spin
+Test # 2260,19.0,670031,alzarri joseph,5,48,0,2.52,2,2,v Pakistan,West Indies,Bridgetown,30-Apr-17,,,,home,West Indies,514.0,spin
+Test # 2260,12.0,670031,alzarri joseph,1,42,2,3.5,2,4,v Pakistan,West Indies,Bridgetown,30-Apr-17,,,,home,West Indies,514.0,spin
+Test # 2261,27.0,670031,alzarri joseph,9,64,1,2.37,2,1,v Pakistan,West Indies,Roseau,10-May-17,,,,home,West Indies,345.0,spin
+Test # 2261,15.0,670031,alzarri joseph,3,53,3,3.53,2,3,v Pakistan,West Indies,Roseau,10-May-17,,,,home,West Indies,345.0,spin
+Test # 2270,22.0,670031,alzarri joseph,3,109,0,4.95,2,1,v England,England,Birmingham,17-Aug-17,,,,away,England,586.0,pace
+Test # 2342,4.2,670031,alzarri joseph,1,20,2,4.61,4,2,v England,West Indies,Bridgetown,23-Jan-19,,,,home,West Indies,514.0,spin
+Test # 2342,12.0,670031,alzarri joseph,4,35,1,2.91,5,4,v England,West Indies,Bridgetown,23-Jan-19,,,,home,West Indies,514.0,spin
+Test # 2344,10.0,670031,alzarri joseph,3,38,2,3.8,3,1,v England,West Indies,North Sound,31-Jan-19,,,,home,West Indies,490.0,spin
+Test # 2344,7.0,670031,alzarri joseph,4,12,2,1.71,4,3,v England,West Indies,North Sound,31-Jan-19,,,,home,West Indies,490.0,spin
+Test # 2346,17.0,670031,alzarri joseph,2,61,2,3.58,3,1,v England,West Indies,Gros Islet,9-Feb-19,,,,home,West Indies,339.0,spin
+Test # 2346,16.0,670031,alzarri joseph,2,72,1,4.5,4,3,v England,West Indies,Gros Islet,9-Feb-19,,,,home,West Indies,339.0,spin
+Test # 2388,13.0,670031,alzarri joseph,4,53,0,4.07,3,1,v England,England,Southampton,8-Jul-20,,,522.0,away,England,559.0,pace
+Test # 2388,18.0,670031,alzarri joseph,2,45,2,2.5,5,3,v England,England,Southampton,8-Jul-20,,"right_hand_bat,right_hand_bat",513.0,away,England,559.0,pace
+Test # 2389,23.1,670031,alzarri joseph,5,70,1,3.02,3,1,v England,England,Manchester,16-Jul-20,,right_hand_bat,756.0,away,England,531.0,pace
+Test # 2389,2.0,670031,alzarri joseph,0,14,0,7.0,4,3,v England,England,Manchester,16-Jul-20,,,327.0,away,England,531.0,pace
+Test # 2394,31.0,670031,alzarri joseph,8,99,1,3.19,4,1,v New Zealand,New Zealand,Hamilton,3-Dec-20,,right_hand_bat,657.0,away,New Zealand,523.0,pace
+Test # 2395,22.0,670031,alzarri joseph,2,109,3,4.95,3,1,v New Zealand,New Zealand,Wellington,11-Dec-20,,"right_hand_bat,right_hand_bat,left_hand_bat",591.0,away,New Zealand,533.0,pace
+Test # 2410,17.5,670031,alzarri joseph,3,60,2,3.36,3,2,v Bangladesh,Bangladesh,Mirpur,11-Feb-21,,"right_hand_bat,left_hand_bat",591.0,away,Bangladesh,480.0,spin
+Test # 2410,2.0,670031,alzarri joseph,0,16,0,8.0,2,4,v Bangladesh,Bangladesh,Mirpur,11-Feb-21,,,317.0,away,Bangladesh,480.0,spin
+Test # 2416,11.0,670031,alzarri joseph,2,32,0,2.9,4,1,v Sri Lanka,West Indies,North Sound,21-Mar-21,,,271.0,home,West Indies,490.0,spin
+Test # 2416,21.0,670031,alzarri joseph,2,83,1,3.95,4,3,v Sri Lanka,West Indies,North Sound,21-Mar-21,,right_hand_bat,712.0,home,West Indies,490.0,spin
+Test # 2417,22.0,670031,alzarri joseph,4,64,2,2.9,3,2,v Sri Lanka,West Indies,North Sound,29-Mar-21,,"right_hand_bat,left_hand_bat",612.0,home,West Indies,490.0,spin
+Test # 2417,10.0,670031,alzarri joseph,2,33,1,3.3,5,4,v Sri Lanka,West Indies,North Sound,29-Mar-21,,left_hand_bat,473.0,home,West Indies,490.0,spin
+Test # 2431,18.0,670031,alzarri joseph,1,75,0,4.16,3,1,v Pakistan,West Indies,Kingston,20-Aug-21,,,452.0,home,West Indies,382.0,spin
+Test # 2431,4.2,670031,alzarri joseph,0,24,2,5.53,4,3,v Pakistan,West Indies,Kingston,20-Aug-21,"babar azam,abid ali","right_hand_bat,right_hand_bat",219.0,home,West Indies,382.0,spin
+Test # 2454,20.3,670031,alzarri joseph,2,70,2,3.41,4,1,v England,West Indies,North Sound,8-Mar-22,,"right_hand_bat,right_hand_bat",686.0,home,West Indies,490.0,spin
+Test # 2454,23.2,670031,alzarri joseph,3,78,3,3.34,4,3,v England,West Indies,North Sound,8-Mar-22,,"right_hand_bat,right_hand_bat,right_hand_bat",496.0,home,West Indies,490.0,spin
+Test # 2457,23.0,670031,alzarri joseph,1,109,1,4.73,3,1,v England,West Indies,Bridgetown,16-Mar-22,,right_hand_bat,918.0,home,West Indies,514.0,spin
+Test # 2457,6.0,670031,alzarri joseph,0,45,1,7.5,6,3,v England,West Indies,Bridgetown,16-Mar-22,,right_hand_bat,320.0,home,West Indies,514.0,spin
+Test # 2459,18.0,670031,alzarri joseph,6,33,2,1.83,5,1,v England,West Indies,St George's,24-Mar-22,,"left_hand_bat,right_hand_bat",501.0,home,West Indies,380.0,spin
+Test # 2459,16.0,670031,alzarri joseph,3,38,1,2.37,5,3,v England,West Indies,St George's,24-Mar-22,,right_hand_bat,148.0,home,West Indies,380.0,spin
+Test # 2466,8.5,670031,alzarri joseph,2,33,3,3.73,3,1,v Bangladesh,West Indies,North Sound,16-Jun-22,,"left_hand_bat,left_hand_bat,right_hand_bat",368.0,home,West Indies,490.0,spin
+Test # 2466,19.0,670031,alzarri joseph,6,55,3,2.89,3,3,v Bangladesh,West Indies,North Sound,16-Jun-22,,"left_hand_bat,right_hand_bat,left_hand_bat",333.0,home,West Indies,490.0,spin
+Test # 2468,15.0,670031,alzarri joseph,1,50,3,3.33,3,1,v Bangladesh,West Indies,Gros Islet,24-Jun-22,,"left_hand_bat,right_hand_bat,right_hand_bat",642.0,home,West Indies,339.0,spin
+Test # 2468,14.0,670031,alzarri joseph,2,57,3,4.07,2,3,v Bangladesh,West Indies,Gros Islet,24-Jun-22,,"left_hand_bat,left_hand_bat,right_hand_bat",199.0,home,West Indies,339.0,spin
+Test # 2477,24.0,670031,alzarri joseph,4,83,0,3.45,3,1,v Australia,Austrailia,Perth,30-Nov-22,,,881.0,away,Australia,698.0,pace
+Test # 2477,10.0,670031,alzarri joseph,1,42,0,4.2,2,3,v Australia,Austrailia,Perth,30-Nov-22,,,515.0,away,Australia,698.0,pace
+Test # 2479,31.0,670031,alzarri joseph,4,107,2,3.45,1,1,v Australia,Austrailia,Adelaide,8-Dec-22,,"right_hand_bat,left_hand_bat",725.0,away,Australia,491.0,pace
+Test # 2479,7.0,670031,alzarri joseph,0,33,3,4.71,1,3,v Australia,Austrailia,Adelaide,8-Dec-22,,"right_hand_bat,left_hand_bat,right_hand_bat",276.0,away,Australia,491.0,pace
+Test # 2489,26.0,670031,alzarri joseph,2,75,3,2.88,2,2,v Zimbabwe,Zimbabwe,Bulawayo,4-Feb-23,,"right_hand_bat,right_hand_bat,right_hand_bat",826.0,away,Zimbabwe,456.0,spin
+Test # 2489,5.0,670031,alzarri joseph,0,19,0,3.8,3,4,v Zimbabwe,Zimbabwe,Bulawayo,4-Feb-23,,,337.0,away,Zimbabwe,456.0,spin
+Test # 2491,9.0,670031,alzarri joseph,1,29,1,3.22,1,1,v Zimbabwe,Zimbabwe,Bulawayo,12-Feb-23,,right_hand_bat,407.0,away,Zimbabwe,456.0,spin
+Test # 2491,7.0,670031,alzarri joseph,2,23,1,3.28,1,3,v Zimbabwe,Zimbabwe,Bulawayo,12-Feb-23,,right_hand_bat,173.0,away,Zimbabwe,456.0,spin
+Test # 2495,18.3,670031,alzarri joseph,0,81,5,4.37,2,1,v South Africa,South Africa,Centurion,28-Feb-23,,"right_hand_bat,left_hand_bat,right_hand_bat,left_hand_bat,left_hand_bat",554.0,away,South Africa,506.0,pace
+Test # 2495,8.0,670031,alzarri joseph,0,30,2,3.75,2,3,v South Africa,South Africa,Centurion,28-Feb-23,,"right_hand_bat,right_hand_bat",275.0,away,South Africa,506.0,pace
+Test # 2497,18.2,670031,alzarri joseph,3,60,3,3.27,2,1,v South Africa,South Africa,Johannesburg,8-Mar-23,,"left_hand_bat,right_hand_bat,right_hand_bat",571.0,away,South Africa,473.0,pace
+Test # 2497,14.0,670031,alzarri joseph,1,49,2,3.5,2,3,v South Africa,South Africa,Johannesburg,8-Mar-23,,"right_hand_bat,right_hand_bat",427.0,away,South Africa,473.0,pace
+Test # 2510,18.2,670031,alzarri joseph,2,80,1,4.36,2,2,v India,West Indies,Roseau,12-Jul-23,,left_hand_bat,571.0,home,West Indies,345.0,spin
+Test # 2513,22.0,670031,alzarri joseph,0,97,0,4.4,2,1,v India,West Indies,Port of Spain,20-Jul-23,,,693.0,home,West Indies,478.0,spin
+Test # 2513,4.0,670031,alzarri joseph,0,37,0,9.25,2,3,v India,West Indies,Port of Spain,20-Jul-23,,,257.0,home,West Indies,478.0,spin
+Test # 2523,18.0,670031,alzarri joseph,2,55,1,3.05,2,2,v Australia,Austrailia,Adelaide,17-Jan-24,,left _hand _bat,471.0,away,Australia,491.0,pace
+Test # 2523,3.0,670031,alzarri joseph,0,12,0,4.0,2,4,v Australia,Austrailia,Adelaide,17-Jan-24,,,146.0,away,Australia,491.0,pace
+Test # 2524,14.0,670031,alzarri joseph,0,84,4,6.0,2,2,v Australia,Austrailia,Brisbane,25-Jan-24,,"right_hand_bat,right_hand_bat,right_hand_bat,left_hand_bat,",600.0,away,Australia,472.0,pace
+Test # 2524,17.0,670031,alzarri joseph,1,62,2,3.64,2,4,v Australia,Austrailia,Brisbane,25-Jan-24,,"left _hand _bat,right _hand _bat",400.0,away,Australia,472.0,pace
+Test # 2538,18.0,670031,alzarri joseph,1,106,1,5.88,1,2,v England,England,Lord's,10-Jul-24,,right_hand_bat,492.0,away,England,495.0,pace
+Test # 2539,15.3,670031,alzarri joseph,1,98,3,6.32,1,1,v England,England,Nottingham,18-Jul-24,,"right_hand_bat,right_hand_bat,right_hand_bat",873.0,away,England,568.0,pace
+Test # 2539,20.0,670031,alzarri joseph,0,103,2,5.15,1,3,v England,England,Nottingham,18-Jul-24,,"right_hand_bat,right_hand_bat,",568.0,away,England,568.0,pace
+Test # 2541,17.4,670031,alzarri joseph,2,122,4,6.9,1,2,v England,England,Birmingham,26-Jul-24,,"left_hand_bat,left_hand_bat,left_hand_bat,right_hand_bat,",658.0,away,England,586.0,pace
+Test # 2541,3.0,670031,alzarri joseph,0,25,0,8.33,1,4,v England,England,Birmingham,26-Jul-24,,,262.0,away,England,586.0,pace
+Test # 2562,25.0,670031,alzarri joseph,7,69,3,2.76,3,2,v Bangladesh,West Indies,North Sound,22-Nov-24,,"right_hand_bat,right_hand_bat,left_hand_bat",719.0,home,West Indies,490.0,spin
+Test # 2562,8.0,670031,alzarri joseph,1,32,2,4.0,4,4,v Bangladesh,West Indies,North Sound,22-Nov-24,,"right_hand_bat,right_hand_bat",284.0,home,West Indies,490.0,spin
+Test # 2565,14.0,670031,alzarri joseph,3,29,1,2.07,4,1,v Bangladesh,West Indies,Kingston,30-Nov-24,,left_hand_bat,310.0,home,West Indies,382.0,spin
+Test # 2565,15.5,670031,alzarri joseph,1,77,3,4.86,2,3,v Bangladesh,West Indies,Kingston,30-Nov-24,,"right_hand_bat,right_hand_bat,left_hand_bat",471.0,home,West Indies,382.0,spin
+Test # 2589,12.0,670031,alzarri joseph,3,37,0,3.08,3,1,v Australia,West Indies,Bridgetown,25-Jun-25,,,370.0,home,West Indies,514.0,spin
+Test # 2589,16.0,670031,alzarri joseph,2,65,2,4.06,3,3,v Australia,West Indies,Bridgetown,25-Jun-25,,"right_hand_bat,left_hand_bat,",451.0,home,West Indies,514.0,spin
+Test # 2592,15.5,670031,alzarri joseph,3,61,4,3.85,3,1,v Australia,West Indies,St George's,3-Jul-25,,"left_hand_bat,right_hand_bat,right_hand_bat,right_hand_bat",539.0,home,West Indies,380.0,spin
+Test # 2592,16.3,670031,alzarri joseph,2,52,2,3.15,3,3,v Australia,West Indies,St George's,3-Jul-25,,"right_hand_bat,left_hand_bat,",386.0,home,West Indies,380.0,spin
+Test # 2595,7.0,670031,alzarri joseph,1,23,0,3.28,3,1,v Australia,West Indies,Kingston,12-Jul-25,,,368.0,home,West Indies,382.0,spin
+Test # 2595,12.0,670031,alzarri joseph,2,27,5,2.25,3,3,v Australia,West Indies,Kingston,12-Jul-25,,"right_hand_bat,left_hand_bat,right_hand_bat,right_hand_bat,right_hand_bat,",148.0,home,West Indies,382.0,spin

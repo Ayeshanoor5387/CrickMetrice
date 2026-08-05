@@ -1,0 +1,140 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2182,629074,kusal mendis,13,60,27,1,0,1,30.76923076923077,48.14,3,caught,1,Sri Lanka,v West Indies,Colombo (PSS),22-Oct-15,,,,home,,
+Test # 2182,629074,kusal mendis,39,91,66,7,0,7,71.7948717948718,59.09,3,caught,3,Sri Lanka,v West Indies,Colombo (PSS),22-Oct-15,,,,home,,
+Test # 2192,629074,kusal mendis,8,37,19,1,0,1,50.0,42.1,2,caught,2,New Zealand,v New Zealand,Dunedin,10-Dec-15,,,,away,,
+Test # 2192,629074,kusal mendis,46,209,150,5,0,5,43.47826086956522,30.66,2,caught,4,New Zealand,v New Zealand,Dunedin,10-Dec-15,,,,away,,
+Test # 2194,629074,kusal mendis,31,67,42,4,0,4,51.61290322580645,73.8,2,caught,1,New Zealand,v New Zealand,Hamilton,18-Dec-15,,,,away,523.0,pace
+Test # 2194,629074,kusal mendis,46,145,90,8,0,8,69.56521739130434,51.11,2,caught,3,New Zealand,v New Zealand,Hamilton,18-Dec-15,,,,away,523.0,pace
+Test # 2203,629074,kusal mendis,0,9,2,0,0,0,-,0,3,caught,2,England,v England,Leeds,19-May-16,,,,away,646.0,pace
+Test # 2203,629074,kusal mendis,53,107,68,8,0,8,60.37735849056604,77.94,3,bowled,3,England,v England,Leeds,19-May-16,,,,away,646.0,pace
+Test # 2204,629074,kusal mendis,35,89,62,3,0,3,34.285714285714285,56.45,3,caught,2,England,v England,Chester-le-Street,27-May-16,,,,away,,
+Test # 2204,629074,kusal mendis,26,28,22,4,0,4,61.53846153846154,118.18,3,caught,3,England,v England,Chester-le-Street,27-May-16,,,,away,,
+Test # 2205,629074,kusal mendis,25,83,55,3,0,3,48.0,45.45,3,lbw,2,England,v England,Lord's,9-Jun-16,,,,away,495.0,pace
+Test # 2205,629074,kusal mendis,17*,37,30,2,1,3,82.35294117647058,56.66,3,not out,4,England,v England,Lord's,9-Jun-16,,,,away,495.0,pace
+Test # 2209,629074,kusal mendis,8,10,7,2,0,2,100.0,114.28,3,lbw,1,Sri Lanka,v Australia,Pallekele,26-Jul-16,,,,home,603.0,spin
+Test # 2209,629074,kusal mendis,176,319,254,21,1,22,51.13636363636363,69.29,4,caught,3,Sri Lanka,v Australia,Pallekele,26-Jul-16,,,,home,603.0,spin
+Test # 2213,629074,kusal mendis,86,177,137,10,2,12,60.46511627906976,62.77,4,caught,1,Sri Lanka,v Australia,Galle,4-Aug-16,,,,home,518.0,spin
+Test # 2213,629074,kusal mendis,7,16,14,1,0,1,57.14285714285714,50,4,caught,3,Sri Lanka,v Australia,Galle,4-Aug-16,,,,home,518.0,spin
+Test # 2217,629074,kusal mendis,1,26,12,0,0,0,0.0,8.33,4,caught,1,Sri Lanka,v Australia,Colombo (SSC),13-Aug-16,,,,home,484.0,spin
+Test # 2217,629074,kusal mendis,18,26,14,1,2,3,88.88888888888889,128.57,5,lbw,3,Sri Lanka,v Australia,Colombo (SSC),13-Aug-16,,,,home,484.0,spin
+Test # 2228,629074,kusal mendis,34,65,50,5,1,6,76.47058823529412,68,4,caught,1,Zimbabwe,v Zimbabwe,Harare,29-Oct-16,,,,away,563.0,spin
+Test # 2228,629074,kusal mendis,19,37,29,3,0,3,63.1578947368421,65.51,4,caught,3,Zimbabwe,v Zimbabwe,Harare,29-Oct-16,,,,away,563.0,spin
+Test # 2231,629074,kusal mendis,26,51,39,5,0,5,76.92307692307693,66.66,4,caught,1,Zimbabwe,v Zimbabwe,Harare,6-Nov-16,,,,away,563.0,spin
+Test # 2231,629074,kusal mendis,0,17,10,0,0,0,-,0,3,caught,3,Zimbabwe,v Zimbabwe,Harare,6-Nov-16,,,,away,563.0,spin
+Test # 2243,629074,kusal mendis,0,8,9,0,0,0,-,0,4,caught,2,South Africa,v South Africa,Gqeberha,26-Dec-16,,,,away,456.0,pace
+Test # 2243,629074,kusal mendis,58,129,90,9,0,9,62.06896551724138,64.44,4,caught,4,South Africa,v South Africa,Gqeberha,26-Dec-16,,,,away,456.0,pace
+Test # 2244,629074,kusal mendis,11,37,30,1,1,2,90.9090909090909,36.66,3,caught,2,South Africa,v South Africa,Cape Town,2-Jan-17,,,,away,565.0,pace
+Test # 2244,629074,kusal mendis,4,20,12,1,0,1,100.0,33.33,3,caught,4,South Africa,v South Africa,Cape Town,2-Jan-17,,,,away,565.0,pace
+Test # 2247,629074,kusal mendis,41,86,58,6,1,7,73.17073170731707,70.68,3,caught,2,South Africa,v South Africa,Johannesburg,12-Jan-17,,,,away,473.0,pace
+Test # 2247,629074,kusal mendis,24,50,50,5,0,5,83.33333333333334,48,3,bowled,3,South Africa,v South Africa,Johannesburg,12-Jan-17,,,,away,473.0,pace
+Test # 2252,629074,kusal mendis,194,441,285,19,4,23,51.546391752577314,68.07,3,caught,1,Sri Lanka,v Bangladesh,Galle,7-Mar-17,,,,home,518.0,spin
+Test # 2252,629074,kusal mendis,19,82,49,0,1,1,31.57894736842105,38.77,3,caught,3,Sri Lanka,v Bangladesh,Galle,7-Mar-17,,,,home,518.0,spin
+Test # 2254,629074,kusal mendis,5,18,6,1,0,1,80.0,83.33,3,stumped,1,Sri Lanka,v Bangladesh,Colombo (PSS),15-Mar-17,,,,home,,
+Test # 2254,629074,kusal mendis,36,127,91,2,0,2,22.22222222222222,39.56,3,caught,3,Sri Lanka,v Bangladesh,Colombo (PSS),15-Mar-17,,,,home,,
+Test # 2263,629074,kusal mendis,11,26,15,1,0,1,36.36363636363637,73.33,3,caught,2,Sri Lanka,v Zimbabwe,Colombo (RPS),14-Jul-17,,,,home,,
+Test # 2263,629074,kusal mendis,66,141,101,6,0,6,36.36363636363637,65.34,3,caught,4,Sri Lanka,v Zimbabwe,Colombo (RPS),14-Jul-17,,,,home,,
+Test # 2265,629074,kusal mendis,0,3,4,0,0,0,-,0,4,caught,2,Sri Lanka,v India,Galle,26-Jul-17,,,,home,518.0,spin
+Test # 2265,629074,kusal mendis,36,92,71,3,0,3,33.33333333333333,50.7,4,caught,4,Sri Lanka,v India,Galle,26-Jul-17,,,,home,518.0,spin
+Test # 2267,629074,kusal mendis,24,85,64,4,0,4,66.66666666666666,37.5,3,caught,2,Sri Lanka,v India,Colombo (SSC),3-Aug-17,,,,home,484.0,spin
+Test # 2267,629074,kusal mendis,110,212,135,17,0,17,61.81818181818181,81.48,3,caught,3,Sri Lanka,v India,Colombo (SSC),3-Aug-17,,,,home,484.0,spin
+Test # 2269,629074,kusal mendis,18,35,19,4,0,4,88.88888888888889,94.73,3,run out,2,Sri Lanka,v India,Pallekele,12-Aug-17,,,,home,603.0,spin
+Test # 2269,629074,kusal mendis,12,31,21,2,0,2,66.66666666666666,57.14,4,lbw,3,Sri Lanka,v India,Pallekele,12-Aug-17,,,,home,603.0,spin
+Test # 2275,629074,kusal mendis,10,37,25,0,0,0,0.0,40,4,caught,1,UAE,v Pakistan,Abu Dhabi,28-Sep-17,,,,away,,
+Test # 2275,629074,kusal mendis,18,95,72,1,0,1,22.22222222222222,25,4,lbw,3,UAE,v Pakistan,Abu Dhabi,28-Sep-17,,,,away,,
+Test # 2278,629074,kusal mendis,1,7,4,0,0,0,0.0,25,4,caught,1,UAE,v Pakistan,Dubai (DICS),6-Oct-17,,,,away,,
+Test # 2278,629074,kusal mendis,29,93,49,4,0,4,55.172413793103445,59.18,4,caught,3,UAE,v Pakistan,Dubai (DICS),6-Oct-17,,,,away,,
+Test # 2295,629074,kusal mendis,196,-,327,22,2,24,51.02040816326531,59.93,2,caught,2,Bangladesh,v Bangladesh,Chattogram,31-Jan-18,,,,away,520.0,spin
+Test # 2296,629074,kusal mendis,68,-,98,10,1,11,67.64705882352942,69.38,1,bowled,1,Bangladesh,v Bangladesh,Mirpur,8-Feb-18,,,,away,480.0,spin
+Test # 2296,629074,kusal mendis,7,-,21,0,0,0,0.0,33.33,2,lbw,3,Bangladesh,v Bangladesh,Mirpur,8-Feb-18,,,,away,480.0,spin
+Test # 2306,629074,kusal mendis,4,24,11,1,0,1,100.0,36.36,1,caught,2,West Indies,v West Indies,Port of Spain,6-Jun-18,,,,away,478.0,spin
+Test # 2306,629074,kusal mendis,102,268,210,10,2,12,50.98039215686274,48.57,1,caught,4,West Indies,v West Indies,Port of Spain,6-Jun-18,,,,away,478.0,spin
+Test # 2308,629074,kusal mendis,45,-,83,8,0,8,71.11111111111111,54.21,4,caught,1,West Indies,v West Indies,Gros Islet,14-Jun-18,,,,away,339.0,spin
+Test # 2308,629074,kusal mendis,87,-,117,8,2,10,50.57471264367817,74.35,5,bowled,3,West Indies,v West Indies,Gros Islet,14-Jun-18,,,,away,339.0,spin
+Test # 2309,629074,kusal mendis,22,-,59,4,0,4,72.72727272727273,37.28,4,bowled,2,West Indies,v West Indies,Bridgetown,23-Jun-18,,,,away,514.0,spin
+Test # 2309,629074,kusal mendis,25,-,44,4,0,4,64.0,56.81,4,lbw,4,West Indies,v West Indies,Bridgetown,23-Jun-18,,,,away,514.0,spin
+Test # 2311,629074,kusal mendis,24,47,36,3,0,3,50.0,66.66,4,caught,1,Sri Lanka,v South Africa,Galle,12-Jul-18,,,,home,518.0,spin
+Test # 2311,629074,kusal mendis,0,5,3,0,0,0,-,0,4,lbw,3,Sri Lanka,v South Africa,Galle,12-Jul-18,,,,home,518.0,spin
+Test # 2313,629074,kusal mendis,21,51,34,4,0,4,76.19047619047619,61.76,4,caught,1,Sri Lanka,v South Africa,Colombo (SSC),20-Jul-18,,,,home,484.0,spin
+Test # 2313,629074,kusal mendis,18,36,27,3,0,3,66.66666666666666,66.66,4,run out,3,Sri Lanka,v South Africa,Colombo (SSC),20-Jul-18,,,,home,484.0,spin
+Test # 2324,629074,kusal mendis,19,-,32,4,0,4,84.21052631578947,59.37,4,caught,2,Sri Lanka,v England,Galle,6-Nov-18,,,,home,518.0,spin
+Test # 2324,629074,kusal mendis,45,-,77,6,1,7,66.66666666666666,58.44,4,caught,4,Sri Lanka,v England,Galle,6-Nov-18,,,,home,518.0,spin
+Test # 2326,629074,kusal mendis,1,-,3,0,0,0,0.0,33.33,5,caught,2,Sri Lanka,v England,Pallekele,14-Nov-18,,,,home,603.0,spin
+Test # 2326,629074,kusal mendis,1,-,7,0,0,0,0.0,14.28,4,lbw,4,Sri Lanka,v England,Pallekele,14-Nov-18,,,,home,603.0,spin
+Test # 2329,629074,kusal mendis,27,-,36,4,0,4,59.25925925925925,75,4,caught,2,Sri Lanka,v England,Colombo (SSC),23-Nov-18,,,,home,484.0,spin
+Test # 2329,629074,kusal mendis,86,-,129,8,1,9,44.18604651162791,66.66,4,run out,4,Sri Lanka,v England,Colombo (SSC),23-Nov-18,,,,home,484.0,spin
+Test # 2335,629074,kusal mendis,2,4,4,0,0,0,0.0,50,4,caught,1,New Zealand,v New Zealand,Wellington,15-Dec-18,,,,away,533.0,pace
+Test # 2335,629074,kusal mendis,141*,455,335,16,0,16,45.39007092198582,42.08,4,not out,3,New Zealand,v New Zealand,Wellington,15-Dec-18,,,,away,533.0,pace
+Test # 2336,629074,kusal mendis,15,46,32,1,0,1,26.666666666666668,46.87,4,caught,2,New Zealand,v New Zealand,Christchurch,26-Dec-18,,,,away,548.0,pace
+Test # 2336,629074,kusal mendis,67,225,147,10,0,10,59.70149253731343,45.57,4,caught,4,New Zealand,v New Zealand,Christchurch,26-Dec-18,,,,away,548.0,pace
+Test # 2343,629074,kusal mendis,14,62,44,1,0,1,28.57142857142857,31.81,4,bowled,1,Austrailia,v Australia,Brisbane,24-Jan-19,,,,away,472.0,pace
+Test # 2343,629074,kusal mendis,1,9,7,0,0,0,0.0,14.28,4,caught,3,Austrailia,v Australia,Brisbane,24-Jan-19,,,,away,472.0,pace
+Test # 2345,629074,kusal mendis,6,12,4,1,0,1,66.66666666666666,150,4,bowled,2,Austrailia,v Australia,Canberra,1-Feb-19,,,,away,,
+Test # 2345,629074,kusal mendis,42,102,69,3,1,4,42.857142857142854,60.86,5,caught,4,Austrailia,v Australia,Canberra,1-Feb-19,,,,away,,
+Test # 2347,629074,kusal mendis,12,43,24,3,0,3,100.0,50,4,caught,2,South Africa,v South Africa,Durban,13-Feb-19,,,,away,450.0,pace
+Test # 2347,629074,kusal mendis,0,11,8,0,0,0,-,0,4,caught,4,South Africa,v South Africa,Durban,13-Feb-19,,,,away,450.0,pace
+Test # 2348,629074,kusal mendis,16,22,15,3,0,3,75.0,106.66,4,caught,2,South Africa,v South Africa,Gqeberha,21-Feb-19,,,,away,456.0,pace
+Test # 2348,629074,kusal mendis,84*,148,110,13,0,13,61.904761904761905,76.36,4,not out,4,South Africa,v South Africa,Gqeberha,21-Feb-19,,,,away,456.0,pace
+Test # 2354,629074,kusal mendis,53,141,89,7,1,8,64.15094339622641,59.55,3,caught,2,Sri Lanka,v New Zealand,Galle,14-Aug-19,,,,home,518.0,spin
+Test # 2354,629074,kusal mendis,10,9,6,1,1,2,100.0,166.66,3,caught,4,Sri Lanka,v New Zealand,Galle,14-Aug-19,,,,home,518.0,spin
+Test # 2356,629074,kusal mendis,32,74,70,4,0,4,50.0,45.71,3,caught,1,Sri Lanka,v New Zealand,Colombo (PSS),22-Aug-19,,,,home,,
+Test # 2356,629074,kusal mendis,20,94,63,3,0,3,60.0,31.74,3,bowled,3,Sri Lanka,v New Zealand,Colombo (PSS),22-Aug-19,,,,home,,
+Test # 2373,629074,kusal mendis,10,61,47,1,0,1,40.0,21.27,3,caught,1,Pakistan,v Pakistan,Rawalpindi,11-Dec-19,,,,away,545.0,spin
+Test # 2375,629074,kusal mendis,13,51,27,1,0,1,30.76923076923077,48.14,3,caught,2,Pakistan,v Pakistan,Karachi,19-Dec-19,,,,away,657.0,spin
+Test # 2375,629074,kusal mendis,0,6,4,0,0,0,-,0,3,caught,4,Pakistan,v Pakistan,Karachi,19-Dec-19,,,,away,657.0,spin
+Test # 2381,629074,kusal mendis,80,-,163,8,0,8,40.0,49.07,3,caught,2,Zimbabwe,v Zimbabwe,Harare,19-Jan-20,victor nyauchi,right_arm_medium_fast,873.0,away,563.0,spin
+Test # 2381,629074,kusal mendis,DNB,-,-,-,-,0,-,-,-,-,4,Zimbabwe,v Zimbabwe,Harare,19-Jan-20,,,184.0,away,563.0,spin
+Test # 2383,629074,kusal mendis,22,111,73,1,1,2,45.45454545454545,30.13,3,caught,2,Zimbabwe,v Zimbabwe,Harare,27-Jan-20,sikandar raza,right_arm_off,699.0,away,563.0,spin
+Test # 2383,629074,kusal mendis,116*,291,233,13,1,14,50.0,49.78,3,not out,4,Zimbabwe,v Zimbabwe,Harare,27-Jan-20,,,451.0,away,563.0,spin
+Test # 2399,629074,kusal mendis,12,28,16,2,0,2,66.66666666666666,75,3,caught,1,South Africa,v South Africa,Centurion,26-Dec-20,anrich nortje,right_arm_fast,1017.0,away,506.0,pace
+Test # 2399,629074,kusal mendis,0,9,5,0,0,0,-,0,3,caught,3,South Africa,v South Africa,Centurion,26-Dec-20,lungi ngidi,right_arm_medium_fast,180.0,away,506.0,pace
+Test # 2401,629074,kusal mendis,0,4,4,0,0,0,-,0,4,caught,1,South Africa,v South Africa,Johannesburg,3-Jan-21,wiaan mulder,right_arm_medium_fast,459.0,away,473.0,pace
+Test # 2401,629074,kusal mendis,0,9,1,0,0,0,-,0,4,caught,3,South Africa,v South Africa,Johannesburg,3-Jan-21,lungi ngidi,right_arm_medium_fast,278.0,away,473.0,pace
+Test # 2403,629074,kusal mendis,0,4,2,0,0,0,-,0,3,caught,1,Sri Lanka,v England,Galle,14-Jan-21,stuart broad,right_arm_medium_fast,556.0,home,518.0,spin
+Test # 2403,629074,kusal mendis,15,102,65,1,0,1,26.666666666666668,23.07,3,caught,3,Sri Lanka,v England,Galle,14-Jan-21,jack leach,left_arm_orthodox,435.0,home,518.0,spin
+Test # 2456,629074,kusal mendis,2,8,7,0,0,0,0.0,28.57,1,caught,2,India,v India,Bengaluru,12-Mar-22,jasprit bumrah,right_arm_fast,361.0,away,548.0,spin
+Test # 2456,629074,kusal mendis,54,80,60,8,0,8,59.25925925925925,90,3,stumped,4,India,v India,Bengaluru,12-Mar-22,ravichandran ashwin,right_arm_off,511.0,away,548.0,spin
+Test # 2462,629074,kusal mendis,54,196,131,3,0,3,22.22222222222222,41.22,3,caught,1,Bangladesh,v Bangladesh,Chattogram,15-May-22,taijul islam,left_arm_orthodox,862.0,away,520.0,spin
+Test # 2462,629074,kusal mendis,48,67,43,8,1,9,79.16666666666666,111.62,4,bowled,3,Bangladesh,v Bangladesh,Chattogram,15-May-22,taijul islam,left_arm_orthodox,260.0,away,520.0,spin
+Test # 2463,629074,kusal mendis,11,88,49,0,0,0,0.0,22.44,3,lbw,2,Bangladesh,v Bangladesh,Mirpur,23-May-22,shakib al hasan,left_arm_orthodox,871.0,away,480.0,spin
+Test # 2463,629074,kusal mendis,DNB,-,-,-,-,0,-,-,-,-,4,Bangladesh,v Bangladesh,Mirpur,23-May-22,,,198.0,away,480.0,spin
+Test # 2469,629074,kusal mendis,3,20,15,0,0,0,0.0,20,3,caught,1,Sri Lanka,v Australia,Galle,29-Jun-22,mitchell starc,left_arm_fast,533.0,home,518.0,spin
+Test # 2469,629074,kusal mendis,8,26,15,1,0,1,50.0,53.33,3,caught,3,Sri Lanka,v Australia,Galle,29-Jun-22,nathon lyon,right_arm_off,123.0,home,518.0,spin
+Test # 2471,629074,kusal mendis,85,253,161,9,0,9,42.35294117647059,52.79,3,lbw,2,Sri Lanka,v Australia,Galle,8-Jul-22,nathon lyon,right_arm_off,918.0,home,518.0,spin
+Test # 2472,629074,kusal mendis,21,57,35,3,0,3,57.14285714285714,60,3,caught,1,Sri Lanka,v Pakistan,Galle,16-Jul-22,yasir shah,right_arm_leg,440.0,home,518.0,spin
+Test # 2472,629074,kusal mendis,76,168,126,9,0,9,47.368421052631575,60.31,4,bowled,3,Sri Lanka,v Pakistan,Galle,16-Jul-22,yasir shah,right_arm_leg,681.0,home,518.0,spin
+Test # 2473,629074,kusal mendis,3,12,10,0,0,0,0.0,30,3,run out,1,Sri Lanka,v Pakistan,Galle,24-Jul-22,salman agha,right_arm_off,609.0,home,518.0,spin
+Test # 2473,629074,kusal mendis,15,45,30,2,0,2,53.333333333333336,50,3,lbw,3,Sri Lanka,v Pakistan,Galle,24-Jul-22,mohammad nawaz,right_arm_off,621.0,home,518.0,spin
+Test # 2498,629074,kusal mendis,87,130,83,16,0,16,73.5632183908046,104.81,3,lbw,1,New Zealand,v New Zealand,Christchurch,9-Mar-23,tim southee,right_arm_medium_fast,728.0,away,548.0,pace
+Test # 2498,629074,kusal mendis,14,105,55,1,0,1,28.57142857142857,25.45,3,caught,3,New Zealand,v New Zealand,Christchurch,9-Mar-23,blair tickner,right_arm_medium_fast,587.0,away,548.0,pace
+Test # 2500,629074,kusal mendis,0,14,10,0,0,0,-,0,3,caught,2,New Zealand,v New Zealand,Wellington,17-Mar-23,michael bracewell,right_arm_off,744.0,away,533.0,pace
+Test # 2500,629074,kusal mendis,50,136,106,8,0,8,64.0,47.16,3,caught,3,New Zealand,v New Zealand,Wellington,17-Mar-23,matt henry,right_arm_medium_fast,358.0,away,533.0,pace
+Test # 2502,629074,kusal mendis,140,251,193,18,1,19,55.714285714285715,72.53,3,lbw,1,Sri Lanka,v Ireland,Galle,16-Apr-23,george dockrell,left_arm_orthodox,734.0,home,518.0,spin
+Test # 2503,629074,kusal mendis,245,-,291,18,11,29,56.326530612244895,84.19,3,caught,2,Sri Lanka,v Ireland,Galle,24-Apr-23,curtis campher,right_arm_medium_fast,1196.0,home,518.0,spin
+Test # 2511,629074,kusal mendis,12,19,14,3,0,3,100.0,85.71,3,caught,1,Sri Lanka,v Pakistan,Galle,16-Jul-23,shaheen shah afridi,left_arm_fast,773.0,home,518.0,spin
+Test # 2511,629074,kusal mendis,18,53,45,2,0,2,44.44444444444444,40,3,lbw,3,Sri Lanka,v Pakistan,Galle,16-Jul-23,noman ali,left_arm_orthodox,412.0,home,518.0,spin
+Test # 2514,629074,kusal mendis,6,16,9,1,0,1,66.66666666666666,66.66,3,caught,1,Sri Lanka,v Pakistan,Colombo (SSC),24-Jul-23,shaheen shah afridi,left_arm_fast,742.0,home,484.0,spin
+Test # 2514,629074,kusal mendis,14,46,35,2,0,2,57.14285714285714,40,3,caught,3,Sri Lanka,v Pakistan,Colombo (SSC),24-Jul-23,noman ali,left_arm_orthodox,188.0,home,484.0,spin
+Test # 2527,629074,kusal mendis,10,26,22,1,0,1,40.0,45.45,3,caught,2,Sri Lanka,v Afghanistan,Colombo (SSC),2-Feb-24,nijat masood,right_arm_medium_fast,637.0,home,484.0,spin
+Test # 2527,629074,kusal mendis,DNB,-,-,-,-,0,-,-,-,-,4,Sri Lanka,v Afghanistan,Colombo (SSC),2-Feb-24,,,352.0,home,484.0,spin
+Test # 2536,629074,kusal mendis,16,48,26,2,0,2,50.0,61.53,3,caught,1,Bangladesh,v Bangladesh,Sylhet,22-Mar-24,khaled ahmed,right_arm_medium_fast,468.0,away,543.0,spin
+Test # 2536,629074,kusal mendis,3,27,10,0,0,0,0.0,30,3,caught,3,Bangladesh,v Bangladesh,Sylhet,22-Mar-24,nahid rana,right_arm_fast,600.0,away,543.0,spin
+Test # 2537,629074,kusal mendis,93,164,150,11,1,12,53.76344086021505,62,3,caught,1,Bangladesh,v Bangladesh,Chattogram,30-Mar-24,shakib al hasan,left_arm_orthodox,709.0,away,520.0,spin
+Test # 2537,629074,kusal mendis,2,5,2,0,0,0,0.0,100,3,bowled,3,Bangladesh,v Bangladesh,Chattogram,30-Mar-24,khaled ahmed,right_arm_medium_fast,475.0,away,520.0,spin
+Test # 2545,629074,kusal mendis,24,46,34,4,0,4,66.66666666666666,70.58,3,caught,1,England,v England,Manchester,21-Aug-24,mark wood,right_arm_fast,594.0,away,531.0,pace
+Test # 2545,629074,kusal mendis,0,5,4,0,0,0,-,0,3,caught,3,England,v England,Manchester,21-Aug-24,gus atkinson,right_arm_medium_fast,531.0,away,531.0,pace
+Test # 2548,629074,kusal mendis,14,20,13,3,0,3,85.71428571428571,107.69,3,caught,2,England,v England,The Oval,6-Sep-24,chris woakes,right_arm_medium_fast,588.0,away,523.0,pace
+Test # 2548,629074,kusal mendis,39,58,37,7,0,7,71.7948717948718,105.4,3,caught,4,England,v England,The Oval,6-Sep-24,gus atkinson,right_arm_medium_fast,375.0,away,523.0,pace
+Test # 2549,629074,kusal mendis,50,103,68,7,0,7,56.00000000000001,73.52,7,caught,1,Sri Lanka,v New Zealand,Galle,18-Sep-24,ajaz  patel,left_arm_orthodox,645.0,home,518.0,spin
+Test # 2549,629074,kusal mendis,23,32,30,3,0,3,52.17391304347826,76.66,7,bowled,3,Sri Lanka,v New Zealand,Galle,18-Sep-24,ajaz  patel,left_arm_orthodox,520.0,home,518.0,spin
+Test # 2551,629074,kusal mendis,106*,188,149,6,3,9,39.62264150943396,71.14,7,not out,1,Sri Lanka,v New Zealand,Galle,26-Sep-24,,,690.0,home,518.0,spin
+Test # 2563,629074,kusal mendis,0,10,3,0,0,0,-,0,7,lbw,2,South Africa,v South Africa,Durban,27-Nov-24,gerald coetzee,right_arm_fast,233.0,away,450.0,pace
+Test # 2563,629074,kusal mendis,48,89,77,9,0,9,75.0,62.33,8,caught,4,South Africa,v South Africa,Durban,27-Nov-24,marco jansen,left_arm_fast,648.0,away,450.0,pace
+Test # 2566,629074,kusal mendis,16,38,28,3,0,3,75.0,57.14,7,bowled,2,South Africa,v South Africa,Gqeberha,5-Dec-24,dane paterson,right_arm_medium_fast,686.0,away,456.0,pace
+Test # 2566,629074,kusal mendis,46,100,76,3,2,5,52.17391304347826,60.52,7,caught,4,South Africa,v South Africa,Gqeberha,5-Dec-24,keshav maharaj,left_arm_orthodox,555.0,away,456.0,pace
+Test # 2579,629074,kusal mendis,21,57,40,1,1,2,47.61904761904761,52.5,7,caught,2,Sri Lanka,v Australia,Galle,29-Jan-25,matthew kuhnemann,left_arm_orthodox,819.0,home,518.0,spin
+Test # 2579,629074,kusal mendis,34,64,47,4,0,4,47.05882352941176,72.34,7,stumped,3,Sri Lanka,v Australia,Galle,29-Jan-25,nathon lyon,right_arm_off,247.0,home,518.0,spin
+Test # 2580,629074,kusal mendis,85*,214,139,10,1,11,54.11764705882353,61.15,7,not out,1,Sri Lanka,v Australia,Galle,6-Feb-25,,,671.0,home,518.0,spin
+Test # 2580,629074,kusal mendis,50,103,54,5,1,6,52.0,92.59,7,caught,3,Sri Lanka,v Australia,Galle,6-Feb-25,nathon lyon,right_arm_off,306.0,home,518.0,spin
+Test # 2586,629074,kusal mendis,5,20,17,1,0,1,80.0,29.41,7,caught,2,Sri Lanka,v Bangladesh,Galle,17-Jun-25,hasan mahmud,right_arm_medium_fast,980.0,home,518.0,spin
+Test # 2586,629074,kusal mendis,DNB,-,-,-,-,0,-,-,-,-,4,Sri Lanka,v Bangladesh,Galle,17-Jun-25,-,,357.0,home,518.0,spin
+Test # 2588,629074,kusal mendis,84,127,87,8,2,10,52.38095238095239,96.55,7,run out,2,Sri Lanka,v Bangladesh,Colombo (SSC),25-Jun-25,ebadot hossain,right_arm_medium_fast,705.0,home,484.0,spin

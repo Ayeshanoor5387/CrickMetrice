@@ -1,0 +1,124 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2209,465793.0,dhananjaya de silva,24,54,38,3,1,4,75.0,63.15,6,caught,1.0,Sri Lanka,v Australia,Pallekele,26-Jul-16,,,,home,603.0,spin
+Test # 2209,465793.0,dhananjaya de silva,36,80,62,3,0,3,33.33333333333333,58.06,7,caught,3.0,Sri Lanka,v Australia,Pallekele,26-Jul-16,,,,home,603.0,spin
+Test # 2213,465793.0,dhananjaya de silva,37,81,63,6,0,6,64.86486486486487,58.73,7,lbw,1.0,Sri Lanka,v Australia,Galle,04-Aug-16,,,,home,518.0,spin
+Test # 2213,465793.0,dhananjaya de silva,34,69,48,5,0,5,58.82352941176471,70.83,7,caught,3.0,Sri Lanka,v Australia,Galle,04-Aug-16,,,,home,518.0,spin
+Test # 2217,465793.0,dhananjaya de silva,129,325,280,18,0,18,55.81395348837209,46.07,7,caught,1.0,Sri Lanka,v Australia,Colombo (SSC),13-Aug-16,,,,home,484.0,spin
+Test # 2217,465793.0,dhananjaya de silva,65*,97,74,10,0,10,61.53846153846154,87.83,8,not out,3.0,Sri Lanka,v Australia,Colombo (SSC),13-Aug-16,,,,home,484.0,spin
+Test # 2228,465793.0,dhananjaya de silva,25,98,81,3,0,3,48.0,30.86,6,caught,1.0,Zimbabwe,v Zimbabwe,Harare,29-Oct-16,,,,away,563.0,spin
+Test # 2228,465793.0,dhananjaya de silva,64,123,82,5,1,6,40.625,78.04,6,caught,3.0,Zimbabwe,v Zimbabwe,Harare,29-Oct-16,,,,away,563.0,spin
+Test # 2231,465793.0,dhananjaya de silva,127,308,245,14,0,14,44.09448818897638,51.83,6,caught,1.0,Zimbabwe,v Zimbabwe,Harare,06-Nov-16,,,,away,563.0,spin
+Test # 2231,465793.0,dhananjaya de silva,9,63,48,1,0,1,44.44444444444444,18.75,5,caught,3.0,Zimbabwe,v Zimbabwe,Harare,06-Nov-16,,,,away,563.0,spin
+Test # 2243,465793.0,dhananjaya de silva,43,120,70,5,0,5,46.51162790697674,61.42,7,caught,2.0,South Africa,v South Africa,Gqeberha,26-Dec-16,,,,away,456.0,pace
+Test # 2243,465793.0,dhananjaya de silva,22,60,36,4,0,4,72.72727272727273,61.11,7,lbw,4.0,South Africa,v South Africa,Gqeberha,26-Dec-16,,,,away,456.0,pace
+Test # 2244,465793.0,dhananjaya de silva,16,39,22,2,0,2,50.0,72.72,4,lbw,2.0,South Africa,v South Africa,Cape Town,02-Jan-17,,,,away,565.0,pace
+Test # 2244,465793.0,dhananjaya de silva,22,74,42,2,1,3,63.63636363636363,52.38,4,lbw,4.0,South Africa,v South Africa,Cape Town,02-Jan-17,,,,away,565.0,pace
+Test # 2247,465793.0,dhananjaya de silva,10,33,24,1,0,1,40.0,41.66,4,caught,2.0,South Africa,v South Africa,Johannesburg,12-Jan-17,,,,away,473.0,pace
+Test # 2247,465793.0,dhananjaya de silva,12,59,23,1,0,1,33.33333333333333,52.17,4,caught,3.0,South Africa,v South Africa,Johannesburg,12-Jan-17,,,,away,473.0,pace
+Test # 2254,465793.0,dhananjaya de silva,34,92,54,5,0,5,58.82352941176471,62.96,6,bowled,1.0,Sri Lanka,v Bangladesh,Colombo (PSS),15-Mar-17,,,,home,,
+Test # 2254,465793.0,dhananjaya de silva,0,9,7,0,0,0,-,0,6,caught,3.0,Sri Lanka,v Bangladesh,Colombo (PSS),15-Mar-17,,,,home,,
+Test # 2267,465793.0,dhananjaya de silva,0,5,1,0,0,0,-,0,7,bowled,2.0,Sri Lanka,v India,Colombo (SSC),03-Aug-17,,,,home,484.0,spin
+Test # 2267,465793.0,dhananjaya de silva,17,28,17,4,0,4,94.11764705882352,100,9,caught,3.0,Sri Lanka,v India,Colombo (SSC),03-Aug-17,,,,home,484.0,spin
+Test # 2286,465793.0,dhananjaya de silva,1,26,14,0,0,0,0.0,7.14,3,lbw,2.0,India,v India,Delhi,02-Dec-17,,,,away,640.0,spin
+Test # 2286,465793.0,dhananjaya de silva,119*,257,219,15,1,16,55.46218487394958,54.33,3,retired notout,4.0,India,v India,Delhi,02-Dec-17,,,,away,640.0,spin
+Test # 2295,465793.0,dhananjaya de silva,173,-,229,21,1,22,52.02312138728323,75.54,3,caught,2.0,Bangladesh,v Bangladesh,Chattogram,31-Jan-18,,,,away,520.0,spin
+Test # 2296,465793.0,dhananjaya de silva,19,-,30,2,1,3,73.68421052631578,63.33,3,caught,1.0,Bangladesh,v Bangladesh,Mirpur,08-Feb-18,,,,away,480.0,spin
+Test # 2296,465793.0,dhananjaya de silva,28,-,24,5,0,5,71.42857142857143,116.66,3,bowled,3.0,Bangladesh,v Bangladesh,Mirpur,08-Feb-18,,,,away,480.0,spin
+Test # 2308,465793.0,dhananjaya de silva,12,-,14,2,0,2,66.66666666666666,85.71,3,bowled,1.0,West Indies,v West Indies,Gros Islet,14-Jun-18,,,,away,339.0,spin
+Test # 2308,465793.0,dhananjaya de silva,3,-,15,0,0,0,0.0,20,4,caught,3.0,West Indies,v West Indies,Gros Islet,14-Jun-18,,,,away,339.0,spin
+Test # 2309,465793.0,dhananjaya de silva,8,-,10,1,0,1,50.0,80,5,lbw,2.0,West Indies,v West Indies,Bridgetown,23-Jun-18,,,,away,514.0,spin
+Test # 2309,465793.0,dhananjaya de silva,17,-,29,4,0,4,94.11764705882352,58.62,3,bowled,4.0,West Indies,v West Indies,Bridgetown,23-Jun-18,,,,away,514.0,spin
+Test # 2311,465793.0,dhananjaya de silva,11,46,36,1,0,1,36.36363636363637,30.55,3,bowled,1.0,Sri Lanka,v South Africa,Galle,12-Jul-18,,,,home,518.0,spin
+Test # 2311,465793.0,dhananjaya de silva,9,19,12,0,1,1,66.66666666666666,75,3,bowled,3.0,Sri Lanka,v South Africa,Galle,12-Jul-18,,,,home,518.0,spin
+Test # 2313,465793.0,dhananjaya de silva,60,191,109,8,0,8,53.333333333333336,55.04,3,lbw,1.0,Sri Lanka,v South Africa,Colombo (SSC),20-Jul-18,,,,home,484.0,spin
+Test # 2313,465793.0,dhananjaya de silva,0,10,3,0,0,0,-,0,3,lbw,3.0,Sri Lanka,v South Africa,Colombo (SSC),20-Jul-18,,,,home,484.0,spin
+Test # 2324,465793.0,dhananjaya de silva,14,-,47,0,0,0,0.0,29.78,3,bowled,2.0,Sri Lanka,v England,Galle,06-Nov-18,,,,home,518.0,spin
+Test # 2324,465793.0,dhananjaya de silva,21,-,44,0,1,1,28.57142857142857,47.72,3,caught,4.0,Sri Lanka,v England,Galle,06-Nov-18,,,,home,518.0,spin
+Test # 2326,465793.0,dhananjaya de silva,59,-,98,6,0,6,40.67796610169492,60.2,4,caught,2.0,Sri Lanka,v England,Pallekele,14-Nov-18,,,,home,603.0,spin
+Test # 2326,465793.0,dhananjaya de silva,1,-,10,0,0,0,0.0,10,3,caught,4.0,Sri Lanka,v England,Pallekele,14-Nov-18,,,,home,603.0,spin
+Test # 2329,465793.0,dhananjaya de silva,73,-,129,8,0,8,43.83561643835616,56.58,3,caught,2.0,Sri Lanka,v England,Colombo (SSC),23-Nov-18,,,,home,484.0,spin
+Test # 2329,465793.0,dhananjaya de silva,0,-,7,0,0,0,-,0,3,lbw,4.0,Sri Lanka,v England,Colombo (SSC),23-Nov-18,,,,home,484.0,spin
+Test # 2335,465793.0,dhananjaya de silva,1,7,7,0,0,0,0.0,14.28,3,caught,1.0,New Zealand,v New Zealand,Wellington,15-Dec-18,,,,away,533.0,pace
+Test # 2335,465793.0,dhananjaya de silva,0,7,5,0,0,0,-,0,3,bowled,3.0,New Zealand,v New Zealand,Wellington,15-Dec-18,,,,away,533.0,pace
+Test # 2343,465793.0,dhananjaya de silva,5,22,17,0,0,0,0.0,29.41,6,caught,1.0,Austrailia,v Australia,Brisbane,24-Jan-19,,,,away,472.0,pace
+Test # 2343,465793.0,dhananjaya de silva,14,57,46,0,0,0,0.0,30.43,6,bowled,3.0,Austrailia,v Australia,Brisbane,24-Jan-19,,,,away,472.0,pace
+Test # 2345,465793.0,dhananjaya de silva,25,88,63,2,0,2,32.0,39.68,6,hit wicket,2.0,Austrailia,v Australia,Canberra,01-Feb-19,,,,away,,
+Test # 2345,465793.0,dhananjaya de silva,6,17,13,1,0,1,66.66666666666666,46.15,7,caught,4.0,Austrailia,v Australia,Canberra,01-Feb-19,,,,away,,
+Test # 2347,465793.0,dhananjaya de silva,23,41,33,3,1,4,78.26086956521739,69.69,7,caught,2.0,South Africa,v South Africa,Durban,13-Feb-19,,,,away,450.0,pace
+Test # 2347,465793.0,dhananjaya de silva,48,115,79,6,0,6,50.0,60.75,7,lbw,4.0,South Africa,v South Africa,Durban,13-Feb-19,,,,away,450.0,pace
+Test # 2348,465793.0,dhananjaya de silva,19,43,24,4,0,4,84.21052631578947,79.16,7,caught,2.0,South Africa,v South Africa,Gqeberha,21-Feb-19,,,,away,456.0,pace
+Test # 2348,465793.0,dhananjaya de silva,DNB,-,-,-,-,0,-,-,-,-,4.0,South Africa,v South Africa,Gqeberha,21-Feb-19,,,,away,456.0,pace
+Test # 2354,465793.0,dhananjaya de silva,5,21,19,1,0,1,80.0,26.31,6,caught,2.0,Sri Lanka,v New Zealand,Galle,14-Aug-19,,,,home,518.0,spin
+Test # 2354,465793.0,dhananjaya de silva,14*,18,13,3,0,3,85.71428571428571,107.69,6,not out,4.0,Sri Lanka,v New Zealand,Galle,14-Aug-19,,,,home,518.0,spin
+Test # 2356,465793.0,dhananjaya de silva,109,231,148,16,2,18,69.72477064220183,73.64,6,bowled,1.0,Sri Lanka,v New Zealand,Colombo (PSS),22-Aug-19,,,,home,,
+Test # 2356,465793.0,dhananjaya de silva,1,26,19,0,0,0,0.0,5.26,5,caught,3.0,Sri Lanka,v New Zealand,Colombo (PSS),22-Aug-19,,,,home,,
+Test # 2373,465793.0,dhananjaya de silva,102*,237,166,15,0,15,58.82352941176471,61.44,6,not out,1.0,Pakistan,v Pakistan,Rawalpindi,11-Dec-19,,,,away,545.0,spin
+Test # 2375,465793.0,dhananjaya de silva,32,79,56,2,1,3,43.75,57.14,7,caught,2.0,Pakistan,v Pakistan,Karachi,19-Dec-19,,,,away,657.0,spin
+Test # 2375,465793.0,dhananjaya de silva,0,8,8,0,0,0,-,0,6,bowled,4.0,Pakistan,v Pakistan,Karachi,19-Dec-19,,,,away,657.0,spin
+Test # 2381,465793.0,dhananjaya de silva,63,-,112,7,0,7,44.44444444444444,56.25,6,caught,2.0,Zimbabwe,v Zimbabwe,Harare,19-Jan-20,victor nyauchi,right_arm_medium_fast,873.0,away,563.0,spin
+Test # 2381,465793.0,dhananjaya de silva,DNB,-,-,-,-,0,-,-,-,-,4.0,Zimbabwe,v Zimbabwe,Harare,19-Jan-20,-,,184.0,away,563.0,spin
+Test # 2383,465793.0,dhananjaya de silva,42,91,64,5,1,6,61.904761904761905,65.62,6,bowled,2.0,Zimbabwe,v Zimbabwe,Harare,27-Jan-20,sikandar raza,right_arm_off,699.0,away,563.0,spin
+Test # 2383,465793.0,dhananjaya de silva,DNB,-,-,-,-,0,-,-,-,-,4.0,Zimbabwe,v Zimbabwe,Harare,27-Jan-20,-,,451.0,away,563.0,spin
+Test # 2399,465793.0,dhananjaya de silva,79*,142,106,11,1,12,63.29113924050633,74.52,5,retired notout,1.0,South Africa,v South Africa,Centurion,26-Dec-20,,,1017.0,away,506.0,pace
+Test # 2399,465793.0,dhananjaya de silva,absent,-,-,-,-,0,-,-,-,-,3.0,South Africa,v South Africa,Centurion,26-Dec-20,-,,180.0,away,506.0,pace
+Test # 2416,465793.0,dhananjaya de silva,13,45,26,2,0,2,61.53846153846154,50,5,bowled,1.0,West Indies,v West Indies,North Sound,21-Mar-21,kemar roach,right_arm_medium_fast,440.0,away,490.0,spin
+Test # 2416,465793.0,dhananjaya de silva,50,115,79,6,0,6,48.0,63.29,5,bowled,3.0,West Indies,v West Indies,North Sound,21-Mar-21,alzarri joseph,right_arm_fast,712.0,away,490.0,spin
+Test # 2417,465793.0,dhananjaya de silva,39,205,140,3,0,3,30.76923076923077,27.85,5,lbw,2.0,West Indies,v West Indies,North Sound,29-Mar-21,jermaine blackwood,right_arm_off,612.0,away,490.0,spin
+Test # 2417,465793.0,dhananjaya de silva,DNB,-,-,-,-,0,-,-,-,-,4.0,West Indies,v West Indies,North Sound,29-Mar-21,-,,473.0,away,490.0,spin
+Test # 2418,465793.0,dhananjaya de silva,166,412,291,22,0,22,53.01204819277109,57.04,5,bowled,2.0,Sri Lanka,v Bangladesh,Pallekele,21-Apr-21,taskin ahmed,right_arm_fast,1189.0,home,603.0,spin
+Test # 2419,465793.0,dhananjaya de silva,2,13,9,0,0,0,0.0,22.22,5,caught,1.0,Sri Lanka,v Bangladesh,Pallekele,29-Apr-21,�taijul islam,left_arm_orthodox,744.0,home,603.0,spin
+Test # 2419,465793.0,dhananjaya de silva,41,73,52,4,1,5,53.65853658536586,78.84,5,caught,3.0,Sri Lanka,v Bangladesh,Pallekele,29-Apr-21,mehidy hasan miraz,right_arm_off,421.0,home,603.0,spin
+Test # 2434,465793.0,dhananjaya de silva,61,129,95,5,0,5,32.78688524590164,64.21,5,hit wicket,1.0,Sri Lanka,v West Indies,Galle,21-Nov-21,shannon gabriel,right_arm_fast,616.0,home,518.0,spin
+Test # 2434,465793.0,dhananjaya de silva,1,6,7,0,0,0,0.0,14.28,5,caught,3.0,Sri Lanka,v West Indies,Galle,21-Nov-21,jomel warrican,left_arm_orthodox,351.0,home,518.0,spin
+Test # 2437,465793.0,dhananjaya de silva,2,3,2,0,0,0,0.0,100,5,caught,1.0,Sri Lanka,v West Indies,Galle,29-Nov-21,veerasammy permaul,left_arm_orthodox,457.0,home,518.0,spin
+Test # 2437,465793.0,dhananjaya de silva,155*,377,262,11,2,13,36.12903225806451,59.16,5,not out,3.0,Sri Lanka,v West Indies,Galle,29-Nov-21,,,477.0,home,518.0,spin
+Test # 2452,465793.0,dhananjaya de silva,1,17,8,0,0,0,0.0,12.5,5,lbw,2.0,India,v India,Mohali,04-Mar-22,ravichandran ashwin,right_arm_off,748.0,away,463.0,spin
+Test # 2452,465793.0,dhananjaya de silva,30,72,58,5,0,5,66.66666666666666,51.72,5,caught,3.0,India,v India,Mohali,04-Mar-22,ravindra jadeja,left_arm_orthodox,178.0,away,463.0,spin
+Test # 2456,465793.0,dhananjaya de silva,10,32,24,1,0,1,40.0,41.66,5,lbw,2.0,India,v India,Bengaluru,12-Mar-22,mohammed shami,,361.0,away,548.0,spin
+Test # 2456,465793.0,dhananjaya de silva,4,24,21,0,0,0,0.0,19.04,5,caught,4.0,India,v India,Bengaluru,12-Mar-22,ravichandran ashwin,right_arm_off,511.0,away,548.0,spin
+Test # 2462,465793.0,dhananjaya de silva,6,48,27,0,0,0,0.0,22.22,5,caught,1.0,Bangladesh,v Bangladesh,Chattogram,15-May-22,shakib al hasan,left_arm_orthodox,862.0,away,520.0,spin
+Test # 2462,465793.0,dhananjaya de silva,33,80,60,3,1,4,54.54545454545454,55,6,caught,3.0,Bangladesh,v Bangladesh,Chattogram,15-May-22,shakib al hasan,left_arm_orthodox,260.0,away,520.0,spin
+Test # 2463,465793.0,dhananjaya de silva,58,154,95,9,0,9,62.06896551724138,61.05,6,caught,2.0,Bangladesh,v Bangladesh,Mirpur,23-May-22,shakib al hasan,left_arm_orthodox,871.0,away,480.0,spin
+Test # 2463,465793.0,dhananjaya de silva,DNB,-,-,-,-,0,-,-,-,-,4.0,Bangladesh,v Bangladesh,Mirpur,23-May-22,-,,198.0,away,480.0,spin
+Test # 2469,465793.0,dhananjaya de silva,14,29,22,2,0,2,57.14285714285714,63.63,5,caught,1.0,Sri Lanka,v Australia,Galle,29-Jun-22,mitchell swepson,right_arm_leg,533.0,home,518.0,spin
+Test # 2469,465793.0,dhananjaya de silva,11,37,20,0,0,0,0.0,55,5,lbw,3.0,Sri Lanka,v Australia,Galle,29-Jun-22,travis  head,right_arm_off,123.0,home,518.0,spin
+Test # 2472,465793.0,dhananjaya de silva,14,34,28,2,0,2,57.14285714285714,50,6,bowled,1.0,Sri Lanka,v Pakistan,Galle,16-Jul-22,shaheen shah afridi,left_arm_fast,440.0,home,518.0,spin
+Test # 2472,465793.0,dhananjaya de silva,20,29,20,2,1,3,70.0,100,7,bowled,3.0,Sri Lanka,v Pakistan,Galle,16-Jul-22,�yasir shah,right_arm_leg,681.0,home,518.0,spin
+Test # 2473,465793.0,dhananjaya de silva,33,96,61,3,1,4,54.54545454545454,54.09,6,bowled,1.0,Sri Lanka,v Pakistan,Galle,24-Jul-22,naseem shah,right_arm_fast,609.0,home,518.0,spin
+Test # 2473,465793.0,dhananjaya de silva,109,242,171,16,0,16,58.71559633027523,63.74,7,run out,3.0,Sri Lanka,v Pakistan,Galle,24-Jul-22,�yasir shah,right_arm_leg,621.0,home,518.0,spin
+Test # 2498,465793.0,dhananjaya de silva,46,95,59,5,1,6,56.52173913043478,77.96,6,caught,1.0,New Zealand,v New Zealand,Christchurch,09-Mar-23,tim southee,right_arm_medium_fast,728.0,away,548.0,pace
+Test # 2498,465793.0,dhananjaya de silva,47*,112,73,7,0,7,59.57446808510638,64.38,7,not out,3.0,New Zealand,v New Zealand,Christchurch,09-Mar-23,,,587.0,away,548.0,pace
+Test # 2500,465793.0,dhananjaya de silva,0,7,6,0,0,0,-,0,7,caught,2.0,New Zealand,v New Zealand,Wellington,17-Mar-23,mitchell bracewell,right_arm_off,744.0,away,533.0,pace
+Test # 2500,465793.0,dhananjaya de silva,98,257,185,12,1,13,55.10204081632652,52.97,6,caught,3.0,New Zealand,v New Zealand,Wellington,17-Mar-23,mitchell bracewell,right_arm_off,358.0,away,533.0,pace
+Test # 2502,465793.0,dhananjaya de silva,12,27,16,3,0,3,100.0,75,7,lbw,1.0,Sri Lanka,v Ireland,Galle,16-Apr-23,andy mcbrine,right_arm_off,734.0,home,518.0,spin
+Test # 2503,465793.0,dhananjaya de silva,12*,-,17,2,0,2,66.66666666666666,70.58,6,not out,2.0,Sri Lanka,v Ireland,Galle,24-Apr-23,,,1196.0,home,518.0,spin
+Test # 2511,465793.0,dhananjaya de silva,122,297,214,12,3,15,54.09836065573771,57,6,caught,1.0,Sri Lanka,v Pakistan,Galle,16-Jul-23,naseem shah,right_arm_fast,773.0,home,518.0,spin
+Test # 2511,465793.0,dhananjaya de silva,82,186,118,10,2,12,63.41463414634146,69.49,6,caught,3.0,Sri Lanka,v Pakistan,Galle,16-Jul-23,shaheen shah afridi,left_arm_fast,412.0,home,518.0,spin
+Test # 2514,465793.0,dhananjaya de silva,57,96,68,9,1,10,73.68421052631578,83.82,6,caught,1.0,Sri Lanka,v Pakistan,Colombo (SSC),24-Jul-23,abrar ahmed,right_arm_leg,742.0,home,484.0,spin
+Test # 2514,465793.0,dhananjaya de silva,10,58,38,2,0,2,80.0,26.31,6,caught,3.0,Sri Lanka,v Pakistan,Colombo (SSC),24-Jul-23,noman ali,left_arm_orthodox,188.0,home,484.0,spin
+Test # 2527,465793.0,dhananjaya de silva,0,1,1,0,0,0,-,0,6,run out,2.0,Sri Lanka,v Afghanistan,Colombo (SSC),02-Feb-24,hashmatullah shahidi,right_arm_off,637.0,home,484.0,spin
+Test # 2527,465793.0,dhananjaya de silva,DNB,-,-,-,-,0,-,-,-,-,4.0,Sri Lanka,v Afghanistan,Colombo (SSC),02-Feb-24,-,,352.0,home,484.0,spin
+Test # 2536,465793.0,dhananjaya de silva,102,204,131,12,1,13,52.94117647058824,77.86,6,caught,1.0,Bangladesh,v Bangladesh,Sylhet,22-Mar-24,nahid rana,right_arm_fast,468.0,away,543.0,spin
+Test # 2536,465793.0,dhananjaya de silva,108,282,179,9,2,11,44.44444444444444,60.33,6,caught,3.0,Bangladesh,v Bangladesh,Sylhet,22-Mar-24,mehidy hasan miraz,right_arm_off,600.0,away,543.0,spin
+Test # 2537,465793.0,dhananjaya de silva,70,161,111,6,2,8,51.42857142857142,63.06,6,lbw,1.0,Bangladesh,v Bangladesh,Chattogram,30-Mar-24,khaled ahmed,right_arm_medium_fast,709.0,away,520.0,spin
+Test # 2537,465793.0,dhananjaya de silva,1,9,7,0,0,0,0.0,14.28,6,caught,3.0,Bangladesh,v Bangladesh,Chattogram,30-Mar-24,hasan mahmud,right_arm_medium_fast,475.0,away,520.0,spin
+Test # 2545,465793.0,dhananjaya de silva,74,155,84,8,0,8,43.24324324324324,88.09,6,caught,1.0,England,v England,Manchester,21-Aug-24,shoaib bashir,right_arm_off,594.0,away,531.0,pace
+Test # 2545,465793.0,dhananjaya de silva,11,36,25,1,0,1,36.36363636363637,44,6,lbw,3.0,England,v England,Manchester,21-Aug-24,matthew potts,right_arm_medium_fast,531.0,away,531.0,pace
+Test # 2546,465793.0,dhananjaya de silva,0,2,3,0,0,0,-,0,6,caught,2.0,England,v England,Lord's,29-Aug-24,matthew potts,right_arm_medium_fast,623.0,away,495.0,pace
+Test # 2546,465793.0,dhananjaya de silva,50,109,71,7,0,7,56.00000000000001,70.42,7,bowled,4.0,England,v England,Lord's,29-Aug-24,gus atkinson,right_arm_medium_fast,543.0,away,495.0,pace
+Test # 2548,465793.0,dhananjaya de silva,69,132,111,11,0,11,63.76811594202898,62.16,6,caught,2.0,England,v England,The Oval,06-Sept-24,josh hull,left_arm_medium_fast,588.0,away,523.0,pace
+Test # 2548,465793.0,dhananjaya de silva,DNB,-,-,-,-,0,-,-,-,-,4.0,England,v England,The Oval,06-Sept-24,-,,375.0,away,523.0,pace
+Test # 2549,465793.0,dhananjaya de silva,11,27,24,2,0,2,72.72727272727273,45.83,6,bowled,1.0,Sri Lanka,v New Zealand,Galle,18-Sept-24,glenn phillips,right_arm_off,645.0,home,518.0,spin
+Test # 2549,465793.0,dhananjaya de silva,40,99,77,4,0,4,40.0,51.94,6,stumped,3.0,Sri Lanka,v New Zealand,Galle,18-Sept-24,ajaz patel,left_arm_orthodox,520.0,home,518.0,spin
+Test # 2551,465793.0,dhananjaya de silva,44,87,80,3,1,4,40.909090909090914,55,6,caught,1.0,Sri Lanka,v New Zealand,Galle,26-Sept-24,glenn phillips,right_arm_off,690.0,home,518.0,spin
+Test # 2563,465793.0,dhananjaya de silva,7,19,12,1,0,1,57.14285714285714,58.33,6,bowled,2.0,South Africa,v South Africa,Durban,27-Nov-24,marco jansen,left_arm_fast,233.0,away,450.0,pace
+Test # 2563,465793.0,dhananjaya de silva,59,104,81,9,1,10,71.1864406779661,72.83,7,caught,4.0,South Africa,v South Africa,Durban,27-Nov-24,keshav maharaj,left_arm_orthodox,648.0,away,450.0,pace
+Test # 2566,465793.0,dhananjaya de silva,14,52,27,1,0,1,28.57142857142857,51.85,6,caught,2.0,South Africa,v South Africa,Gqeberha,05-Dec-24,dane paterson,right_arm_medium_fast,686.0,away,456.0,pace
+Test # 2566,465793.0,dhananjaya de silva,50,121,92,7,0,7,56.00000000000001,54.34,6,caught,4.0,South Africa,v South Africa,Gqeberha,05-Dec-24,kagiso rabada,right_arm_fast,555.0,away,456.0,pace
+Test # 2579,465793.0,dhananjaya de silva,22,46,34,3,0,3,54.54545454545454,64.7,6,stumped,2.0,Sri Lanka,v Australia,Galle,29-Jan-25,matthew kuhnemann,left_arm_orthodox,819.0,home,518.0,spin
+Test # 2579,465793.0,dhananjaya de silva,39,59,50,8,0,8,82.05128205128204,78,6,caught,3.0,Sri Lanka,v Australia,Galle,29-Jan-25,matthew kuhnemann,left_arm_orthodox,247.0,home,518.0,spin
+Test # 2580,465793.0,dhananjaya de silva,0,2,1,0,0,0,-,0,6,caught,1.0,Sri Lanka,v Australia,Galle,06-Feb-25,mitchell starc,left_arm_fast,671.0,home,518.0,spin
+Test # 2580,465793.0,dhananjaya de silva,23,49,46,4,0,4,69.56521739130434,50,6,caught,3.0,Sri Lanka,v Australia,Galle,06-Feb-25,matthew kuhnemann,left_arm_orthodox,306.0,home,518.0,spin
+Test # 2586,465793.0,dhananjaya de silva,19,44,36,2,0,2,42.10526315789473,52.77,6,caught,2.0,Sri Lanka,v Bangladesh,Galle,17-Jun-25,nayeem hasan,right_arm_off,980.0,home,518.0,spin
+Test # 2586,465793.0,dhananjaya de silva,12*,27,30,1,1,2,83.33333333333334,40,6,not out,4.0,Sri Lanka,v Bangladesh,Galle,17-Jun-25,,,357.0,home,518.0,spin
+Test # 2588,465793.0,dhananjaya de silva,7,14,10,1,0,1,57.14285714285714,70,5,lbw,2.0,Sri Lanka,v Bangladesh,Colombo (SSC),25-Jun-25,taijul islam,left_arm_orthodox,705.0,home,484.0,spin

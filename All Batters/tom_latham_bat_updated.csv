@@ -1,0 +1,159 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2120,388802,tom latham,0,10,8,0,0,0,-,0.0,4,caught,1,New Zealand,v India,Wellington,2014-02-14,,,,home,533.0,pace
+Test # 2120,388802,tom latham,29,111,64,3,0,3,41.37931034482759,45.31,4,caught,3,New Zealand,v India,Wellington,2014-02-14,,,,home,533.0,pace
+Test # 2123,388802,tom latham,83,260,206,10,0,10,48.19277108433735,40.29,1,caught,1,West Indies,v West Indies,Kingston,2014-06-08,,,,away,382.0,spin
+Test # 2123,388802,tom latham,73,242,181,8,0,8,43.83561643835616,40.33,2,caught,3,West Indies,v West Indies,Kingston,2014-06-08,,,,away,382.0,spin
+Test # 2125,388802,tom latham,82,229,163,10,0,10,48.78048780487805,50.3,1,caught,1,West Indies,v West Indies,Port of Spain,2014-06-16,,,,away,478.0,spin
+Test # 2125,388802,tom latham,36,195,138,5,0,5,55.55555555555556,26.08,1,caught,3,West Indies,v West Indies,Port of Spain,2014-06-16,,,,away,478.0,spin
+Test # 2127,388802,tom latham,14,47,32,3,0,3,85.71428571428571,43.75,1,lbw,1,West Indies,v West Indies,Bridgetown,2014-06-26,,,,away,514.0,spin
+Test # 2127,388802,tom latham,0,9,9,0,0,0,-,0.0,1,caught,3,West Indies,v West Indies,Bridgetown,2014-06-26,,,,away,514.0,spin
+Test # 2144,388802,tom latham,103,308,222,13,0,13,50.48543689320388,46.39,1,lbw,2,UAE,v Pakistan,Abu Dhabi,2014-11-09,,,,away,,
+Test # 2144,388802,tom latham,20,62,35,3,0,3,60.0,57.14,1,caught,4,UAE,v Pakistan,Abu Dhabi,2014-11-09,,,,away,,
+Test # 2146,388802,tom latham,137,394,269,11,1,12,36.496350364963504,50.92,1,caught,1,UAE,v Pakistan,Dubai (DICS),2014-11-17,,,,away,,
+Test # 2146,388802,tom latham,9,53,35,1,0,1,44.44444444444444,25.71,1,caught,3,UAE,v Pakistan,Dubai (DICS),2014-11-17,,,,away,,
+Test # 2147,388802,tom latham,13,44,32,2,0,2,61.53846153846154,40.62,1,caught,2,UAE,v Pakistan,Sharjah,2014-11-26,,,,away,,
+Test # 2151,388802,tom latham,27,106,65,3,0,3,44.44444444444444,41.53,1,caught,1,New Zealand,v Sri Lanka,Christchurch,2014-12-26,,,,home,548.0,pace
+Test # 2151,388802,tom latham,17,24,24,3,0,3,70.58823529411765,70.83,1,caught,4,New Zealand,v Sri Lanka,Christchurch,2014-12-26,,,,home,548.0,pace
+Test # 2155,388802,tom latham,6,35,21,0,0,0,0.0,28.57,1,caught,1,New Zealand,v Sri Lanka,Wellington,2015-01-03,,,,home,533.0,pace
+Test # 2155,388802,tom latham,35,127,86,4,0,4,45.714285714285715,40.69,1,caught,3,New Zealand,v Sri Lanka,Wellington,2015-01-03,,,,home,533.0,pace
+Test # 2162,388802,tom latham,59,151,98,10,0,10,67.79661016949152,60.2,2,lbw,2,England,v England,Lord's,2015-05-21,,,,away,495.0,pace
+Test # 2162,388802,tom latham,0,7,1,0,0,0,-,0.0,2,lbw,4,England,v England,Lord's,2015-05-21,,,,away,495.0,pace
+Test # 2163,388802,tom latham,84,224,180,13,0,13,61.904761904761905,46.66,2,caught,1,England,v England,Leeds,2015-05-29,,,,away,646.0,pace
+Test # 2163,388802,tom latham,3,24,17,0,0,0,0.0,17.64,1,caught,3,England,v England,Leeds,2015-05-29,,,,away,646.0,pace
+Test # 2185,388802,tom latham,47,129,93,3,0,3,25.53191489361702,50.53,2,caught,2,Australia,v Australia,Brisbane,2015-11-05,,,,away,472.0,pace
+Test # 2185,388802,tom latham,29,100,71,3,1,4,62.06896551724138,40.84,1,lbw,4,Australia,v Australia,Brisbane,2015-11-05,,,,away,472.0,pace
+Test # 2187,388802,tom latham,36,127,85,6,0,6,66.66666666666666,42.35,2,caught,2,Australia,v Australia,W.A.C.A,2015-11-13,,,,away,,
+Test # 2187,388802,tom latham,15,42,32,2,0,2,53.333333333333336,46.87,1,caught,4,Australia,v Australia,W.A.C.A,2015-11-13,,,,away,,
+Test # 2190,388802,tom latham,50,136,103,7,0,7,56.00000000000001,48.54,2,caught,1,Australia,v Australia,Adelaide,2015-11-27,,,,away,491.0,pace
+Test # 2190,388802,tom latham,10,64,45,1,0,1,40.0,22.22,1,caught,3,Australia,v Australia,Adelaide,2015-11-27,,,,away,491.0,pace
+Test # 2192,388802,tom latham,22,71,46,3,0,3,54.54545454545454,47.82,2,caught,1,New Zealand,v Sri Lanka,Dunedin,2015-12-10,,,,home,,
+Test # 2192,388802,tom latham,109*,304,180,8,0,8,29.357798165137616,60.55,1,not out,3,New Zealand,v Sri Lanka,Dunedin,2015-12-10,,,,home,,
+Test # 2194,388802,tom latham,28,99,72,3,1,4,64.28571428571429,38.88,2,caught,2,New Zealand,v Sri Lanka,Hamilton,2015-12-18,,,,home,523.0,pace
+Test # 2194,388802,tom latham,4,15,9,1,0,1,100.0,44.44,1,caught,4,New Zealand,v Sri Lanka,Hamilton,2015-12-18,,,,home,523.0,pace
+Test # 2201,388802,tom latham,6,12,6,1,0,1,66.66666666666666,100.0,2,caught,1,New Zealand,v Australia,Wellington,2016-02-12,,,,home,533.0,pace
+Test # 2201,388802,tom latham,63,215,164,3,0,3,19.047619047619047,38.41,1,caught,3,New Zealand,v Australia,Wellington,2016-02-12,,,,home,533.0,pace
+Test # 2202,388802,tom latham,4,67,40,0,0,0,0.0,10.0,2,caught,1,New Zealand,v Australia,Christchurch,2016-02-20,,,,home,548.0,pace
+Test # 2202,388802,tom latham,39,105,71,7,0,7,71.7948717948718,54.92,1,caught,3,New Zealand,v Australia,Christchurch,2016-02-20,,,,home,548.0,pace
+Test # 2210,388802,tom latham,105,308,209,12,0,12,45.714285714285715,50.23,2,caught,2,Zimbabwe,v Zimbabwe,Bulawayo,2016-07-28,,,,away,456.0,spin
+Test # 2214,388802,tom latham,136,359,269,11,0,11,32.35294117647059,50.55,2,caught,1,Zimbabwe,v Zimbabwe,Bulawayo,2016-08-06,,,,away,456.0,spin
+Test # 2214,388802,tom latham,13,25,21,1,1,2,76.92307692307693,61.9,1,caught,3,Zimbabwe,v Zimbabwe,Bulawayo,2016-08-06,,,,away,456.0,spin
+Test # 2219,388802,tom latham,4,28,23,0,0,0,0.0,17.39,2,caught,2,South Africa,v South Africa,Durban,2016-08-19,,,,away,450.0,pace
+Test # 2220,388802,tom latham,4,23,11,1,0,1,100.0,36.36,2,caught,2,South Africa,v South Africa,Centurion,2016-08-27,,,,away,506.0,pace
+Test # 2220,388802,tom latham,0,1,1,0,0,0,-,0.0,1,bowled,4,South Africa,v South Africa,Centurion,2016-08-27,,,,away,506.0,pace
+Test # 2221,388802,tom latham,58,220,151,5,0,5,34.48275862068966,38.41,2,lbw,2,India,v India,Kanpur,2016-09-22,,,,away,381.0,spin
+Test # 2221,388802,tom latham,2,19,15,0,0,0,0.0,13.33,1,lbw,4,India,v India,Kanpur,2016-09-22,,,,away,381.0,spin
+Test # 2222,388802,tom latham,1,8,2,0,0,0,0.0,50.0,2,lbw,2,India,v India,Eden Gardens,2016-09-30,,,,away,,
+Test # 2222,388802,tom latham,74,208,148,8,0,8,43.24324324324324,50.0,1,caught,4,India,v India,Eden Gardens,2016-09-30,,,,away,,
+Test # 2223,388802,tom latham,53,136,104,7,0,7,52.83018867924528,50.96,2,caught,2,India,v India,Indore,2016-10-08,,,,away,,
+Test # 2223,388802,tom latham,6,8,10,0,1,1,100.0,60.0,1,lbw,4,India,v India,Indore,2016-10-08,,,,away,,
+Test # 2234,388802,tom latham,1,22,19,0,0,0,0.0,5.26,1,lbw,2,New Zealand,v Pakistan,Christchurch,2016-11-17,,,,home,548.0,pace
+Test # 2234,388802,tom latham,9,36,25,1,0,1,44.44444444444444,36.0,1,caught,4,New Zealand,v Pakistan,Christchurch,2016-11-17,,,,home,548.0,pace
+Test # 2237,388802,tom latham,0,4,1,0,0,0,-,0.0,2,caught,1,New Zealand,v Pakistan,Hamilton,2016-11-25,,,,home,523.0,pace
+Test # 2237,388802,tom latham,80,241,150,12,0,12,60.0,53.33,2,caught,3,New Zealand,v Pakistan,Hamilton,2016-11-25,,,,home,523.0,pace
+Test # 2246,388802,tom latham,177,463,329,18,1,19,44.06779661016949,53.79,2,lbw,2,New Zealand,v Bangladesh,Wellington,2017-01-12,,,,home,533.0,pace
+Test # 2246,388802,tom latham,16,41,32,1,0,1,25.0,50.0,1,bowled,4,New Zealand,v Bangladesh,Wellington,2017-01-12,,,,home,533.0,pace
+Test # 2248,388802,tom latham,68,189,111,11,0,11,64.70588235294117,61.26,2,caught,2,New Zealand,v Bangladesh,Christchurch,2017-01-20,,,,home,548.0,pace
+Test # 2248,388802,tom latham,41*,70,59,6,1,7,73.17073170731707,69.49,2,not out,4,New Zealand,v Bangladesh,Christchurch,2017-01-20,,,,home,548.0,pace
+Test # 2253,388802,tom latham,10,24,19,2,0,2,80.0,52.63,1,caught,2,New Zealand,v South Africa,Dunedin,2017-03-08,,,,home,,
+Test # 2255,388802,tom latham,8,27,18,1,0,1,50.0,44.44,2,caught,1,New Zealand,v South Africa,Wellington,2017-03-16,,,,home,533.0,pace
+Test # 2255,388802,tom latham,6,20,15,1,0,1,66.66666666666666,40.0,1,caught,3,New Zealand,v South Africa,Wellington,2017-03-16,,,,home,533.0,pace
+Test # 2257,388802,tom latham,50,134,103,10,0,10,80.0,48.54,1,caught,2,New Zealand,v South Africa,Hamilton,2017-03-25,,,,home,523.0,pace
+Test # 2284,388802,tom latham,37,120,87,5,0,5,54.054054054054056,42.52,1,caught,2,New Zealand,v West Indies,Wellington,2017-12-01,,,,home,533.0,pace
+Test # 2287,388802,tom latham,22,85,56,4,0,4,72.72727272727273,39.28,2,caught,1,New Zealand,v West Indies,Hamilton,2017-12-09,,,,home,523.0,pace
+Test # 2287,388802,tom latham,22,77,46,3,0,3,54.54545454545454,47.82,2,lbw,3,New Zealand,v West Indies,Hamilton,2017-12-09,,,,home,523.0,pace
+Test # 2299,388802,tom latham,26,152,112,3,0,3,46.15384615384615,23.21,2,caught,2,New Zealand,v England,Auckland,2018-03-22,,,,home,,
+Test # 2301,388802,tom latham,0,6,3,0,0,0,-,0.0,2,caught,2,New Zealand,v England,Christchurch,2018-03-30,,,,home,548.0,pace
+Test # 2301,388802,tom latham,83,282,207,10,0,10,48.19277108433735,40.09,1,caught,4,New Zealand,v England,Christchurch,2018-03-30,,,,home,548.0,pace
+Test # 2327,388802,tom latham,13,-,38,2,0,2,61.53846153846154,34.21,2,caught,1,UAE,v Pakistan,Abu Dhabi,2018-11-16,,,,away,,
+Test # 2327,388802,tom latham,0,-,1,0,0,0,-,0.0,2,bowled,3,UAE,v Pakistan,Abu Dhabi,2018-11-16,,,,away,,
+Test # 2330,388802,tom latham,22,112,72,3,0,3,54.54545454545454,30.55,2,caught,2,UAE,v Pakistan,Dubai (DICS),2018-11-24,,,,away,,
+Test # 2330,388802,tom latham,50,202,158,4,0,4,32.0,31.64,2,caught,3,UAE,v Pakistan,Dubai (DICS),2018-11-24,,,,away,,
+Test # 2332,388802,tom latham,4,-,11,1,0,1,100.0,36.36,2,lbw,1,UAE,v Pakistan,Abu Dhabi,2018-12-03,,,,away,,
+Test # 2332,388802,tom latham,10,-,37,0,0,0,0.0,27.02,2,caught,3,UAE,v Pakistan,Abu Dhabi,2018-12-03,,,,away,,
+Test # 2335,388802,tom latham,264*,694,489,21,1,22,34.090909090909086,53.98,2,not out,2,New Zealand,v Sri Lanka,Wellington,2018-12-15,,,,home,533.0,pace
+Test # 2336,388802,tom latham,10,51,30,1,0,1,40.0,33.33,2,caught,1,New Zealand,v Sri Lanka,Christchurch,2018-12-26,,,,home,548.0,pace
+Test # 2336,388802,tom latham,176,574,370,17,1,18,42.04545454545455,47.56,2,caught,3,New Zealand,v Sri Lanka,Christchurch,2018-12-26,,,,home,548.0,pace
+Test # 2349,388802,tom latham,161,368,248,17,3,20,53.41614906832298,64.91,2,caught,2,New Zealand,v Bangladesh,Hamilton,2019-02-28,,,,home,523.0,pace
+Test # 2350,388802,tom latham,4,21,16,1,0,1,100.0,25.0,2,caught,2,New Zealand,v Bangladesh,Wellington,2019-03-08,,,,home,533.0,pace
+Test # 2354,388802,tom latham,30,102,88,3,0,3,40.0,34.09,2,caught,1,Sri Lanka,v Sri Lanka,Galle,2019-08-14,,,,away,518.0,spin
+Test # 2354,388802,tom latham,45,108,81,3,1,4,40.0,55.55,2,caught,3,Sri Lanka,v Sri Lanka,Galle,2019-08-14,,,,away,518.0,spin
+Test # 2356,388802,tom latham,154,359,251,15,0,15,38.961038961038966,61.35,2,lbw,2,Sri Lanka,v Sri Lanka,Colombo (PSS),2019-08-22,,,,away,,
+Test # 2367,388802,tom latham,8,30,21,0,0,0,0.0,38.09,2,lbw,2,New Zealand,v England,Mount Maunganui,2019-11-21,,,,home,523.0,pace
+Test # 2371,388802,tom latham,105,249,172,16,0,16,60.952380952380956,61.04,2,bowled,1,New Zealand,v England,Hamilton,2019-11-29,,,,home,523.0,pace
+Test # 2371,388802,tom latham,18,44,29,2,0,2,44.44444444444444,62.06,1,caught,3,New Zealand,v England,Hamilton,2019-11-29,,,,home,523.0,pace
+Test # 2374,388802,tom latham,0,3,2,0,0,0,-,0.0,2,caught,2,Australia,v Australia,Perth,2019-12-12,,,,away,698.0,pace
+Test # 2374,388802,tom latham,18,110,68,1,0,1,22.22222222222222,26.47,2,lbw,4,Australia,v Australia,Perth,2019-12-12,,,,away,698.0,pace
+Test # 2376,388802,tom latham,50,236,144,4,0,4,32.0,34.72,1,caught,2,Australia,v Australia,Melbourne,2019-12-26,,,,away,260.0,pace
+Test # 2376,388802,tom latham,8,44,21,1,0,1,50.0,38.09,1,caught,4,Australia,v Australia,Melbourne,2019-12-26,,,,away,260.0,pace
+Test # 2378,388802,tom latham,49,226,133,4,0,4,32.6530612244898,36.84,1,caught,2,Australia,v Australia,Sydney,2020-01-03,pat cummins,right_arm_fast,513.0,away,622.0,pace
+Test # 2379,388802,tom latham,1,24,15,0,0,0,0.0,6.66,1,lbw,4,Australia,v Australia,Sydney,2020-01-03,josh hazlewood,right_arm_fast,200.0,away,622.0,pace
+Test # 2380,388802,tom latham,11,54,30,0,0,0,0.0,36.66,1,caught,2,New Zealand,v India,Wellington,2020-02-21,ishant sharma,right_arm_medium_fast,477.0,home,533.0,pace
+Test # 2381,388802,tom latham,7*,7,4,1,0,1,57.14285714285714,175.0,1,not out,4,New Zealand,v India,Wellington,2020-02-21,,,256.0,home,533.0,pace
+Test # 2382,388802,tom latham,52,197,122,5,0,5,38.46153846153847,42.62,1,bowled,2,New Zealand,v India,Christchurch,2020-02-29,umesh yadav,right_arm_fast,657.0,home,548.0,pace
+Test # 2383,388802,tom latham,52,117,74,10,0,10,76.92307692307693,70.27,1,caught,4,New Zealand,v India,Christchurch,2020-02-29,umesh yadav,right_arm_fast,670.0,home,548.0,pace
+Test # 2384,388802,tom latham,86,268,184,12,1,13,62.7906976744186,46.73,1,bowled,1,New Zealand,v West Indies,Hamilton,2020-12-03,alzarri joseph,right_arm_fast,451.0,home,523.0,pace
+Test # 2385,388802,tom latham,27,87,53,4,0,4,59.25925925925925,50.94,1,caught,1,New Zealand,v West Indies,Wellington,2020-12-11,alzarri joseph,right_arm_fast,956.0,home,533.0,pace
+Test # 2386,388802,tom latham,4,2,3,1,0,1,100.0,133.33,1,caught,1,New Zealand,v Pakistan,Mount Maunganui,2020-12-26,yasir shah,right_arm_leg,653.0,home,523.0,pace
+Test # 2387,388802,tom latham,53,185,112,3,0,3,22.641509433962266,47.32,1,caught,3,New Zealand,v Pakistan,Mount Maunganui,2020-12-26,naseem shah,right_arm_fast,339.0,home,523.0,pace
+Test # 2388,388802,tom latham,33,100,71,4,0,4,48.484848484848484,46.47,1,caught,2,New Zealand,v Pakistan,Christchurch,2021-01-03,faheem ashraf,right_arm_medium_fast,466.0,home,548.0,pace
+Test # 2389,388802,tom latham,23,77,57,2,0,2,34.78260869565217,40.35,1,bowled,1,England,v England,Lord's,2021-06-02,matthew potts,right_arm_medium_fast,310.0,away,495.0,pace
+Test # 2390,388802,tom latham,36,-,99,3,0,3,33.33333333333333,36.36,1,lbw,3,England,v England,Lord's,2021-06-02,matthew potts,right_arm_medium_fast,641.0,away,495.0,pace
+Test # 2391,388802,tom latham,6,25,16,1,0,1,66.66666666666666,37.5,1,lbw,2,England,v England,Birmingham,2021-06-10,stuart broad,right_arm_medium_fast,399.0,away,586.0,pace
+Test # 2392,388802,tom latham,23*,52,32,3,0,3,52.17391304347826,71.87,1,not out,4,England,v England,Birmingham,2021-06-10,,,273.0,away,586.0,pace
+Test # 2393,388802,tom latham,30,158,104,3,0,3,40.0,28.84,1,caught,2,England,v India,Southampton,2021-06-18,umesh yadav,right_arm_fast,564.0,away,559.0,pace
+Test # 2394,388802,tom latham,9,59,41,0,0,0,0.0,21.95,1,stumped,4,England,v India,Southampton,2021-06-18,jasprit bumrah,right_arm_fast,689.0,away,559.0,pace
+Test # 2395,388802,tom latham,95,401,282,10,0,10,42.10526315789473,33.68,1,stumped,2,India,v India,Kanpur,2021-11-25,umesh yadav,right_arm_fast,622.0,away,381.0,spin
+Test # 2396,388802,tom latham,52,218,146,3,0,3,23.076923076923077,35.61,1,bowled,4,India,v India,Kanpur,2021-11-25,ravindra jadeja,left_arm_orthodox,1050.0,away,381.0,spin
+Test # 2397,388802,tom latham,10,22,14,2,0,2,80.0,71.42,1,caught,2,India,v India,Wankhede,2021-12-03,umesh yadav,right_arm_fast,372.0,away,487.0,spin
+Test # 2398,388802,tom latham,6,16,15,1,0,1,66.66666666666666,40.0,1,lbw,4,India,v India,Wankhede,2021-12-03,ravindra jadeja,left_arm_orthodox,857.0,away,487.0,spin
+Test # 2399,388802,tom latham,1,15,14,0,0,0,0.0,7.14,1,caught,1,New Zealand,v Bangladesh,Mount Maunganui,2022-01-01,taijul islam,left_arm_orthodox,581.0,home,523.0,pace
+Test # 2400,388802,tom latham,14,41,30,2,0,2,57.14285714285714,46.66,1,bowled,3,New Zealand,v Bangladesh,Mount Maunganui,2022-01-01,taijul islam,left_arm_orthodox,631.0,home,523.0,pace
+Test # 2401,388802,tom latham,252,552,373,34,2,36,58.730158730158735,67.56,1,caught,1,New Zealand,v Bangladesh,Christchurch,2022-01-09,mehidy hasan miraz,right_arm_off,500.0,home,548.0,pace
+Test # 2402,388802,tom latham,15,78,61,2,0,2,53.333333333333336,24.59,1,bowled,2,New Zealand,v South Africa,Christchurch,2022-02-17,ruan de swardt,right_arm_medium_fast,644.0,home,548.0,pace
+Test # 2403,388802,tom latham,0,2,4,0,0,0,-,0.0,1,caught,2,New Zealand,v South Africa,Christchurch,2022-02-25,neil brand,left_arm_orthodox,739.0,home,548.0,pace
+Test # 2404,388802,tom latham,1,11,2,0,0,0,0.0,50.0,1,caught,4,New Zealand,v South Africa,Christchurch,2022-02-25,dane piedt,right_arm_off,728.0,home,548.0,pace
+Test # 2405,388802,tom latham,1,23,17,0,0,0,0.0,5.88,1,caught,1,England,v England,Lord's,2022-06-02,matthew potts,right_arm_medium_fast,587.0,away,495.0,pace
+Test # 2406,388802,tom latham,14,66,33,2,0,2,57.14285714285714,42.42,1,caught,3,England,v England,Lord's,2022-06-02,matthew potts,right_arm_medium_fast,744.0,away,495.0,pace
+Test # 2407,388802,tom latham,26,103,60,6,0,6,92.3076923076923,43.33,1,caught,1,England,v England,Nottingham,2022-06-10,stuart broad,right_arm_medium_fast,627.0,away,568.0,pace
+Test # 2408,388802,tom latham,4,6,5,1,0,1,100.0,80.0,1,bowled,3,England,v England,Nottingham,2022-06-10,mark wood,right_arm_fast,519.0,away,568.0,pace
+Test # 2409,388802,tom latham,0,5,6,0,0,0,-,0.0,1,caught,1,England,v England,Leeds,2022-06-23,jofra archer,right_arm_fast,352.0,away,646.0,pace
+Test # 2410,388802,tom latham,76,141,100,12,0,12,63.1578947368421,76.0,1,caught,3,England,v England,Leeds,2022-06-23,jake leach,right_arm_off,283.0,away,646.0,pace
+Test # 2411,388802,tom latham,113,286,191,10,0,10,35.39823008849557,59.16,1,caught,2,Pakistan,v Pakistan,Karachi,2022-12-26,naseem shah,right_arm_fast,673.0,away,657.0,spin
+Test # 2412,388802,tom latham,35*,28,24,3,1,4,51.42857142857142,145.83,3,not out,4,Pakistan,v Pakistan,Karachi,2022-12-26,,,426.0,away,657.0,spin
+Test # 2413,388802,tom latham,71,142,100,9,0,9,50.70422535211267,71.0,1,lbw,1,Pakistan,v Pakistan,Karachi,2023-01-02,naseem shah,right_arm_fast,453.0,away,657.0,spin
+Test # 2414,388802,tom latham,62,147,103,11,0,11,70.96774193548387,60.19,1,caught,3,Pakistan,v Pakistan,Karachi,2023-01-02,abrar ahmed,right_arm_leg,504.0,away,657.0,spin
+Test # 2415,388802,tom latham,1,19,13,0,0,0,0.0,7.69,1,caught,2,New Zealand,v England,Mount Maunganui,2023-02-16,james anderson,right_arm_medium_fast,562.0,home,523.0,pace
+Test # 2416,388802,tom latham,15,38,27,1,0,1,26.666666666666668,55.55,1,bowled,4,New Zealand,v England,Mount Maunganui,2023-02-16,stuart broad,right_arm_medium_fast,360.0,home,523.0,pace
+Test # 2417,388802,tom latham,35,103,76,3,1,4,51.42857142857142,46.05,1,caught,2,New Zealand,v England,Wellington,2023-02-24,james anderson,right_arm_medium_fast,418.0,home,533.0,pace
+Test # 2418,388802,tom latham,83,233,172,11,0,11,53.01204819277109,48.25,1,lbw,3,New Zealand,v England,Wellington,2023-02-24,harry brook,right_arm_medium_fast,653.0,home,533.0,pace
+Test # 2419,388802,tom latham,67,235,144,7,0,7,41.7910447761194,46.52,1,bowled,2,New Zealand,v Sri Lanka,Christchurch,2023-03-09,lahiru kumara,right_arm_fast,645.0,home,548.0,pace
+Test # 2420,388802,tom latham,24,115,80,3,0,3,50.0,30.0,1,bowled,4,New Zealand,v Sri Lanka,Christchurch,2023-03-09,lahiru kumara,right_arm_fast,520.0,home,548.0,pace
+Test # 2421,388802,tom latham,21,118,73,0,0,0,0.0,28.76,1,caught,1,New Zealand,v Sri Lanka,Wellington,2023-03-17,lahiru kumara,right_arm_fast,690.0,home,533.0,pace
+Test # 2422,388802,tom latham,21,57,44,3,0,3,57.14285714285714,47.72,1,caught,2,Bangladesh,v Bangladesh,Sylhet,2023-11-28,taijul islam,left_arm_orthodox,360.0,away,543.0,spin
+Test # 2423,388802,tom latham,0,4,6,0,0,0,-,0.0,1,caught,4,Bangladesh,v Bangladesh,Sylhet,2023-11-28,taijul islam,left_arm_orthodox,847.0,away,543.0,spin
+Test # 2424,388802,tom latham,4,25,20,0,0,0,0.0,20.0,1,caught,2,Bangladesh,v Bangladesh,Mirpur,2023-12-06,mehidy hasan miraz,right_arm_off,358.0,away,480.0,spin
+Test # 2425,388802,tom latham,26,86,60,3,0,3,46.15384615384615,43.33,1,caught,4,Bangladesh,v Bangladesh,Mirpur,2023-12-06,taijul islam,left_arm_orthodox,405.0,away,480.0,spin
+Test # 2426,388802,tom latham,20,79,48,4,0,4,80.0,41.66,1,caught,1,New Zealand,v South Africa,Mount Maunganui,2024-02-04,ruan de swardt,right_arm_medium_fast,686.0,home,523.0,pace
+Test # 2427,388802,tom latham,3,20,13,0,0,0,0.0,23.07,1,lbw,3,New Zealand,v South Africa,Mount Maunganui,2024-02-04,ruan de swardt,right_arm_medium_fast,490.0,home,523.0,pace
+Test # 2428,388802,tom latham,40,134,104,1,1,2,25.0,38.46,1,bowled,2,New Zealand,v South Africa,Hamilton,2024-02-13,neil brand,left_arm_orthodox,687.0,home,523.0,pace
+Test # 2429,388802,tom latham,30,82,57,5,0,5,66.66666666666666,52.63,1,caught,4,New Zealand,v South Africa,Hamilton,2024-02-13,dane piedt,right_arm_off,567.0,home,523.0,pace
+Test # 2430,388802,tom latham,5,20,13,1,0,1,80.0,38.46,1,bowled,2,New Zealand,v Australia,Wellington,2024-02-29,nathan lyon,right_arm_off,435.0,home,533.0,pace
+Test # 2431,388802,tom latham,8,24,18,1,0,1,50.0,44.44,1,caught,4,New Zealand,v Australia,Wellington,2024-02-29,josh hazlewood,right_arm_medium_fast,624.0,home,533.0,pace
+Test # 2432,388802,tom latham,38,100,69,7,0,7,73.68421052631578,55.07,1,caught,1,New Zealand,v Australia,Christchurch,2024-03-08,pat cummins,right_arm_fast,642.0,home,548.0,pace
+Test # 2433,388802,tom latham,73,252,168,8,0,8,43.83561643835616,43.45,1,caught,3,New Zealand,v Australia,Christchurch,2024-03-08,pat cummins,right_arm_fast,535.0,home,548.0,pace
+Test # 2434,388802,tom latham,70,151,111,6,0,6,34.285714285714285,63.06,1,caught,2,Sri Lanka,v Sri Lanka,Galle,2024-09-18,prabath jayasuriya,left_arm_orthodox,264.0,away,518.0,spin
+Test # 2435,388802,tom latham,28,86,68,2,0,2,28.57142857142857,41.17,1,lbw,4,Sri Lanka,v Sri Lanka,Galle,2024-09-18,prabath jayasuriya,left_arm_orthodox,567.0,away,518.0,spin
+Test # 2436,388802,tom latham,2,6,5,0,0,0,0.0,40.0,1,caught,2,Sri Lanka,v Sri Lanka,Galle,2024-09-26,nishan peiris,right_arm_off,543.0,away,518.0,spin
+Test # 2437,388802,tom latham,0,4,6,0,0,0,-,0.0,1,caught,3,Sri Lanka,v Sri Lanka,Galle,2024-09-26,nishan peiris,right_arm_off,732.0,away,518.0,spin
+Test # 2438,388802,tom latham,15,75,49,3,0,3,80.0,30.61,1,lbw,2,India,v India,Bengaluru,2024-10-16,ravindra jadeja,left_arm_orthodox,743.0,away,548.0,spin
+Test # 2439,388802,tom latham,0,7,6,0,0,0,-,0.0,1,lbw,4,India,v India,Bengaluru,2024-10-16,ravindra jadeja,left_arm_orthodox,467.0,away,548.0,spin
+Test # 2440,388802,tom latham,15,38,22,2,0,2,53.333333333333336,68.18,1,lbw,1,India,v India,Pune,2024-10-24,jasprit bumrah,right_arm_fast,356.0,away,645.0,spin
+Test # 2441,388802,tom latham,86,170,133,10,0,10,46.51162790697674,64.66,1,lbw,3,India,v India,Pune,2024-10-24,jasprit bumrah,right_arm_fast,743.0,away,645.0,spin
+Test # 2442,388802,tom latham,28,73,44,3,0,3,42.857142857142854,63.63,1,bowled,1,India,v India,Wankhede,2024-11-01,ravindra jadeja,left_arm_orthodox,664.0,away,487.0,spin
+Test # 2443,388802,tom latham,1,4,4,0,0,0,0.0,25.0,1,bowled,3,India,v India,Wankhede,2024-11-01,ravindra jadeja,left_arm_orthodox,635.0,away,487.0,spin
+Test # 2444,388802,tom latham,47,69,54,6,0,6,51.06382978723404,87.03,1,caught,1,New Zealand,v England,Christchurch,2024-11-28,gus atkinson,right_arm_medium_fast,635.0,home,548.0,pace
+Test # 2445,388802,tom latham,1,11,7,0,0,0,0.0,14.28,1,caught,3,New Zealand,v England,Christchurch,2024-11-28,chris woakes,right_arm_medium_fast,543.0,home,548.0,pace
+Test # 2446,388802,tom latham,17,70,32,1,0,1,23.52941176470588,53.12,1,bowled,2,New Zealand,v England,Wellington,2024-12-06,brydon carse,right_arm_medium_fast,343.0,home,533.0,pace
+Test # 2447,388802,tom latham,24,46,35,3,0,3,50.0,68.57,1,caught,4,New Zealand,v England,Wellington,2024-12-06,chris woakes,right_arm_medium_fast,632.0,home,533.0,pace
+Test # 2448,388802,tom latham,63,199,135,9,0,9,57.14285714285714,46.66,1,caught,1,New Zealand,v England,Hamilton,2024-12-14,matthew potts,right_arm_medium_fast,324.0,home,523.0,pace
+Test # 2449,388802,tom latham,19,42,31,3,0,3,63.1578947368421,61.29,1,bowled,3,New Zealand,v England,Hamilton,2024-12-14,shoaib bashir,right_arm_off,643.0,home,523.0,pace

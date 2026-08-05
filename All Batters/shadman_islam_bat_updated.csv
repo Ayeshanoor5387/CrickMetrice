@@ -1,0 +1,47 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Opposition,Country_x,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2331,629057.0,shadman islam,76,-,199.0,6.0,0.0,6,31.57894736842105,38.19,1.0,lbw,1.0,v West Indies,Bangladesh,Mirpur,30-Nov-18,,,,home,480.0,spin
+Test # 2349,629057.0,shadman islam,24,43,32.0,3.0,0.0,3,50.0,75.0,2.0,bowled,1.0,v New Zealand,New Zealand,Hamilton,28-Feb-19,,,,away,523.0,pace
+Test # 2349,629057.0,shadman islam,37,90,71.0,5.0,0.0,5,54.054054054054056,52.11,2.0,caught,3.0,v New Zealand,New Zealand,Hamilton,28-Feb-19,,,,away,523.0,pace
+Test # 2350,629057.0,shadman islam,27,84,53.0,4.0,0.0,4,59.25925925925925,50.94,2.0,caught,1.0,v New Zealand,New Zealand,Wellington,08-Mar-19,,,,away,533.0,pace
+Test # 2350,629057.0,shadman islam,29,59,44.0,4.0,0.0,4,55.172413793103445,65.9,2.0,caught,3.0,v New Zealand,New Zealand,Wellington,08-Mar-19,,,,away,533.0,pace
+Test # 2361,629057.0,shadman islam,0,4,4.0,0.0,0.0,0,-,0.0,1.0,caught,2.0,v Afghanistan,Bangladesh,Chattogram,05-Sept-19,,,,home,520.0,spin
+Test # 2361,629057.0,shadman islam,41,136,114.0,4.0,0.0,4,39.02439024390244,35.96,2.0,lbw,4.0,v Afghanistan,Bangladesh,Chattogram,05-Sept-19,,,,home,520.0,spin
+Test # 2366,629057.0,shadman islam,6,-,24.0,1.0,0.0,1,66.66666666666666,25.0,1.0,caught,1.0,v India,India,Indore,14-Nov-19,,,,away,,
+Test # 2366,629057.0,shadman islam,6,-,24.0,0.0,0.0,0,0.0,25.0,1.0,bowled,3.0,v India,India,Indore,14-Nov-19,,,,away,,
+Test # 2369,629057.0,shadman islam,29,-,52.0,5.0,0.0,5,68.96551724137932,55.76,1.0,caught,1.0,v India,India,Eden Gardens,22-Nov-19,,,,away,,
+Test # 2369,629057.0,shadman islam,0,-,5.0,0.0,0.0,0,-,0.0,1.0,lbw,3.0,v India,India,Eden Gardens,22-Nov-19,,,,away,,
+Test # 2407,629057.0,shadman islam,59,235,154.0,6.0,0.0,6,40.67796610169492,38.31,1.0,lbw,1.0,v West Indies,Bangladesh,Chattogram,03-Feb-21,jomel warrican,left_arm_orthodox,686.0,home,520.0,spin
+Test # 2407,629057.0,shadman islam,5,69,42.0,0.0,0.0,0,0.0,11.9,1.0,caught,3.0,v West Indies,Bangladesh,Chattogram,03-Feb-21,shannon gabriel,right_arm_fast,618.0,home,520.0,spin
+Test # 2427,629057.0,shadman islam,23,100,64.0,4.0,0.0,4,69.56521739130434,35.93,2.0,caught,1.0,v Zimbabwe,Zimbabwe,Harare,07-Jul-21,richard ngarava,left_arm_medium_fast,744.0,away,563.0,spin
+Test # 2427,629057.0,shadman islam,115*,259,196.0,9.0,0.0,9,31.30434782608696,58.67,1.0,not out,3.0,v Zimbabwe,Zimbabwe,Harare,07-Jul-21,,,540.0,away,563.0,spin
+Test # 2436,629057.0,shadman islam,14,36,28.0,3.0,0.0,3,85.71428571428571,50.0,1.0,lbw,1.0,v Pakistan,Bangladesh,Chattogram,26-Nov-21,hasan ali,right_arm_medium_fast,616.0,home,520.0,spin
+Test # 2436,629057.0,shadman islam,1,20,12.0,0.0,0.0,0,0.0,8.33,1.0,lbw,3.0,v Pakistan,Bangladesh,Chattogram,26-Nov-21,shaheen shah afridi,left_arm_fast,360.0,home,520.0,spin
+Test # 2439,629057.0,shadman islam,3,33,28.0,0.0,0.0,0,0.0,10.71,1.0,caught,2.0,v Pakistan,Bangladesh,Mirpur,04-Dec-21,sajid khan,right_arm_off,387.0,home,480.0,spin
+Test # 2439,629057.0,shadman islam,2,19,15.0,0.0,0.0,0,0.0,13.33,1.0,lbw,3.0,v Pakistan,Bangladesh,Mirpur,04-Dec-21,shaheen shah afridi,left_arm_fast,205.0,home,480.0,spin
+Test # 2444,629057.0,shadman islam,22,76,55.0,1.0,0.0,1,18.181818181818183,40.0,1.0,caught,2.0,v New Zealand,New Zealand,Mount Maunganui,01-Jan-22,neil wagner,left_arm_medium_fast,786.0,away,523.0,pace
+Test # 2444,629057.0,shadman islam,3,6,10.0,0.0,0.0,0,0.0,30.0,1.0,caught,4.0,v New Zealand,New Zealand,Mount Maunganui,01-Jan-22,tim southee,right_arm_medium_fast,211.0,away,523.0,pace
+Test # 2447,629057.0,shadman islam,7,5,8.0,0.0,0.0,0,0.0,87.5,1.0,caught,2.0,v New Zealand,New Zealand,Christchurch,09-Jan-22,trent boult,left_arm_medium_fast,647.0,away,548.0,pace
+Test # 2447,629057.0,shadman islam,21,55,48.0,3.0,0.0,3,57.14285714285714,43.75,1.0,caught,3.0,v New Zealand,New Zealand,Christchurch,09-Jan-22,kyle jamieson,right_arm_medium_fast,278.0,away,548.0,pace
+Test # 2460,629057.0,shadman islam,9,41,33.0,1.0,0.0,1,44.44444444444444,27.27,2.0,bowled,2.0,v South Africa,South Africa,Durban,31-Mar-22,simon harmer,right_arm_off,665.0,away,450.0,pace
+Test # 2460,629057.0,shadman islam,0,5,2.0,0.0,0.0,0,-,0.0,2.0,caught,4.0,v South Africa,South Africa,Durban,31-Mar-22,simon harmer,right_arm_off,257.0,away,450.0,pace
+Test # 2544,629057.0,shadman islam,93,329,183.0,12.0,0.0,12,51.61290322580645,50.81,1.0,bowled,2.0,v Pakistan,Pakistan,Rawalpindi,21-Aug-24,mohammad ali,left_arm_medium_fast,1013.0,away,545.0,spin
+Test # 2544,629057.0,shadman islam,9*,29,13.0,1.0,0.0,1,44.44444444444444,69.23,2.0,not out,4.0,v Pakistan,Pakistan,Rawalpindi,21-Aug-24,,,176.0,away,545.0,spin
+Test # 2547,629057.0,shadman islam,10,36,23.0,1.0,0.0,1,40.0,43.47,1.0,bowled,2.0,v Pakistan,Pakistan,Rawalpindi,30-Aug-24,khurram shahzad,right_arm_medium_fast,536.0,away,545.0,spin
+Test # 2547,629057.0,shadman islam,24,89,51.0,2.0,0.0,2,33.33333333333333,47.05,2.0,caught,4.0,v Pakistan,Pakistan,Rawalpindi,30-Aug-24,khurram shahzad,right_arm_medium_fast,357.0,away,545.0,spin
+Test # 2550,629057.0,shadman islam,2,5,6.0,0.0,0.0,0,0.0,33.33,1.0,bowled,2.0,v India,India,Chennai,19-Sept-24,jasprit bumrah,right_arm_fast,525.0,away,540.0,spin
+Test # 2550,629057.0,shadman islam,35,92,68.0,3.0,0.0,3,34.285714285714285,51.47,2.0,caught,4.0,v India,India,Chennai,19-Sept-24,ravichandran ashwin,right_arm_off,521.0,away,540.0,spin
+Test # 2552,629057.0,shadman islam,24,54,36.0,4.0,0.0,4,66.66666666666666,66.66,2.0,lbw,1.0,v India,India,Kanpur,27-Sept-24,akash deep,right_arm_medium_fast,518.0,away,381.0,spin
+Test # 2552,629057.0,shadman islam,50,123,101.0,10.0,0.0,10,80.0,49.5,1.0,caught,3.0,v India,India,Kanpur,27-Sept-24,akash deep,right_arm_medium_fast,244.0,away,381.0,spin
+Test # 2556,629057.0,shadman islam,0,10,4.0,0.0,0.0,0,-,0.0,2.0,caught,1.0,v South Africa,Bangladesh,Mirpur,21-Oct-24,wiaan mulder,right_arm_medium_fast,414.0,home,480.0,spin
+Test # 2556,629057.0,shadman islam,1,11,7.0,0.0,0.0,0,0.0,14.28,2.0,caught,3.0,v South Africa,Bangladesh,Mirpur,21-Oct-24,kagiso rabada,right_arm_fast,413.0,home,480.0,spin
+Test # 2559,629057.0,shadman islam,0,4,6.0,0.0,0.0,0,-,0.0,1.0,caught,2.0,v South Africa,Bangladesh,Chattogram,29-Oct-24,kagiso rabada,right_arm_fast,734.0,home,520.0,spin
+Test # 2559,629057.0,shadman islam,6,-,16.0,0.0,0.0,0,0.0,37.5,2.0,caught,3.0,v South Africa,Bangladesh,Chattogram,29-Oct-24,dane paterson,right_arm_medium_fast,143.0,home,520.0,spin
+Test # 2565,629057.0,shadman islam,64,207,137.0,5.0,1.0,6,40.625,46.71,2.0,caught,1.0,v West Indies,West Indies,Kingston,30-Nov-24,shamar joseph,right_arm_fast,310.0,away,382.0,spin
+Test # 2565,629057.0,shadman islam,46,135,82.0,7.0,0.0,7,60.86956521739131,56.09,2.0,caught,3.0,v West Indies,West Indies,Kingston,30-Nov-24,shamar joseph,right_arm_fast,453.0,away,382.0,spin
+Test # 2582,629057.0,shadman islam,12,44,23.0,1.0,0.0,1,33.33333333333333,52.17,2.0,caught,1.0,v Zimbabwe,Bangladesh,Sylhet,20-Apr-25,victor nyauchi,right_arm_medium_fast,464.0,home,543.0,spin
+Test # 2582,629057.0,shadman islam,4,16,10.0,1.0,0.0,1,100.0,40.0,1.0,caught,3.0,v Zimbabwe,Bangladesh,Sylhet,20-Apr-25,blessing muzarabani,right_arm_medium_fast,429.0,home,543.0,spin
+Test # 2583,629057.0,shadman islam,120,218,181.0,16.0,1.0,17,58.333333333333336,66.29,1.0,lbw,2.0,v Zimbabwe,Bangladesh,Chattogram,28-Apr-25,brian bennett,right_arm_off,671.0,home,520.0,spin
+Test # 2586,629057.0,shadman islam,14,68,53.0,1.0,0.0,1,28.57142857142857,26.41,1.0,caught,1.0,v Sri Lanka,Sri Lanka,Galle,17-Jun-25,tharindu rathnayake,left_arm_orthodox,980.0,away,518.0,spin
+Test # 2586,629057.0,shadman islam,76,162,126.0,7.0,0.0,7,36.84210526315789,60.31,1.0,lbw,3.0,v Sri Lanka,Sri Lanka,Galle,17-Jun-25,milan rathnayake,right_arm_medium_fast,357.0,away,518.0,spin
+Test # 2588,629057.0,shadman islam,46,132,93.0,7.0,0.0,7,60.86956521739131,49.46,1.0,caught,1.0,v Sri Lanka,Sri Lanka,Colombo (SSC),25-Jun-25,tharindu rathnayake,left_arm_orthodox,705.0,away,484.0,spin
+Test # 2588,629057.0,shadman islam,12,-,24.0,2.0,0.0,2,66.66666666666666,50.0,1.0,caught,3.0,v Sri Lanka,Sri Lanka,Colombo (SSC),25-Jun-25,prabath jayasuriya,left_arm_orthodox,133.0,away,484.0,spin

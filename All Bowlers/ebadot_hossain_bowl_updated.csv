@@ -1,0 +1,34 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Ground,Country_x,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2349,27,932355,ebadot hossain,4,107,1,3.96,2,2,v New Zealand,Hamilton,New Zealand,28-Feb-19,,,,away,New Zealand,523.0,pace
+Test # 2350,16,932355,ebadot hossain,2,84,0,5.25,2,2,v New Zealand,Wellington,New Zealand,8-Mar-19,,,,away,New Zealand,533.0,pace
+Test # 2366,31,932355,ebadot hossain,5,115,1,3.7,1,2,v India,Indore,India,14-Nov-19,,,,away,,,
+Test # 2369,21,932355,ebadot hossain,3,91,3,4.33,3,2,v India,Eden Gardens,India,22-Nov-19,,,,away,,,
+Test # 2384,25,932355,ebadot hossain,6,97,1,3.88,1,2,v Pakistan,Rawalpindi,Pakistan,7-Feb-20,asad shafiq,right _hand _bat,678.0,away,Pakistan,545.0,spin
+Test # 2386,17,932355,ebadot hossain,8,26,0,1.52,1,1,v Zimbabwe,Mirpur,Bangladesh,22-Feb-20,,,825.0,home,Bangladesh,480.0,spin
+Test # 2386,5,932355,ebadot hossain,1,16,0,3.2,4,3,v Zimbabwe,Mirpur,Bangladesh,22-Feb-20,,,189.0,home,Bangladesh,480.0,spin
+Test # 2418,21,932355,ebadot hossain,1,99,1,4.71,3,2,v Sri Lanka,Pallekele,Sri Lanka,21-Apr-21,,right_hand_bat,1189.0,away,Sri Lanka,603.0,spin
+Test # 2427,21,932355,ebadot hossain,8,58,0,2.76,2,2,v Zimbabwe,Harare,Zimbabwe,7-Jul-21,,,744.0,away,Zimbabwe,563.0,spin
+Test # 2427,11,932355,ebadot hossain,2,39,1,3.54,4,4,v Zimbabwe,Harare,Zimbabwe,7-Jul-21,,right_hand_bat,540.0,away,Zimbabwe,563.0,spin
+Test # 2436,26,932355,ebadot hossain,7,47,2,1.8,2,2,v Pakistan,Chattogram,Bangladesh,26-Nov-21,sajid khan,right_hand_bat,616.0,home,Bangladesh,520.0,spin
+Test # 2436,8,932355,ebadot hossain,2,30,0,3.75,2,4,v Pakistan,Chattogram,Bangladesh,26-Nov-21,,,360.0,home,Bangladesh,520.0,spin
+Test # 2439,23,932355,ebadot hossain,3,88,1,3.82,1,1,v Pakistan,Mirpur,Bangladesh,4-Dec-21,azhar ali,right_hand_bat,387.0,home,Bangladesh,480.0,spin
+Test # 2444,18,932355,ebadot hossain,3,75,1,4.16,3,1,v New Zealand,Mount Maunganui,New Zealand,1-Jan-22,,"right_hand_bat,",786.0,away,New Zealand,523.0,pace
+Test # 2444,21,932355,ebadot hossain,6,46,6,2.19,4,3,v New Zealand,Mount Maunganui,New Zealand,1-Jan-22,,"right_hand_bat,right_hand_bat,left_hand_bat,right_hand_bat,right_hand_bat,left_hand_bat,",211.0,away,New Zealand,523.0,pace
+Test # 2447,30,932355,ebadot hossain,3,143,2,4.76,3,1,v New Zealand,Christchurch,New Zealand,9-Jan-22,,"right_hand_bat,right_hand_bat,",647.0,away,New Zealand,548.0,pace
+Test # 2460,29,932355,ebadot hossain,10,86,2,2.96,2,1,v South Africa,Durban,South Africa,31-Mar-22,,"right_hand_bat,left_hand_bat,right_hand_bat,",665.0,away,South Africa,450.0,pace
+Test # 2460,13,932355,ebadot hossain,1,40,3,3.07,4,3,v South Africa,Durban,South Africa,31-Mar-22,,"right_hand_bat,left_hand_bat,",257.0,away,South Africa,450.0,pace
+Test # 2461,28,932355,ebadot hossain,3,121,0,4.32,3,1,v South Africa,Gqeberha,South Africa,8-Apr-22,,,670.0,away,South Africa,456.0,pace
+Test # 2461,5,932355,ebadot hossain,0,29,0,5.8,1,3,v South Africa,Gqeberha,South Africa,8-Apr-22,,,80.0,away,South Africa,456.0,pace
+Test # 2463,38,932355,ebadot hossain,4,148,4,3.89,2,2,v Sri Lanka,Mirpur,Bangladesh,23-May-22,,"right_hand_bat,left_hand_bat,right_hand_bat,right_hand_bat,",871.0,home,Bangladesh,480.0,spin
+Test # 2463,1,932355,ebadot hossain,0,5,0,5,3,4,v Sri Lanka,Mirpur,Bangladesh,23-May-22,,,198.0,home,Bangladesh,480.0,spin
+Test # 2466,28,932355,ebadot hossain,8,65,2,2.32,3,2,v West Indies,North Sound,West Indies,16-Jun-22,,"right_hand_bat,right_hand_bat,",368.0,away,West Indies,490.0,spin
+Test # 2466,4,932355,ebadot hossain,0,30,0,7.5,4,4,v West Indies,North Sound,West Indies,16-Jun-22,,,333.0,away,West Indies,490.0,spin
+Test # 2468,19,932355,ebadot hossain,6,56,0,2.94,4,2,v West Indies,Gros Islet,West Indies,24-Jun-22,,,642.0,away,West Indies,339.0,spin
+Test # 2468,1.5,932355,ebadot hossain,0,9,0,4.9,1,4,v West Indies,Gros Islet,West Indies,24-Jun-22,,,199.0,away,West Indies,339.0,spin
+Test # 2481,21,932355,ebadot hossain,2,70,1,3.33,1,1,v India,Chattogram,Bangladesh,14-Dec-22,,"right_hand_bat,",554.0,home,Bangladesh,520.0,spin
+Test # 2481,DNB,932355,ebadot hossain,-,-,-,-,-,3,v India,Chattogram,Bangladesh,14-Dec-22,,,582.0,home,Bangladesh,520.0,spin
+Test # 2501,12,932355,ebadot hossain,0,54,2,4.5,3,1,v Ireland,Mirpur,Bangladesh,4-Apr-23,,"right_hand_bat,left_hand_bat,",583.0,home,Bangladesh,480.0,spin
+Test # 2501,15,932355,ebadot hossain,3,37,3,2.46,4,3,v Ireland,Mirpur,Bangladesh,4-Apr-23,,"right_hand_bat,left_hand_bat,right_hand_bat,",430.0,home,Bangladesh,480.0,spin
+Test # 2506,10,932355,ebadot hossain,1,47,4,4.7,3,2,v Afghanistan,Mirpur,Bangladesh,14-Jun-23,,"right_hand_bat,left_hand_bat,right_hand_bat,right_hand_bat,",528.0,home,Bangladesh,480.0,spin
+Test # 2506,7,932355,ebadot hossain,2,22,1,3.14,5,4,v Afghanistan,Mirpur,Bangladesh,14-Jun-23,,right_hand_bat,540.0,home,Bangladesh,480.0,spin
+Test # 2588,14,932355,ebadot hossain,0,55,0,3.92,1,2,v Sri Lanka,Colombo (SSC),Sri Lanka,25-Jun-25,,,,away,Sri Lanka,484.0,spin

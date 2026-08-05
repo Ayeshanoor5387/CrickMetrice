@@ -1,0 +1,72 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Opposition,Country_x,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2248,629058.0,najmul hossain shanto,18,85,56,2,0,2,44.44444444444444,32.14,6,caught,1.0,v New Zealand,New Zealand,Christchurch,20-Jan-17,,,,away,548,pace
+Test # 2248,629058.0,najmul hossain shanto,12,73,60,2,0,2,66.66666666666666,20,5,bowled,3.0,v New Zealand,New Zealand,Christchurch,20-Jan-17,,,,away,548,pace
+Test # 2323,629058.0,najmul hossain shanto,5,-,5,1,0,1,80.0,100,4,caught,2.0,v Zimbabwe,Bangladesh,Sylhet,03-Nov-18,,,,home,543,spin
+Test # 2323,629058.0,najmul hossain shanto,13,-,32,1,0,1,30.76923076923077,40.62,5,caught,4.0,v Zimbabwe,Bangladesh,Sylhet,03-Nov-18,,,,home,543,spin
+Test # 2384,629058.0,najmul hossain shanto,44,-,110,6,0,6,54.54545454545454,40,3,caught,1.0,v Pakistan,Pakistan,Rawalpindi,07-Feb-20,mohammad abbas,right_arm_medium_fast,678.0,away,545,spin
+Test # 2384,629058.0,najmul hossain shanto,38,-,87,3,1,4,47.368421052631575,43.67,3,lbw,3.0,v Pakistan,Pakistan,Rawalpindi,07-Feb-20,naseem shah,right_arm_medium_fast,168.0,away,545,spin
+Test # 2386,629058.0,najmul hossain shanto,71,-,139,7,0,7,39.436619718309856,51.07,3,caught,2.0,v Zimbabwe,Bangladesh,Mirpur,22-Feb-20,charlton tshuma,right_arm_fast,825.0,home,480,spin
+Test # 2407,629058.0,najmul hossain shanto,25,74,58,3,0,3,48.0,43.1,3,run out,1.0,v West Indies,Bangladesh,Chattogram,03-Feb-21,,,686.0,home,520,spin
+Test # 2407,629058.0,najmul hossain shanto,0,2,2,0,0,0,-,0,3,caught,3.0,v West Indies,Bangladesh,Chattogram,03-Feb-21,rahkeem cornwal,right_arm_off,618.0,home,520,spin
+Test # 2410,629058.0,najmul hossain shanto,4,7,2,1,0,1,100.0,200,3,caught,2.0,v West Indies,Bangladesh,Mirpur,11-Feb-21,shannon gabriel,right_arm_fast,1189.0,home,480,spin
+Test # 2410,629058.0,najmul hossain shanto,11,30,31,2,0,2,72.72727272727273,35.48,3,caught,4.0,v West Indies,Bangladesh,Mirpur,11-Feb-21,rahkeem cornwal,right_arm_off,100.0,home,480,spin
+Test # 2418,629058.0,najmul hossain shanto,163,533,378,17,1,18,45.39877300613497,43.12,3,caught,1.0,v Sri Lanka,Sri Lanka,Pallekele,21-Apr-21,lahiru kumara,right_arm_fast,744.0,away,603,spin
+Test # 2418,629058.0,najmul hossain shanto,0,7,8,0,0,0,-,0,3,bowled,3.0,v Sri Lanka,Sri Lanka,Pallekele,21-Apr-21,suranga lakmal,right_arm_medium_fast,421.0,away,603,spin
+Test # 2419,629058.0,najmul hossain shanto,0,4,4,0,0,0,-,0,3,caught,2.0,v Sri Lanka,Sri Lanka,Pallekele,29-Apr-21,ramesh mendis,right_arm_off,744.0,away,603,spin
+Test # 2419,629058.0,najmul hossain shanto,26,60,44,4,0,4,61.53846153846154,59.09,3,bowled,4.0,v Sri Lanka,Sri Lanka,Pallekele,29-Apr-21,praveen jayawickrama,left_arm_orthodox,421.0,away,603,spin
+Test # 2427,629058.0,najmul hossain shanto,2,19,8,0,0,0,0.0,25,3,caught,1.0,v Zimbabwe,Zimbabwe,Harare,07-Jul-21,blessing muzarabani,right_arm_medium_fast,744.0,away,563,spin
+Test # 2427,629058.0,najmul hossain shanto,117*,140,118,5,6,11,47.863247863247864,99.15,3,not out,3.0,v Zimbabwe,Zimbabwe,Harare,07-Jul-21,,,540.0,away,563,spin
+Test # 2436,629058.0,najmul hossain shanto,14,58,37,2,0,2,57.14285714285714,37.83,3,caught,1.0,v Pakistan,Bangladesh,Chattogram,26-Nov-21,faheem ashraf,right_arm_medium_fast,616.0,home,520,spin
+Test # 2436,629058.0,najmul hossain shanto,0,4,2,0,0,0,-,0,3,caught,3.0,v Pakistan,Bangladesh,Chattogram,26-Nov-21,shaheen shah afridi,left_arm_fast,360.0,home,520,spin
+Test # 2439,629058.0,najmul hossain shanto,30,66,50,3,0,3,40.0,60,3,lbw,2.0,v Pakistan,Bangladesh,Mirpur,04-Dec-21,sajid khan,right_arm_off,387.0,home,480,spin
+Test # 2439,629058.0,najmul hossain shanto,6,29,11,1,0,1,66.66666666666666,54.54,3,caught,3.0,v Pakistan,Bangladesh,Mirpur,04-Dec-21,shaheen shah afridi,left_arm_fast,205.0,home,480,spin
+Test # 2444,629058.0,najmul hossain shanto,64,160,109,7,1,8,53.125,58.71,3,caught,2.0,v New Zealand,New Zealand,Mount Maunganui,01-Jan-22,neil wagner,left_arm_fast,786.0,away,523,pace
+Test # 2444,629058.0,najmul hossain shanto,17,59,41,3,0,3,70.58823529411765,41.46,2,caught,4.0,v New Zealand,New Zealand,Mount Maunganui,01-Jan-22,kyle jamieson,right_arm_medium_fast,211.0,away,523,pace
+Test # 2447,629058.0,najmul hossain shanto,4,19,12,0,0,0,0.0,33.33,3,caught,2.0,v New Zealand,New Zealand,Christchurch,09-Jan-22,trent boult,left_arm_medium_fast,647.0,away,548,pace
+Test # 2447,629058.0,najmul hossain shanto,29,58,36,5,1,6,89.65517241379311,80.55,3,caught,3.0,v New Zealand,New Zealand,Christchurch,09-Jan-22,neil wagner,left_arm_medium_fast,278.0,away,548,pace
+Test # 2460,629058.0,najmul hossain shanto,38,78,87,2,2,4,52.63157894736842,43.67,3,bowled,2.0,v South Africa,South Africa,Durban,31-Mar-22,simon harmer,right_arm_off,665.0,away,450,pace
+Test # 2460,629058.0,najmul hossain shanto,26,59,52,1,1,2,38.46153846153847,50,3,stumped,4.0,v South Africa,South Africa,Durban,31-Mar-22,simon harmer,right_arm_off,257.0,away,450,pace
+Test # 2461,629058.0,najmul hossain shanto,33,94,74,6,0,6,72.72727272727273,44.59,3,lbw,2.0,v South Africa,South Africa,Gqeberha,08-Apr-22,wiaan mulder,right_arm_medium_fast,670.0,away,456,pace
+Test # 2461,629058.0,najmul hossain shanto,7,8,10,1,0,1,57.14285714285714,70,3,lbw,4.0,v South Africa,South Africa,Gqeberha,08-Apr-22,keshav maharaj,left_arm_orthodox,256.0,away,456,pace
+Test # 2462,629058.0,najmul hossain shanto,1,27,22,0,0,0,0.0,4.54,3,caught,2.0,v Sri Lanka,Bangladesh,Chattogram,15-May-22,kasun rajitha,left_arm_medium_fast,862.0,home,520,spin
+Test # 2463,629058.0,najmul hossain shanto,8,35,21,1,0,1,50.0,38.09,3,bowled,1.0,v Sri Lanka,Bangladesh,Mirpur,23-May-22,kasun rajitha,left_arm_medium_fast,871.0,home,480,spin
+Test # 2463,629058.0,najmul hossain shanto,2,11,11,0,0,0,0.0,18.18,3,run out,3.0,v Sri Lanka,Bangladesh,Mirpur,23-May-22,,,198.0,home,480,spin
+Test # 2466,629058.0,najmul hossain shanto,0,10,5,0,0,0,-,0,3,bowled,1.0,v West Indies,West Indies,North Sound,16-Jun-22,kemar roach,right_arm_medium_fast,368.0,away,490,spin
+Test # 2466,629058.0,najmul hossain shanto,17,72,45,3,0,3,70.58823529411765,37.77,4,caught,3.0,v West Indies,West Indies,North Sound,16-Jun-22,kyle mayers,right_arm_medium_fast,333.0,away,490,spin
+Test # 2468,629058.0,najmul hossain shanto,26,105,73,4,0,4,61.53846153846154,35.61,3,lbw,1.0,v West Indies,West Indies,Gros Islet,24-Jun-22,kyle mayers,right_arm_medium_fast,642.0,away,339,spin
+Test # 2468,629058.0,najmul hossain shanto,42,136,91,8,0,8,76.19047619047619,46.15,3,caught,3.0,v West Indies,West Indies,Gros Islet,24-Jun-22,alzarri joseph,right_arm_fast,199.0,away,339,spin
+Test # 2481,629058.0,najmul hossain shanto,0,1,1,0,0,0,-,0,1,caught,2.0,v India,Bangladesh,Chattogram,14-Dec-22,mohammed siraj,right_arm_fast,554.0,home,520,spin
+Test # 2481,629058.0,najmul hossain shanto,67,179,156,7,0,7,41.7910447761194,42.94,1,caught,4.0,v India,Bangladesh,Chattogram,14-Dec-22,umesh yadav,right_arm_fast,582.0,home,520,spin
+Test # 2484,629058.0,najmul hossain shanto,24,77,57,3,0,3,50.0,42.1,1,lbw,1.0,v India,Bangladesh,Mirpur,22-Dec-22,ravichandran ashwin,right_arm_off,541.0,home,480,spin
+Test # 2484,629058.0,najmul hossain shanto,5,33,31,1,0,1,80.0,16.12,1,lbw,3.0,v India,Bangladesh,Mirpur,22-Dec-22,ravichandran ashwin,right_arm_off,376.0,home,480,spin
+Test # 2501,629058.0,najmul hossain shanto,0,4,1,0,0,0,-,0,2,bowled,2.0,v Ireland,Bangladesh,Mirpur,04-Apr-23,mark adair,right_arm_medium_fast,583.0,home,480,spin
+Test # 2501,629058.0,najmul hossain shanto,4,15,9,1,0,1,100.0,44.44,3,caught,4.0,v Ireland,Bangladesh,Mirpur,04-Apr-23,andy  mcbrine,right_arm_off,430.0,home,480,spin
+Test # 2506,629058.0,najmul hossain shanto,146,277,175,23,2,25,71.23287671232876,83.42,3,caught,1.0,v Afghanistan,Bangladesh,Mirpur,14-Jun-23,amir hamza,left_arm_orthodox,528.0,home,480,spin
+Test # 2506,629058.0,najmul hossain shanto,124,261,151,15,0,15,48.38709677419355,82.11,3,caught,3.0,v Afghanistan,Bangladesh,Mirpur,14-Jun-23,zahir khan,left_arm_unorthodox,540.0,home,480,spin
+Test # 2516,629058.0,najmul hossain shanto,37,46,35,2,3,5,70.27027027027027,105.71,3,caught,1.0,v New Zealand,Bangladesh,Sylhet,28-Nov-23,glenn  phillips,right_arm_off,627.0,home,543,spin
+Test # 2516,629058.0,najmul hossain shanto,105,251,198,10,0,10,38.095238095238095,53.03,3,caught,3.0,v New Zealand,Bangladesh,Sylhet,28-Nov-23,tim southee,right_arm_medium_fast,519.0,home,543,spin
+Test # 2517,629058.0,najmul hossain shanto,9,24,14,1,0,1,44.44444444444444,64.28,3,lbw,1.0,v New Zealand,Bangladesh,Mirpur,06-Dec-23,mitchell santner,left_arm_orthodox,352.0,home,480,spin
+Test # 2517,629058.0,najmul hossain shanto,15,30,24,2,0,2,53.333333333333336,62.5,3,caught,3.0,v New Zealand,Bangladesh,Mirpur,06-Dec-23,tim southee,right_arm_medium_fast,283.0,home,480,spin
+Test # 2536,629058.0,najmul hossain shanto,5,10,10,0,0,0,0.0,50,3,lbw,2.0,v Sri Lanka,Bangladesh,Sylhet,22-Mar-24,vishwa fernando,left_arm_medium_fast,468.0,home,543,spin
+Test # 2536,629058.0,najmul hossain shanto,6,7,5,1,0,1,66.66666666666666,120,3,caught,4.0,v Sri Lanka,Bangladesh,Sylhet,22-Mar-24,kasun rajitha,left_arm_medium_fast,600.0,home,543,spin
+Test # 2537,629058.0,najmul hossain shanto,1,16,11,0,0,0,0.0,9.09,4,caught,2.0,v Sri Lanka,Bangladesh,Chattogram,30-Mar-24,prabath jayasuriya,left_arm_orthodox,709.0,home,520,spin
+Test # 2537,629058.0,najmul hossain shanto,20,73,55,2,0,2,40.0,36.36,3,bowled,4.0,v Sri Lanka,Bangladesh,Chattogram,30-Mar-24,lahiru kumara,right_arm_fast,475.0,home,520,spin
+Test # 2544,629058.0,najmul hossain shanto,16,62,42,2,0,2,50.0,38.09,3,bowled,2.0,v Pakistan,Pakistan,Rawalpindi,21-Aug-24,khurram shahzad,right_arm_medium_fast,1013.0,away,545,spin
+Test # 2544,629058.0,najmul hossain shanto,DNB,-,-,-,-,0,-,-,-,-,4.0,v Pakistan,Pakistan,Rawalpindi,21-Aug-24,,,176.0,away,545,spin
+Test # 2547,629058.0,najmul hossain shanto,4,11,6,1,0,1,100.0,66.66,3,bowled,2.0,v Pakistan,Pakistan,Rawalpindi,30-Aug-24,khurram shahzad,right_arm_medium_fast,536.0,away,545,spin
+Test # 2547,629058.0,najmul hossain shanto,38,129,82,5,0,5,52.63157894736842,46.34,3,caught,4.0,v Pakistan,Pakistan,Rawalpindi,30-Aug-24,salman agha,right_arm_off,357.0,away,545,spin
+Test # 2550,629058.0,najmul hossain shanto,20,49,30,3,0,3,60.0,66.66,3,caught,2.0,v India,India,Chennai,19-Sept-24,mohammed siraj,right_arm_fast,525.0,away,540,spin
+Test # 2550,629058.0,najmul hossain shanto,82,175,127,8,3,11,60.97560975609756,64.56,3,caught,4.0,v India,India,Chennai,19-Sept-24,ravindra jadeja,left_arm_orthodox,521.0,away,540,spin
+Test # 2552,629058.0,najmul hossain shanto,31,73,57,6,0,6,77.41935483870968,54.38,4,lbw,1.0,v India,India,Kanpur,27-Sept-24,ravichandran ashwin,right_arm_off,518.0,away,381,spin
+Test # 2552,629058.0,najmul hossain shanto,19,57,37,2,0,2,42.10526315789473,51.35,5,bowled,3.0,v India,India,Kanpur,27-Sept-24,ravindra jadeja,left_arm_orthodox,244.0,away,381,spin
+Test # 2556,629058.0,najmul hossain shanto,7,11,7,1,0,1,57.14285714285714,100,4,caught,1.0,v South Africa,Bangladesh,Mirpur,21-Oct-24,wiaan mulder,right_arm_medium_fast,414.0,home,480,spin
+Test # 2556,629058.0,najmul hossain shanto,23,66,49,2,1,3,60.86956521739131,46.93,4,lbw,3.0,v South Africa,Bangladesh,Mirpur,21-Oct-24,keshav maharaj,left_arm_orthodox,413.0,home,480,spin
+Test # 2559,629058.0,najmul hossain shanto,9,22,17,2,0,2,88.88888888888889,52.94,6,caught,2.0,v South Africa,Bangladesh,Chattogram,29-Oct-24,kagiso rabada,right_arm_fast,734.0,home,520,spin
+Test # 2559,629058.0,najmul hossain shanto,36,-,55,4,1,5,61.111111111111114,65.45,5,caught,3.0,v South Africa,Bangladesh,Chattogram,29-Oct-24,senuran muthusamy,left_arm_orthodox,143.0,home,520,spin
+Test # 2582,629058.0,najmul hossain shanto,40,101,69,6,0,6,60.0,57.97,4,caught,1.0,v Zimbabwe,Bangladesh,Sylhet,20-Apr-25,blessing muzarabani,right_arm_medium_fast,464.0,home,543,spin
+Test # 2582,629058.0,najmul hossain shanto,60,167,105,7,0,7,46.666666666666664,57.14,4,caught,3.0,v Zimbabwe,Bangladesh,Sylhet,20-Apr-25,blessing muzarabani,right_arm_leg,429.0,home,543,spin
+Test # 2583,629058.0,najmul hossain shanto,23,74,54,3,1,4,78.26086956521739,42.59,4,caught,2.0,v Zimbabwe,Bangladesh,Chattogram,28-Apr-25,vincent masekesa,right_arm_medium_fast,671.0,home,520,spin
+Test # 2586,629058.0,najmul hossain shanto,148,332,279,15,1,16,44.5945945945946,53.04,4,caught,1.0,v Sri Lanka,Sri Lanka,Galle,17-Jun-25,asitha fernando,right_arm_medium_fast,980.0,away,518,spin
+Test # 2586,629058.0,najmul hossain shanto,125*,261,199,9,3,12,43.2,62.81,4,not out,3.0,v Sri Lanka,Sri Lanka,Galle,17-Jun-25,,,357.0,away,518,spin
+Test # 2588,629058.0,najmul hossain shanto,8,49,31,0,0,0,0.0,25.8,4,caught,1.0,v Sri Lanka,Sri Lanka,Colombo (SSC),25-Jun-25,vishwa fernando,left_arm_medium_fast,705.0,away,484,spin
+Test # 2588,629058.0,najmul hossain shanto,19,-,48,1,1,2,52.63157894736842,39.58,4,lbw,3.0,v Sri Lanka,Sri Lanka,Colombo (SSC),25-Jun-25,dhananjaya de silva,right_arm_off,133.0,away,484,spin

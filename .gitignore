@@ -1,0 +1,15 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Streamlit config / cache
+.streamlit/secrets.toml
+
+# OS junk
+.DS_Store
+Thumbs.db

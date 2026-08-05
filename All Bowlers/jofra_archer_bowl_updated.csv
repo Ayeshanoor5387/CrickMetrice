@@ -1,0 +1,30 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Country_x,Ground,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2355,29,669855,jofra archer,11,59,2,2.03,2,2,v Australia,England,Lord's,14-Aug-19,,,,home,England,495,pace
+Test # 2355,15,669855,jofra archer,2,32,3,2.13,2,4,v Australia,England,Lord's,14-Aug-19,,,,home,England,495,pace
+Test # 2357,17.1,669855,jofra archer,3,45,6,2.62,2,1,v Australia,England,Leeds,22-Aug-19,,,,home,England,646,pace
+Test # 2357,14,669855,jofra archer,2,40,2,2.85,1,3,v Australia,England,Leeds,22-Aug-19,,,,home,England,646,pace
+Test # 2360,27,669855,jofra archer,3,97,0,3.59,2,1,v Australia,England,Manchester,4-Sep-19,,,,home,England,531,pace
+Test # 2360,14,669855,jofra archer,2,45,3,3.21,2,3,v Australia,England,Manchester,4-Sep-19,,,,home,England,531,pace
+Test # 2362,23.5,669855,jofra archer,9,62,6,2.6,2,2,v Australia,England,The Oval,12-Sep-19,,,,home,England,523,pace
+Test # 2362,16,669855,jofra archer,2,66,0,4.12,2,4,v Australia,England,The Oval,12-Sep-19,,,,home,England,523,pace
+Test # 2367,42,669855,jofra archer,15,107,1,2.54,2,2,v New Zealand,New Zealand,Mount Maunganui,21-Nov-19,,,,away,New Zealand,523,pace
+Test # 2371,28,669855,jofra archer,8,75,1,2.67,2,1,v New Zealand,New Zealand,Hamilton,29-Nov-19,,,,away,New Zealand,523,pace
+Test # 2371,12,669855,jofra archer,1,27,0,2.25,3,3,v New Zealand,New Zealand,Hamilton,29-Nov-19,,,,away,New Zealand,523,pace
+Test # 2377,19,669855,jofra archer,4,65,1,3.42,4,1,v South Africa,South Africa,Centurion,26-Dec-19,,,,away,South Africa,506,pace
+Test # 2377,17,669855,jofra archer,1,102,5,6,3,3,v South Africa,South Africa,Centurion,26-Dec-19,,,,away,South Africa,506,pace
+Test # 2388,22,669855,jofra archer,3,61,0,2.77,2,2,v West Indies,England,Southampton,8-Jul-20,,,522.0,home,England,559,pace
+Test # 2388,17,669855,jofra archer,3,45,3,2.64,2,4,v West Indies,England,Southampton,8-Jul-20,,"right_hand, right_hand, right_hand",513.0,home,England,559,pace
+Test # 2390,17,669855,jofra archer,1,72,1,4.23,3,2,v West Indies,England,Manchester,24-Jul-20,,right_hand,566.0,home,England,531,pace
+Test # 2390,10,669855,jofra archer,1,24,0,2.4,4,4,v West Indies,England,Manchester,24-Jul-20,,,355.0,home,England,531,pace
+Test # 2391,22,669855,jofra archer,4,59,3,2.68,4,1,v Pakistan,England,Manchester,5-Aug-20,"abid ali, yasir shah, mohammad abbas","right_hand, right_hand, right_hand",545.0,home,England,531,pace
+Test # 2391,6.4,669855,jofra archer,0,27,1,4.05,3,3,v Pakistan,England,Manchester,5-Aug-20,,right_hand,446.0,home,England,531,pace
+Test # 2393,17,669855,jofra archer,3,58,0,3.41,3,2,v Pakistan,England,Southampton,21-Aug-20,,,346.0,home,England,559,pace
+Test # 2393,14,669855,jofra archer,8,14,0,1,4,3,v Pakistan,England,Southampton,21-Aug-20,,,856.0,home,England,559,pace
+Test # 2409,21,669855,jofra archer,3,75,2,3.57,2,2,v India,India,Chennai,5-Feb-21,,"right_hand, right_hand",915.0,away,India,540,spin
+Test # 2409,9.1,669855,jofra archer,4,23,1,2.5,1,4,v India,India,Chennai,5-Feb-21,,right_hand,370.0,away,India,540,spin
+Test # 2412,5,669855,jofra archer,2,24,1,4.8,3,2,v India,India,Ahmedabad,24-Feb-21,,right_hand,257.0,away,India,308,spin
+Test # 2412,DNB,669855,jofra archer,-,-,-,-,-,4,v India,India,Ahmedabad,24-Feb-21,,,130.0,away,India,308,spin
+Test # 2594,23.2,669855,jofra archer,6,52,2,2.22,2,2,v India,England,Lord's,10-Jul-25,,"left_hand, right_hand",774.0,home,England,495,pace
+Test # 2594,16,669855,jofra archer,1,55,3,3.43,2,4,v India,England,Lord's,10-Jul-25,,"left_hand, left_hand",362.0,home,England,495,pace
+Test # 2596,26.1,669855,jofra archer,3,73,3,2.78,2,1,v India,England,Manchester,23-Jul-25,,"left_hand, left_hand, right_hand",1027.0,home,England,531,pace
+Test # 2596,23,669855,jofra archer,3,78,1,3.39,2,3,v India,England,Manchester,23-Jul-25,,shubman gill,425.0,home,England,531,pace

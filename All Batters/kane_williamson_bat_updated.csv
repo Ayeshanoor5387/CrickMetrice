@@ -1,0 +1,192 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 1974,277906,kane williamson,131,391,299,10,0,10,30.53435114503817,43.81,6,caught,2,India,v India,Ahmedabad,2010-11-04,,,,away,308.0,spin
+Test # 1974,277906,kane williamson,DNB,-,-,-,-,0,-,-,-,-,4,India,v India,Ahmedabad,2010-11-04,,,,away,308.0,spin
+Test # 1975,277906,kane williamson,4,18,12,0,0,0,0.0,33.33,7,lbw,1,India,v India,Hyderabad,2010-11-12,,,,away,652.0,spin
+Test # 1975,277906,kane williamson,69,157,146,9,0,9,52.17391304347826,47.26,6,lbw,3,India,v India,Hyderabad,2010-11-12,,,,away,652.0,spin
+Test # 1978,277906,kane williamson,0,5,3,0,0,0,-,0,5,caught,1,India,v India,Nagpur,2010-11-20,,,,away,,
+Test # 1978,277906,kane williamson,8,35,25,0,0,0,0.0,32,7,bowled,3,India,v India,Nagpur,2010-11-20,,,,away,,
+Test # 1990,277906,kane williamson,50,201,125,5,0,5,40.0,40,6,caught,1,New Zealand,v Pakistan,Hamilton,2011-01-07,,,,home,523.0,pace
+Test # 1990,277906,kane williamson,1,14,11,0,0,0,0.0,9.09,6,caught,3,New Zealand,v Pakistan,Hamilton,2011-01-07,,,,home,523.0,pace
+Test # 1991,277906,kane williamson,21,53,34,2,0,2,38.095238095238095,61.76,3,caught,1,New Zealand,v Pakistan,Wellington,2011-01-15,,,,home,533.0,pace
+Test # 1991,277906,kane williamson,15,73,43,2,0,2,53.333333333333336,34.88,3,caught,3,New Zealand,v Pakistan,Wellington,2011-01-15,,,,home,533.0,pace
+Test # 2013,277906,kane williamson,49,101,92,6,0,6,48.97959183673469,53.26,3,run out,1,Zimbabwe,v Zimbabwe,Bulawayo,2011-11-01,,,,away,456.0,spin
+Test # 2013,277906,kane williamson,68,198,140,8,1,9,55.88235294117647,48.57,3,lbw,3,Zimbabwe,v Zimbabwe,Bulawayo,2011-11-01,,,,away,456.0,spin
+Test # 2020,277906,kane williamson,19,45,33,3,0,3,63.1578947368421,57.57,3,caught,1,Australia,v Australia,Brisbane,2011-12-01,,,,away,472.0,pace
+Test # 2020,277906,kane williamson,0,2,2,0,0,0,-,0,4,caught,3,Australia,v Australia,Brisbane,2011-12-01,,,,away,472.0,pace
+Test # 2021,277906,kane williamson,19,49,41,2,0,2,42.10526315789473,46.34,5,caught,1,Australia,v Australia,Hobart,2011-12-09,,,,away,385.0,pace
+Test # 2021,277906,kane williamson,34,93,48,4,0,4,47.05882352941176,70.83,5,caught,3,Australia,v Australia,Hobart,2011-12-09,,,,away,385.0,pace
+Test # 2033,277906,kane williamson,4,18,8,0,0,0,0.0,50,3,run out,1,New Zealand,v Zimbabwe,Napier,2012-01-26,,,,home,,
+Test # 2035,277906,kane williamson,11,45,45,0,0,0,0.0,24.44,5,caught,2,New Zealand,v South Africa,Dunedin,2012-03-07,,,,home,,
+Test # 2035,277906,kane williamson,DNB,-,-,-,-,0,-,-,-,-,4,New Zealand,v South Africa,Dunedin,2012-03-07,,,,home,,
+Test # 2036,277906,kane williamson,0,13,8,0,0,0,-,0,5,caught,1,New Zealand,v South Africa,Hamilton,2012-03-15,,,,home,523.0,pace
+Test # 2036,277906,kane williamson,77,253,193,10,0,10,51.94805194805194,39.89,5,caught,3,New Zealand,v South Africa,Hamilton,2012-03-15,,,,home,523.0,pace
+Test # 2037,277906,kane williamson,39,134,92,5,0,5,51.28205128205128,42.39,5,caught,2,New Zealand,v South Africa,Wellington,2012-03-23,,,,home,533.0,pace
+Test # 2037,277906,kane williamson,102*,327,228,9,0,9,35.294117647058826,44.73,4,not out,4,New Zealand,v South Africa,Wellington,2012-03-23,,,,home,533.0,pace
+Test # 2050,277906,kane williamson,19,90,69,2,0,2,42.10526315789473,27.53,6,bowled,1,West Indies,v West Indies,North Sound,2012-07-25,,,,away,490.0,spin
+Test # 2050,277906,kane williamson,0,8,4,0,0,0,-,0,6,bowled,3,West Indies,v West Indies,North Sound,2012-07-25,,,,away,490.0,spin
+Test # 2052,277906,kane williamson,22,77,64,1,0,1,18.181818181818183,34.37,5,caught,1,West Indies,v West Indies,Kingston,2012-08-02,,,,away,382.0,spin
+Test # 2052,277906,kane williamson,8,55,43,0,0,0,0.0,18.6,6,caught,3,West Indies,v West Indies,Kingston,2012-08-02,,,,away,382.0,spin
+Test # 2054,277906,kane williamson,32,114,92,3,0,3,37.5,34.78,3,caught,2,India,v India,Hyderabad,2012-08-23,,,,away,652.0,spin
+Test # 2054,277906,kane williamson,52,197,163,4,0,4,30.76923076923077,31.9,3,caught,3,India,v India,Hyderabad,2012-08-23,,,,away,652.0,spin
+Test # 2055,277906,kane williamson,17,74,44,2,0,2,47.05882352941176,38.63,3,lbw,1,India,v India,Bengaluru,2012-08-31,,,,away,548.0,spin
+Test # 2055,277906,kane williamson,13,57,37,2,0,2,61.53846153846154,35.13,3,caught,3,India,v India,Bengaluru,2012-08-31,,,,away,548.0,spin
+Test # 2059,277906,kane williamson,0,3,2,0,0,0,-,0,3,caught,1,Sri Lanka,v Sri Lanka,Galle,2012-11-17,,,,away,518.0,spin
+Test # 2059,277906,kane williamson,10,57,35,1,0,1,40.0,28.57,3,caught,3,Sri Lanka,v Sri Lanka,Galle,2012-11-17,,,,away,518.0,spin
+Test # 2063,277906,kane williamson,135,421,305,12,0,12,35.55555555555556,44.26,3,lbw,1,Sri Lanka,v Sri Lanka,Colombo (PSS),2012-11-25,,,,away,,
+Test # 2063,277906,kane williamson,18,53,42,0,0,0,0.0,42.85,3,caught,3,Sri Lanka,v Sri Lanka,Colombo (PSS),2012-11-25,,,,away,,
+Test # 2069,277906,kane williamson,13,28,19,2,0,2,61.53846153846154,68.42,3,lbw,1,South Africa,v South Africa,Cape Town,2013-01-02,,,,away,565.0,pace
+Test # 2069,277906,kane williamson,15,78,46,2,0,2,53.333333333333336,32.6,3,caught,3,South Africa,v South Africa,Cape Town,2013-01-02,,,,away,565.0,pace
+Test # 2071,277906,kane williamson,4,8,5,1,0,1,100.0,80,3,caught,2,South Africa,v South Africa,Gqeberha,2013-01-11,,,,away,456.0,pace
+Test # 2071,277906,kane williamson,11,42,32,2,0,2,72.72727272727273,34.37,3,bowled,3,South Africa,v South Africa,Gqeberha,2013-01-11,,,,away,456.0,pace
+Test # 2077,277906,kane williamson,24,97,69,3,0,3,50.0,34.78,3,bowled,2,New Zealand,v England,Dunedin,2013-03-06,,,,home,,
+Test # 2080,277906,kane williamson,42,129,87,7,0,7,66.66666666666666,48.27,3,caught,2,New Zealand,v England,Wellington,2013-03-14,,,,home,533.0,pace
+Test # 2080,277906,kane williamson,55*,233,174,7,0,7,50.90909090909091,31.6,3,not out,3,New Zealand,v England,Wellington,2013-03-14,,,,home,533.0,pace
+Test # 2084,277906,kane williamson,91,266,199,15,0,15,65.93406593406593,45.72,3,caught,1,New Zealand,v England,Auckland,2013-03-22,,,,home,,
+Test # 2084,277906,kane williamson,1,14,11,0,0,0,0.0,9.09,3,bowled,3,New Zealand,v England,Auckland,2013-03-22,,,,home,,
+Test # 2088,277906,kane williamson,60,276,167,6,0,6,40.0,35.92,3,caught,2,England,v England,Lord's,2013-05-16,,,,away,495.0,pace
+Test # 2088,277906,kane williamson,6,39,24,0,0,0,0.0,25,3,caught,4,England,v England,Lord's,2013-05-16,,,,away,495.0,pace
+Test # 2089,277906,kane williamson,13,71,50,1,0,1,30.76923076923077,26,3,lbw,2,England,v England,Leeds,2013-05-24,,,,away,646.0,pace
+Test # 2089,277906,kane williamson,3,34,23,0,0,0,0.0,13.04,3,lbw,4,England,v England,Leeds,2013-05-24,,,,away,646.0,pace
+Test # 2097,277906,kane williamson,114,275,210,12,0,12,42.10526315789473,54.28,3,lbw,1,Bangladesh,v Bangladesh,Chattogram,2013-10-09,,,,away,520.0,spin
+Test # 2097,277906,kane williamson,74,228,150,2,1,3,18.91891891891892,49.33,3,caught,3,Bangladesh,v Bangladesh,Chattogram,2013-10-09,,,,away,520.0,spin
+Test # 2099,277906,kane williamson,62,243,151,6,0,6,38.70967741935484,41.05,3,caught,2,Bangladesh,v Bangladesh,Mirpur,2013-10-21,,,,away,480.0,spin
+Test # 2106,277906,kane williamson,45,123,83,6,1,7,66.66666666666666,54.21,3,caught,1,New Zealand,v West Indies,Wellington,2013-12-11,,,,home,533.0,pace
+Test # 2109,277906,kane williamson,58,187,148,5,0,5,34.48275862068966,39.18,3,lbw,2,New Zealand,v West Indies,Hamilton,2013-12-19,,,,home,523.0,pace
+Test # 2109,277906,kane williamson,56,103,83,9,0,9,64.28571428571429,67.46,3,bowled,4,New Zealand,v West Indies,Hamilton,2013-12-19,,,,home,523.0,pace
+Test # 2118,277906,kane williamson,113,250,172,10,2,12,46.017699115044245,65.69,3,caught,1,New Zealand,v India,Auckland,2014-02-06,,,,home,,
+Test # 2118,277906,kane williamson,3,22,17,0,0,0,0.0,17.64,3,caught,3,New Zealand,v India,Auckland,2014-02-06,,,,home,,
+Test # 2120,277906,kane williamson,47,167,100,6,0,6,51.06382978723404,47,3,caught,1,New Zealand,v India,Wellington,2014-02-14,,,,home,533.0,pace
+Test # 2120,277906,kane williamson,7,40,22,0,0,0,0.0,31.81,3,caught,3,New Zealand,v India,Wellington,2014-02-14,,,,home,533.0,pace
+Test # 2123,277906,kane williamson,113,370,298,12,0,12,42.47787610619469,37.91,3,bowled,1,West Indies,v West Indies,Kingston,2014-06-08,,,,away,382.0,spin
+Test # 2123,277906,kane williamson,2,35,30,0,0,0,0.0,6.66,3,bowled,3,West Indies,v West Indies,Kingston,2014-06-08,,,,away,382.0,spin
+Test # 2125,277906,kane williamson,42,153,104,5,0,5,47.61904761904761,40.38,3,caught,1,West Indies,v West Indies,Port of Spain,2014-06-16,,,,away,478.0,spin
+Test # 2125,277906,kane williamson,52,215,178,5,0,5,38.46153846153847,29.21,3,caught,3,West Indies,v West Indies,Port of Spain,2014-06-16,,,,away,478.0,spin
+Test # 2127,277906,kane williamson,43,110,68,7,0,7,65.11627906976744,63.23,3,caught,1,West Indies,v West Indies,Bridgetown,2014-06-26,,,,away,514.0,spin
+Test # 2127,277906,kane williamson,161*,381,271,22,0,22,54.6583850931677,59.4,3,not out,3,West Indies,v West Indies,Bridgetown,2014-06-26,,,,away,514.0,spin
+Test # 2144,277906,kane williamson,3,9,4,0,0,0,0.0,75,3,bowled,2,UAE,v Pakistan,Abu Dhabi,2014-11-09,,,,away,,
+Test # 2144,277906,kane williamson,23,71,45,3,0,3,52.17391304347826,51.11,3,stumped,4,UAE,v Pakistan,Abu Dhabi,2014-11-09,,,,away,,
+Test # 2146,277906,kane williamson,32,126,86,1,0,1,12.5,37.2,3,bowled,1,UAE,v Pakistan,Dubai (DICS),2014-11-17,,,,away,,
+Test # 2146,277906,kane williamson,11,31,26,1,0,1,36.36363636363637,42.3,3,caught,3,UAE,v Pakistan,Dubai (DICS),2014-11-17,,,,away,,
+Test # 2147,277906,kane williamson,192,399,244,23,1,24,51.041666666666664,78.68,3,caught,2,UAE,v Pakistan,Sharjah,2014-11-26,,,,away,,
+Test # 2151,277906,kane williamson,54,160,98,7,0,7,51.85185185185185,55.1,3,bowled,1,New Zealand,v Sri Lanka,Christchurch,2014-12-26,,,,home,548.0,pace
+Test # 2151,277906,kane williamson,31*,113,75,0,0,0,0.0,41.33,3,not out,4,New Zealand,v Sri Lanka,Christchurch,2014-12-26,,,,home,548.0,pace
+Test # 2155,277906,kane williamson,69,187,115,9,0,9,52.17391304347826,60,3,bowled,1,New Zealand,v Sri Lanka,Wellington,2015-01-03,,,,home,533.0,pace
+Test # 2155,277906,kane williamson,242*,623,438,18,0,18,29.75206611570248,55.25,3,not out,3,New Zealand,v Sri Lanka,Wellington,2015-01-03,,,,home,533.0,pace
+Test # 2162,277906,kane williamson,132,372,262,15,0,15,45.45454545454545,50.38,3,caught,2,England,v England,Lord's,2015-05-21,,,,away,495.0,pace
+Test # 2162,277906,kane williamson,27,101,70,3,0,3,44.44444444444444,38.57,3,caught,4,England,v England,Lord's,2015-05-21,,,,away,495.0,pace
+Test # 2163,277906,kane williamson,0,1,2,0,0,0,-,0,3,caught,1,England,v England,Leeds,2015-05-29,,,,away,646.0,pace
+Test # 2163,277906,kane williamson,6,16,20,1,0,1,66.66666666666666,30,3,caught,3,England,v England,Leeds,2015-05-29,,,,away,646.0,pace
+Test # 2185,277906,kane williamson,140,292,178,24,0,24,68.57142857142857,78.65,3,caught,2,Australia,v Australia,Brisbane,2015-11-05,,,,away,472.0,pace
+Test # 2185,277906,kane williamson,59,127,74,5,0,5,33.89830508474576,79.72,3,lbw,4,Australia,v Australia,Brisbane,2015-11-05,,,,away,472.0,pace
+Test # 2187,277906,kane williamson,166,384,250,24,0,24,57.831325301204814,66.4,3,caught,2,Australia,v Australia,W.A.C.A,2015-11-13,,,,away,,
+Test # 2187,277906,kane williamson,32*,73,58,3,0,3,37.5,55.17,3,not out,4,Australia,v Australia,W.A.C.A,2015-11-13,,,,away,,
+Test # 2190,277906,kane williamson,22,85,58,2,0,2,36.36363636363637,37.93,3,lbw,1,Australia,v Australia,Adelaide,2015-11-27,,,,away,491.0,pace
+Test # 2190,277906,kane williamson,9,34,24,1,0,1,44.44444444444444,37.5,3,caught,3,Australia,v Australia,Adelaide,2015-11-27,,,,away,491.0,pace
+Test # 2192,277906,kane williamson,88,171,123,12,0,12,54.54545454545454,71.54,3,caught,1,New Zealand,v Sri Lanka,Dunedin,2015-12-10,,,,home,,
+Test # 2192,277906,kane williamson,71,145,115,7,0,7,39.436619718309856,61.73,3,bowled,3,New Zealand,v Sri Lanka,Dunedin,2015-12-10,,,,home,,
+Test # 2194,277906,kane williamson,1,7,4,0,0,0,0.0,25,3,caught,2,New Zealand,v Sri Lanka,Hamilton,2015-12-18,,,,home,523.0,pace
+Test # 2194,277906,kane williamson,108*,245,164,12,1,13,50.0,65.85,3,not out,4,New Zealand,v Sri Lanka,Hamilton,2015-12-18,,,,home,523.0,pace
+Test # 2201,277906,kane williamson,16,24,18,4,0,4,100.0,88.88,3,caught,1,New Zealand,v Australia,Wellington,2016-02-12,,,,home,533.0,pace
+Test # 2201,277906,kane williamson,22,72,44,3,0,3,54.54545454545454,50,3,caught,3,New Zealand,v Australia,Wellington,2016-02-12,,,,home,533.0,pace
+Test # 2202,277906,kane williamson,7,98,69,0,0,0,0.0,10.14,3,caught,1,New Zealand,v Australia,Christchurch,2016-02-20,,,,home,548.0,pace
+Test # 2202,277906,kane williamson,97,340,210,8,0,8,32.98969072164948,46.19,3,bowled,3,New Zealand,v Australia,Christchurch,2016-02-20,,,,home,548.0,pace
+Test # 2210,277906,kane williamson,91,242,179,9,0,9,39.56043956043956,50.83,3,caught,2,Zimbabwe,v Zimbabwe,Bulawayo,2016-07-28,,,,away,456.0,spin
+Test # 2214,277906,kane williamson,113,202,151,10,0,10,35.39823008849557,74.83,3,caught,1,Zimbabwe,v Zimbabwe,Bulawayo,2016-08-06,,,,away,456.0,spin
+Test # 2214,277906,kane williamson,68*,130,103,6,0,6,35.294117647058826,66.01,3,not out,3,Zimbabwe,v Zimbabwe,Bulawayo,2016-08-06,,,,away,456.0,spin
+Test # 2219,277906,kane williamson,2*,29,16,0,0,0,0.0,12.5,3,not out,2,South Africa,v South Africa,Durban,2016-08-19,,,,away,450.0,pace
+Test # 2220,277906,kane williamson,77,284,133,8,1,9,49.35064935064935,57.89,3,caught,2,South Africa,v South Africa,Centurion,2016-08-27,,,,away,506.0,pace
+Test # 2220,277906,kane williamson,5,27,11,0,0,0,0.0,45.45,3,caught,4,South Africa,v South Africa,Centurion,2016-08-27,,,,away,506.0,pace
+Test # 2221,277906,kane williamson,75,197,137,7,0,7,37.333333333333336,54.74,3,bowled,2,India,v India,Kanpur,2016-09-22,,,,away,381.0,spin
+Test # 2221,277906,kane williamson,25,61,59,3,0,3,48.0,42.37,3,lbw,4,India,v India,Kanpur,2016-09-22,,,,away,381.0,spin
+Test # 2223,277906,kane williamson,8,33,25,1,0,1,50.0,32,3,bowled,2,India,v India,Indore,2016-10-08,,,,away,,
+Test # 2223,277906,kane williamson,27,40,33,5,0,5,74.07407407407408,81.81,3,lbw,4,India,v India,Indore,2016-10-08,,,,away,,
+Test # 2234,277906,kane williamson,4,21,15,0,0,0,0.0,26.66,3,caught,2,New Zealand,v Pakistan,Christchurch,2016-11-17,,,,home,548.0,pace
+Test # 2234,277906,kane williamson,61,85,77,4,1,5,36.0655737704918,79.22,3,caught,4,New Zealand,v Pakistan,Christchurch,2016-11-17,,,,home,548.0,pace
+Test # 2237,277906,kane williamson,13,63,42,2,0,2,61.53846153846154,30.95,3,caught,1,New Zealand,v Pakistan,Hamilton,2016-11-25,,,,home,523.0,pace
+Test # 2237,277906,kane williamson,42,138,88,7,0,7,66.66666666666666,47.72,3,caught,3,New Zealand,v Pakistan,Hamilton,2016-11-25,,,,home,523.0,pace
+Test # 2246,277906,kane williamson,53,85,55,8,0,8,60.37735849056604,96.36,3,caught,2,New Zealand,v Bangladesh,Wellington,2017-01-12,,,,home,533.0,pace
+Test # 2246,277906,kane williamson,104*,144,90,15,0,15,57.692307692307686,115.55,3,not out,4,New Zealand,v Bangladesh,Wellington,2017-01-12,,,,home,533.0,pace
+Test # 2248,277906,kane williamson,2,4,2,0,0,0,0.0,100,3,caught,2,New Zealand,v Bangladesh,Christchurch,2017-01-20,,,,home,548.0,pace
+Test # 2248,277906,kane williamson,DNB,-,-,-,-,0,-,-,-,-,4,New Zealand,v Bangladesh,Christchurch,2017-01-20,,,,home,548.0,pace
+Test # 2253,277906,kane williamson,130,380,241,18,0,18,55.38461538461539,53.94,3,caught,2,New Zealand,v South Africa,Dunedin,2017-03-08,,,,home,,
+Test # 2255,277906,kane williamson,2,15,10,0,0,0,0.0,20,3,lbw,1,New Zealand,v South Africa,Wellington,2017-03-16,,,,home,533.0,pace
+Test # 2255,277906,kane williamson,1,12,6,0,0,0,0.0,16.66,3,caught,3,New Zealand,v South Africa,Wellington,2017-03-16,,,,home,533.0,pace
+Test # 2257,277906,kane williamson,176,453,285,16,3,19,46.590909090909086,61.75,3,caught,2,New Zealand,v South Africa,Hamilton,2017-03-25,,,,home,523.0,pace
+Test # 2284,277906,kane williamson,1,16,10,0,0,0,0.0,10,3,caught,2,New Zealand,v West Indies,Wellington,2017-12-01,,,,home,533.0,pace
+Test # 2287,277906,kane williamson,43,126,96,5,0,5,46.51162790697674,44.79,3,caught,1,New Zealand,v West Indies,Hamilton,2017-12-09,,,,home,523.0,pace
+Test # 2287,277906,kane williamson,54,98,64,8,0,8,59.25925925925925,84.37,3,bowled,3,New Zealand,v West Indies,Hamilton,2017-12-09,,,,home,523.0,pace
+Test # 2299,277906,kane williamson,102,319,220,11,1,12,49.01960784313725,46.36,3,lbw,2,New Zealand,v England,Auckland,2018-03-22,,,,home,,
+Test # 2301,277906,kane williamson,22,83,48,1,0,1,18.181818181818183,45.83,3,caught,2,New Zealand,v England,Christchurch,2018-03-30,,,,home,548.0,pace
+Test # 2301,277906,kane williamson,0,1,1,0,0,0,-,0,3,caught,4,New Zealand,v England,Christchurch,2018-03-30,,,,home,548.0,pace
+Test # 2327,277906,kane williamson,63,-,112,5,0,5,31.746031746031743,56.25,3,caught,1,UAE,v Pakistan,Abu Dhabi,2018-11-16,,,,away,,
+Test # 2327,277906,kane williamson,37,-,91,3,0,3,32.432432432432435,40.65,3,bowled,3,UAE,v Pakistan,Abu Dhabi,2018-11-16,,,,away,,
+Test # 2330,277906,kane williamson,28*,70,37,3,0,3,42.857142857142854,75.67,3,not out,2,UAE,v Pakistan,Dubai (DICS),2018-11-24,,,,away,,
+Test # 2330,277906,kane williamson,30,64,41,3,0,3,40.0,73.17,3,caught,3,UAE,v Pakistan,Dubai (DICS),2018-11-24,,,,away,,
+Test # 2332,277906,kane williamson,89,-,176,7,0,7,31.46067415730337,50.56,3,caught,1,UAE,v Pakistan,Abu Dhabi,2018-12-03,,,,away,,
+Test # 2332,277906,kane williamson,139,-,283,13,0,13,37.410071942446045,49.11,3,lbw,3,UAE,v Pakistan,Abu Dhabi,2018-12-03,,,,away,,
+Test # 2335,277906,kane williamson,91,169,93,10,0,10,43.956043956043956,97.84,3,caught,2,New Zealand,v Sri Lanka,Wellington,2018-12-15,,,,home,533.0,pace
+Test # 2336,277906,kane williamson,2,31,18,0,0,0,0.0,11.11,3,caught,1,New Zealand,v Sri Lanka,Christchurch,2018-12-26,,,,home,548.0,pace
+Test # 2336,277906,kane williamson,48,92,75,5,0,5,41.66666666666667,64,3,caught,3,New Zealand,v Sri Lanka,Christchurch,2018-12-26,,,,home,548.0,pace
+Test # 2349,277906,kane williamson,200*,382,257,19,0,19,38.0,77.82,3,not out,2,New Zealand,v Bangladesh,Hamilton,2019-02-28,,,,home,523.0,pace
+Test # 2350,277906,kane williamson,74,162,105,11,1,12,67.56756756756756,70.47,3,caught,2,New Zealand,v Bangladesh,Wellington,2019-03-08,,,,home,533.0,pace
+Test # 2354,277906,kane williamson,0,3,3,0,0,0,-,0,3,caught,1,Sri Lanka,v Sri Lanka,Galle,2019-08-14,,,,away,518.0,spin
+Test # 2354,277906,kane williamson,4,29,25,0,0,0,0.0,16,3,caught,3,Sri Lanka,v Sri Lanka,Galle,2019-08-14,,,,away,518.0,spin
+Test # 2356,277906,kane williamson,20,43,28,2,0,2,40.0,71.42,3,caught,2,Sri Lanka,v Sri Lanka,Colombo (PSS),2019-08-22,,,,away,,
+Test # 2367,277906,kane williamson,51,141,85,7,0,7,54.90196078431373,60,3,caught,2,New Zealand,v England,Mount Maunganui,2019-11-21,,,,home,523.0,pace
+Test # 2371,277906,kane williamson,4,30,20,0,0,0,0.0,20,3,caught,1,New Zealand,v England,Hamilton,2019-11-29,,,,home,523.0,pace
+Test # 2371,277906,kane williamson,104*,310,234,11,0,11,42.30769230769231,44.44,3,not out,3,New Zealand,v England,Hamilton,2019-11-29,,,,home,523.0,pace
+Test # 2374,277906,kane williamson,34,101,70,7,0,7,82.35294117647058,48.57,3,caught,2,Australia,v Australia,Perth,2019-12-12,,,,away,698.0,pace
+Test # 2374,277906,kane williamson,14,15,8,3,0,3,85.71428571428571,175,3,caught,4,Australia,v Australia,Perth,2019-12-12,,,,away,698.0,pace
+Test # 2376,277906,kane williamson,9,36,14,0,0,0,0.0,64.28,3,caught,2,Australia,v Australia,Melbourne,2019-12-26,,,,away,260.0,pace
+Test # 2376,277906,kane williamson,0,15,9,0,0,0,-,0,3,lbw,4,Australia,v Australia,Melbourne,2019-12-26,,,,away,260.0,pace
+Test # 2385,277906,kane williamson,89,228,153,11,0,11,49.43820224719101,58.16,3,caught,2,New Zealand,v India,Wellington,2020-02-21,mohammed shami,right_arm_fast,513.0,home,533.0,pace
+Test # 2386,277906,kane williamson,DNB,-,-,-,-,0,-,-,-,-,4,New Zealand,v India,Wellington,2020-02-21,,,200.0,home,533.0,pace
+Test # 2387,277906,kane williamson,3,12,8,0,0,0,0.0,37.5,3,caught,2,New Zealand,v India,Christchurch,2020-02-29,jasprit bumrah,right_arm_fast,477.0,home,548.0,pace
+Test # 2388,277906,kane williamson,5,17,8,1,0,1,80.0,62.5,3,caught,4,New Zealand,v India,Christchurch,2020-02-29,jasprit bumrah,right_arm_fast,256.0,home,548.0,pace
+Test # 2389,277906,kane williamson,251,624,412,34,2,36,58.964143426294825,60.92,3,caught,1,New Zealand,v West Indies,Hamilton,2020-12-03,alzarri joseph,right_arm_fast,657.0,home,523.0,pace
+Test # 2390,277906,kane williamson,129,476,297,12,1,13,41.86046511627907,43.43,3,caught,1,New Zealand,v Pakistan,Mount Maunganui,2020-12-26,yasir shah,right_arm_leg,670.0,home,523.0,pace
+Test # 2391,277906,kane williamson,21,48,33,2,0,2,38.095238095238095,63.63,3,caught,3,New Zealand,v Pakistan,Mount Maunganui,2020-12-26,naseem shah,right_arm_fast,451.0,home,523.0,pace
+Test # 2392,277906,kane williamson,238,573,364,28,0,28,47.05882352941176,65.38,3,caught,2,New Zealand,v Pakistan,Christchurch,2021-01-03,faheem ashraf,right_arm_medium_fast,956.0,home,548.0,pace
+Test # 2393,277906,kane williamson,13,46,33,2,0,2,61.53846153846154,39.39,3,bowled,1,England,v England,Lord's,2021-06-02,james anderson,right_arm_medium_fast,653.0,away,495.0,pace
+Test # 2394,277906,kane williamson,1,35,19,0,0,0,0.0,5.26,3,lbw,3,England,v England,Lord's,2021-06-02,ollie robinson,right_arm_fast,339.0,away,495.0,pace
+Test # 2395,277906,kane williamson,49,294,177,6,0,6,48.97959183673469,27.68,3,caught,2,England,v India,Southampton,2021-06-18,ishant sharma,right_arm_medium_fast,466.0,away,559.0,pace
+Test # 2396,277906,kane williamson,52*,147,89,8,0,8,61.53846153846154,58.42,3,not out,4,England,v India,Southampton,2021-06-18,,,310.0,away,559.0,pace
+Test # 2397,277906,kane williamson,18,78,64,2,0,2,44.44444444444444,28.12,3,lbw,2,India,v India,Kanpur,2021-11-25,umesh yadav,right_arm_fast,641.0,away,381.0,spin
+Test # 2398,277906,kane williamson,24,139,112,3,0,3,50.0,21.42,4,lbw,4,India,v India,Kanpur,2021-11-25,ravindra jadeja,left_arm_orthodox,399.0,away,381.0,spin
+Test # 2399,277906,kane williamson,2,43,22,0,0,0,0.0,9.09,3,caught,1,England,v England,Lord's,2022-06-02,matthew potts,right_arm_medium_fast,273.0,away,495.0,pace
+Test # 2400,277906,kane williamson,15,43,34,2,0,2,53.333333333333336,44.11,3,caught,3,England,v England,Lord's,2022-06-02,matthew potts,right_arm_medium_fast,564.0,away,495.0,pace
+Test # 2401,277906,kane williamson,31,97,64,5,0,5,64.51612903225806,48.43,3,caught,1,England,v England,Leeds,2022-06-23,stuart broad,right_arm_medium_fast,689.0,away,646.0,pace
+Test # 2402,277906,kane williamson,48,168,115,8,0,8,66.66666666666666,41.73,3,caught,3,England,v England,Leeds,2022-06-23,matthew potts,right_arm_medium_fast,622.0,away,646.0,pace
+Test # 2403,277906,kane williamson,200*,593,395,21,1,22,45.0,50.63,3,not out,2,Pakistan,v Pakistan,Karachi,2022-12-26,,,1050.0,away,657.0,spin
+Test # 2404,277906,kane williamson,DNB,-,-,-,-,0,-,-,-,-,4,Pakistan,v Pakistan,Karachi,2022-12-26,,,372.0,away,657.0,spin
+Test # 2405,277906,kane williamson,36,124,91,5,0,5,55.55555555555556,39.56,3,caught,1,Pakistan,v Pakistan,Karachi,2023-01-02,naseem shah,right_arm_fast,857.0,away,657.0,spin
+Test # 2406,277906,kane williamson,41,148,107,6,0,6,58.536585365853654,38.31,3,lbw,3,Pakistan,v Pakistan,Karachi,2023-01-02,abrar ahmed,right_arm_leg,581.0,away,657.0,spin
+Test # 2407,277906,kane williamson,6,34,21,1,0,1,66.66666666666666,28.57,3,lbw,2,New Zealand,v England,Mount Maunganui,2023-02-16,james anderson,right_arm_medium_fast,631.0,home,523.0,pace
+Test # 2408,277906,kane williamson,0,9,5,0,0,0,-,0,3,bowled,4,New Zealand,v England,Mount Maunganui,2023-02-16,stuart broad,right_arm_medium_fast,500.0,home,523.0,pace
+Test # 2409,277906,kane williamson,4,17,5,0,0,0,0.0,80,3,caught,2,New Zealand,v England,Wellington,2023-02-24,james anderson,right_arm_medium_fast,644.0,home,533.0,pace
+Test # 2410,277906,kane williamson,132,447,282,12,0,12,36.36363636363637,46.8,3,caught,3,New Zealand,v England,Wellington,2023-02-24,harry brook,right_arm_medium_fast,739.0,home,533.0,pace
+Test # 2411,277906,kane williamson,1,16,11,0,0,0,0.0,9.09,3,caught,2,New Zealand,v Sri Lanka,Christchurch,2023-03-09,lahiru kumara,right_arm_fast,728.0,home,548.0,pace
+Test # 2412,277906,kane williamson,121*,299,194,11,1,12,41.32231404958678,62.37,3,not out,4,New Zealand,v Sri Lanka,Christchurch,2023-03-09,,,587.0,home,548.0,pace
+Test # 2413,277906,kane williamson,215,390,296,23,2,25,48.372093023255815,72.63,3,caught,1,New Zealand,v Sri Lanka,Wellington,2023-03-17,prabath jayasuriya,left_arm_orthodox,744.0,home,533.0,pace
+Test # 2414,277906,kane williamson,104,289,205,11,0,11,42.30769230769231,50.73,3,bowled,2,Bangladesh,v Bangladesh,Sylhet,2023-11-28,taijul islam,left_arm_orthodox,627.0,away,543.0,spin
+Test # 2415,277906,kane williamson,11,41,24,2,0,2,72.72727272727273,45.83,3,lbw,4,Bangladesh,v Bangladesh,Sylhet,2023-11-28,taijul islam,left_arm_orthodox,519.0,away,543.0,spin
+Test # 2416,277906,kane williamson,13,26,14,2,0,2,61.53846153846154,92.85,3,caught,2,Bangladesh,v Bangladesh,Mirpur,2023-12-06,mehidy hasan miraz,right_arm_off,352.0,away,480.0,spin
+Test # 2417,277906,kane williamson,11,24,24,2,0,2,72.72727272727273,45.83,3,stumped,4,Bangladesh,v Bangladesh,Mirpur,2023-12-06,taijul islam,left_arm_orthodox,283.0,away,480.0,spin
+Test # 2418,277906,kane williamson,118,424,289,16,0,16,54.23728813559322,40.83,3,caught,1,New Zealand,v South Africa,Mount Maunganui,2024-02-04,ruan de swardt,right_arm_medium_fast,673.0,home,523.0,pace
+Test # 2419,277906,kane williamson,109,170,132,12,1,13,49.54128440366973,82.57,3,stumped,3,New Zealand,v South Africa,Mount Maunganui,2024-02-04,neil brand,left_arm_orthodox,426.0,home,523.0,pace
+Test # 2420,277906,kane williamson,43,147,108,7,0,7,65.11627906976744,39.81,3,caught,2,New Zealand,v South Africa,Hamilton,2024-02-13,dane piedt,right_arm_off,453.0,home,523.0,pace
+Test # 2421,277906,kane williamson,133*,362,260,12,2,14,45.11278195488722,51.15,3,not out,4,New Zealand,v South Africa,Hamilton,2024-02-13,,,504.0,home,523.0,pace
+Test # 2422,277906,kane williamson,0,3,2,0,0,0,-,0,3,run out,2,New Zealand,v Australia,Wellington,2024-02-29,,,562.0,home,533.0,pace
+Test # 2423,277906,kane williamson,9,30,19,2,0,2,88.88888888888889,47.36,3,caught,4,New Zealand,v Australia,Wellington,2024-02-29,nathan lyon,right_arm_off,360.0,home,533.0,pace
+Test # 2424,277906,kane williamson,17,63,37,2,0,2,47.05882352941176,45.94,3,lbw,1,New Zealand,v Australia,Christchurch,2024-03-08,josh hazlewood,right_arm_medium_fast,418.0,home,548.0,pace
+Test # 2425,277906,kane williamson,51,160,107,6,0,6,47.05882352941176,47.66,3,bowled,3,New Zealand,v Australia,Christchurch,2024-03-08,pat cummins,right_arm_fast,653.0,home,548.0,pace
+Test # 2426,277906,kane williamson,55,136,104,4,1,5,40.0,52.88,3,caught,2,Sri Lanka,v Sri Lanka,Galle,2024-09-18,dhananjaya de silva,right_arm_off,645.0,away,518.0,spin
+Test # 2427,277906,kane williamson,30,54,46,3,1,4,60.0,65.21,3,stumped,4,Sri Lanka,v Sri Lanka,Galle,2024-09-18,prabath jayasuriya,left_arm_orthodox,520.0,away,518.0,spin
+Test # 2428,277906,kane williamson,7,61,53,0,0,0,0.0,13.2,3,caught,2,Sri Lanka,v Sri Lanka,Galle,2024-09-26,prabath jayasuriya,left_arm_orthodox,690.0,away,518.0,spin
+Test # 2429,277906,kane williamson,46,101,58,4,0,4,34.78260869565217,79.31,3,caught,3,Sri Lanka,v Sri Lanka,Galle,2024-09-26,nishan peiris,right_arm_off,360.0,away,518.0,spin
+Test # 2430,277906,kane williamson,93,274,197,10,0,10,43.01075268817204,47.2,3,caught,1,New Zealand,v England,Christchurch,2024-11-28,gus atkinson,right_arm_medium_fast,847.0,home,548.0,pace
+Test # 2431,277906,kane williamson,61,159,86,7,0,7,45.90163934426229,70.93,3,lbw,3,New Zealand,v England,Christchurch,2024-11-28,chris woakes,right_arm_medium_fast,358.0,home,548.0,pace
+Test # 2432,277906,kane williamson,37,79,56,3,0,3,32.432432432432435,66.07,3,caught,2,New Zealand,v England,Wellington,2024-12-06,brydon carse,right_arm_medium_fast,405.0,home,533.0,pace
+Test # 2433,277906,kane williamson,4,22,16,0,0,0,0.0,25,3,caught,4,New Zealand,v England,Wellington,2024-12-06,chris woakes,right_arm_medium_fast,686.0,home,533.0,pace
+Test # 2434,277906,kane williamson,44,136,87,9,0,9,81.81818181818183,50.57,3,bowled,1,New Zealand,v England,Hamilton,2024-12-14,matthew potts,right_arm_medium_fast,490.0,home,523.0,pace
+Test # 2435,277906,kane williamson,156,305,204,20,1,21,55.12820512820513,76.47,3,caught,3,New Zealand,v England,Hamilton,2024-12-14,shoaib bashir,right_arm_off,687.0,home,523.0,pace

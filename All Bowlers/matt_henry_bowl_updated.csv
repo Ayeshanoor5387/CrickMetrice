@@ -1,0 +1,64 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Country_x,Ground,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2162,24.5,506612,matt henry,3,93,4,3.74,3,1,v England,England,Lord's,2015-05-21,,,,away,England,495.0,pace
+Test # 2163,29.0,506612,matt henry,3,106,2,3.65,3,3,v England,England,Lord's,2015-05-21,,,,away,England,495.0,pace
+Test # 2164,20.2,506612,matt henry,4,92,1,4.52,3,2,v England,England,Leeds,2015-05-29,,,,away,England,646.0,pace
+Test # 2165,12.0,506612,matt henry,2,49,1,4.08,4,4,v England,England,Leeds,2015-05-29,,,,away,England,646.0,pace
+Test # 2166,22.0,506612,matt henry,2,105,2,4.77,3,1,v Australia,Australia,W.A.C.A,2015-11-13,,,,away,,,
+Test # 2167,20.0,506612,matt henry,7,53,0,2.65,4,3,v Australia,Australia,W.A.C.A,2015-11-13,,,,away,,,
+Test # 2168,32.0,506612,matt henry,8,101,0,3.15,3,2,v Australia,New Zealand,Christchurch,2016-02-20,,,,home,New Zealand,548.0,pace
+Test # 2169,9.0,506612,matt henry,1,33,0,3.66,3,4,v Australia,New Zealand,Christchurch,2016-02-20,,,,home,New Zealand,548.0,pace
+Test # 2170,20.0,506612,matt henry,6,46,3,2.3,2,1,v India,India,Eden Gardens,2016-09-30,,,,away,,,
+Test # 2171,20.0,506612,matt henry,2,59,3,2.95,2,3,v India,India,Eden Gardens,2016-09-30,,,,away,,,
+Test # 2172,35.0,506612,matt henry,3,127,0,3.62,2,1,v India,India,Indore,2016-10-08,,,,away,,,
+Test # 2173,7.0,506612,matt henry,1,22,0,3.14,4,3,v India,India,Indore,2016-10-08,,,,away,,,
+Test # 2174,19.0,506612,matt henry,5,30,0,1.57,2,2,v Pakistan,New Zealand,Hamilton,2016-11-25,,,,home,New Zealand,523.0,pace
+Test # 2175,19.0,506612,matt henry,5,38,1,2.0,2,4,v Pakistan,New Zealand,Hamilton,2016-11-25,,,,home,New Zealand,523.0,pace
+Test # 2176,24.0,506612,matt henry,2,93,4,3.87,1,1,v South Africa,New Zealand,Hamilton,2017-03-25,,,,home,New Zealand,523.0,pace
+Test # 2177,11.0,506612,matt henry,4,20,1,1.81,1,3,v South Africa,New Zealand,Hamilton,2017-03-25,,,,home,New Zealand,523.0,pace
+Test # 2178,11.0,506612,matt henry,1,39,0,3.54,2,1,v West Indies,New Zealand,Wellington,2017-12-01,,,,home,New Zealand,533.0,pace
+Test # 2179,24.0,506612,matt henry,6,57,3,2.37,2,3,v West Indies,New Zealand,Wellington,2017-12-01,,,,home,New Zealand,533.0,pace
+Test # 2180,15.0,506612,matt henry,0,67,1,4.46,4,1,v Bangladesh,New Zealand,Wellington,2019-03-08,,,,home,New Zealand,533.0,pace
+Test # 2181,9.0,506612,matt henry,3,40,1,4.44,3,3,v Bangladesh,New Zealand,Wellington,2019-03-08,,,,home,New Zealand,533.0,pace
+Test # 2182,33.0,506612,matt henry,6,87,1,2.63,2,2,v England,New Zealand,Hamilton,2019-11-29,,,,home,New Zealand,523.0,pace
+Test # 2183,32.0,506612,matt henry,3,94,1,2.93,1,1,v Australia,Australia,Sydney,2020-01-03,,right_hand,456.0,away,Australia,622.0,pace
+Test # 2184,12.0,506612,matt henry,2,54,1,4.5,1,3,v Australia,Australia,Sydney,2020-01-03,,left_hand,634.0,away,Australia,622.0,pace
+Test # 2185,17.0,506612,matt henry,2,68,1,4.0,4,1,v Pakistan,New Zealand,Christchurch,2021-01-03,abid ali,right_hand,652.0,home,New Zealand,548.0,pace
+Test # 2186,15.0,506612,matt henry,5,25,0,1.66,4,3,v Pakistan,New Zealand,Christchurch,2021-01-03,,,524.0,home,New Zealand,548.0,pace
+Test # 2187,26.0,506612,matt henry,7,78,3,3.0,2,1,v England,England,Birmingham,2021-06-10,,"right_hand,left_hand,left_hand",654.0,away,England,586.0,pace
+Test # 2188,12.0,506612,matt henry,2,36,3,3.0,1,3,v England,England,Birmingham,2021-06-10,,"left_hand,right_hand,left_hand",392.0,away,England,586.0,pace
+Test # 2189,15.0,506612,matt henry,7,23,7,1.53,2,1,v South Africa,New Zealand,Christchurch,2022-02-17,,"right_hand,left_hand,left_hand,left_hand,left_hand,left_hand,left_hand",456.0,home,New Zealand,548.0,pace
+Test # 2190,11.0,506612,matt henry,4,32,2,2.9,2,3,v South Africa,New Zealand,Christchurch,2022-02-17,,"left_hand,left_hand",353.0,home,New Zealand,548.0,pace
+Test # 2191,35.0,506612,matt henry,10,90,3,2.57,2,1,v South Africa,New Zealand,Christchurch,2022-02-25,,"left_hand,right_hand,left_hand",854.0,home,New Zealand,548.0,pace
+Test # 2192,24.0,506612,matt henry,5,81,2,3.37,2,3,v South Africa,New Zealand,Christchurch,2022-02-25,,"right_hand,left_hand",743.0,home,New Zealand,548.0,pace
+Test # 2193,27.0,506612,matt henry,5,128,1,4.74,3,2,v England,England,Nottingham,2022-06-10,,left_hand,567.0,away,England,568.0,pace
+Test # 2194,15.0,506612,matt henry,3,67,1,4.46,3,4,v England,England,Nottingham,2022-06-10,,right_hand,765.0,away,England,568.0,pace
+Test # 2195,28.0,506612,matt henry,9,58,1,2.07,2,2,v Pakistan,Pakistan,Karachi,2023-01-02,shan masood,left_hand,545.0,away,Pakistan,657.0,spin
+Test # 2196,21.0,506612,matt henry,3,69,1,3.28,2,4,v Pakistan,Pakistan,Karachi,2023-01-02,abdullah shafique,right_hand,356.0,away,Pakistan,657.0,spin
+Test # 2197,22.1,506612,matt henry,3,100,4,4.51,2,1,v England,New Zealand,Wellington,2023-02-24,,"right_hand,left_hand,left_hand,left_hand",644.0,home,New Zealand,533.0,pace
+Test # 2198,21.5,506612,matt henry,3,75,2,3.43,2,4,v England,New Zealand,Wellington,2023-02-24,,"left_hand,right_hand",456.0,home,New Zealand,533.0,pace
+Test # 2199,26.0,506612,matt henry,8,80,4,3.07,2,1,v Sri Lanka,New Zealand,Christchurch,2023-03-09,,"right_hand,right_hand,left_hand,left_hand",466.0,home,New Zealand,548.0,pace
+Test # 2200,28.0,506612,matt henry,5,71,3,2.53,2,3,v Sri Lanka,New Zealand,Christchurch,2023-03-09,,"right_hand,left_hand,left_hand",356.0,home,New Zealand,548.0,pace
+Test # 2201,20.0,506612,matt henry,6,44,3,2.2,2,2,v Sri Lanka,New Zealand,Wellington,2023-03-17,,"left_hand,right_hand,left_hand",745.0,home,New Zealand,533.0,pace
+Test # 2202,29.0,506612,matt henry,8,59,1,2.03,2,3,v Sri Lanka,New Zealand,Wellington,2023-03-17,,right_hand,543.0,home,New Zealand,533.0,pace
+Test # 2203,14.0,506612,matt henry,6,31,3,2.21,2,2,v South Africa,New Zealand,Mount Maunganui,2024-02-04,,"left_hand,right_hand,left_hand",643.0,home,New Zealand,523.0,pace
+Test # 2204,11.0,506612,matt henry,3,33,1,3.0,2,4,v South Africa,New Zealand,Mount Maunganui,2024-02-04,,right_hand,545.0,home,New Zealand,523.0,pace
+Test # 2205,17.0,506612,matt henry,5,44,1,2.58,2,1,v South Africa,New Zealand,Hamilton,2024-02-13,,left_hand,443.0,home,New Zealand,523.0,pace
+Test # 2206,11.0,506612,matt henry,5,15,1,1.36,2,3,v South Africa,New Zealand,Hamilton,2024-02-13,,right_hand,543.0,home,New Zealand,523.0,pace
+Test # 2207,30.1,506612,matt henry,11,70,5,2.32,2,1,v Australia,New Zealand,Wellington,2024-02-29,,"right_hand,left_hand,right_hand,left_hand,right_hand",432.0,home,New Zealand,533.0,pace
+Test # 2208,12.1,506612,matt henry,1,36,3,2.95,2,3,v Australia,New Zealand,Wellington,2024-02-29,,"left_hand,right_hand,left_hand",432.0,home,New Zealand,533.0,pace
+Test # 2209,23.0,506612,matt henry,4,67,7,2.91,2,2,v Australia,New Zealand,Christchurch,2024-03-08,,"right_hand,left_hand,right_hand,left_hand,right_hand,left_hand,left_hand",533.0,home,New Zealand,548.0,pace
+Test # 2210,19.0,506612,matt henry,1,94,2,4.94,2,4,v Australia,New Zealand,Christchurch,2024-03-08,,"left_hand,right_hand",444.0,home,New Zealand,548.0,pace
+Test # 2211,13.2,506612,matt henry,3,15,5,1.12,2,1,v India,India,Bengaluru,2024-10-16,,"right_hand,left_hand,right_hand,left_hand,right_hand",786.0,away,India,548.0,spin
+Test # 2212,24.3,506612,matt henry,3,102,3,4.16,2,3,v India,India,Bengaluru,2024-10-16,,"left_hand,right_hand,left_hand",433.0,away,India,548.0,spin
+Test # 2213,8.0,506612,matt henry,1,26,1,3.25,1,2,v India,India,Wankhede,2024-11-01,,left_hand,332.0,away,India,487.0,spin
+Test # 2214,3.0,506612,matt henry,0,10,1,3.33,1,4,v India,India,Wankhede,2024-11-01,,right_hand,532.0,away,India,487.0,spin
+Test # 2215,23.0,506612,matt henry,5,84,4,3.65,2,2,v England,New Zealand,Christchurch,2024-11-28,,"left_hand,right_hand,left_hand,left_hand",534.0,home,New Zealand,548.0,pace
+Test # 2216,3.0,506612,matt henry,1,12,1,4.0,2,4,v England,New Zealand,Christchurch,2024-11-28,,right_hand,298.0,home,New Zealand,548.0,pace
+Test # 2217,15.0,506612,matt henry,5,43,2,2.86,2,1,v England,New Zealand,Wellington,2024-12-06,,"left_hand,right_hand",643.0,home,New Zealand,533.0,pace
+Test # 2218,18.0,506612,matt henry,0,100,2,5.55,2,3,v England,New Zealand,Wellington,2024-12-06,,"left_hand,right_hand",754.0,home,New Zealand,533.0,pace
+Test # 2219,13.4,506612,matt henry,1,48,4,3.51,1,2,v England,New Zealand,Hamilton,2024-12-14,,"left_hand,right_hand,left_hand,left_hand",443.0,home,New Zealand,523.0,pace
+Test # 2220,13.0,506612,matt henry,1,62,2,4.76,1,4,v England,New Zealand,Hamilton,2024-12-14,,"right_hand,left_hand",432.0,home,New Zealand,523.0,pace
+Test # 2221,15.3,506612,matt henry,3,39,6,2.51,1,1,v Zimbabwe,Zimbabwe,Bulawayo,2025-07-30,,"left_hand,right_hand,left_hand,left_hand,left_hand,left_hand",524.0,away,Zimbabwe,456.0,spin
+Test # 2222,21.0,506612,matt henry,5,51,3,2.42,1,3,v Zimbabwe,Zimbabwe,Bulawayo,2025-07-30,,"left_hand,right_hand,left_hand",542.0,away,Zimbabwe,456.0,spin
+Test # 2223,15.0,506612,matt henry,3,40,5,2.66,1,1,v Zimbabwe,Zimbabwe,Bulawayo,2025-08-07,,"right_hand,left_hand,right_hand,right_hand,right_hand",356.0,away,Zimbabwe,456.0,spin
+Test # 2224,7.0,506612,matt henry,3,16,2,2.28,1,3,v Zimbabwe,Zimbabwe,Bulawayo,2025-08-07,,"right_hand,left_hand",643.0,away,Zimbabwe,456.0,spin

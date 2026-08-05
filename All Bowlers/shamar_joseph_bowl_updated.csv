@@ -1,0 +1,22 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Country_x,Ground,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2523,20.0,1356971,shamar joseph,2,94,5,4.7,3,2,v Australia,Austrailia,Adelaide,17-Jan-24,,"left _hand _bat,right _hand _bat,right _hand _bat,right _hand _bat,right _hand _bat",471,away,Australia,491,pace
+Test # 2523,1.4,1356971,shamar joseph,0,7,0,4.2,3,4,v Australia,Austrailia,Adelaide,17-Jan-24,,,146,away,Australia,491,pace
+Test # 2524,11.0,1356971,shamar joseph,1,56,1,5.09,3,2,v Australia,Austrailia,Brisbane,25-Jan-24,,left_hand_bat,600,away,Australia,472,pace
+Test # 2524,11.5,1356971,shamar joseph,0,68,7,5.74,4,4,v Australia,Austrailia,Brisbane,25-Jan-24,,"right_hand_bat,left_hand_bat,right_hand_bat,left_hand_bat,right_hand_bat,left_hand_bat,left_hand_bat,",400,away,Australia,472,pace
+Test # 2538,15.4,1356971,shamar joseph,1,68,0,4.34,3,2,v England,England,Lord's,10-Jul-24,,,492,away,England,495,pace
+Test # 2539,11.3,1356971,shamar joseph,2,44,1,3.82,4,1,v England,England,Nottingham,18-Jul-24,,"left_hand_bat,",873,away,England,568,pace
+Test # 2539,19.0,1356971,shamar joseph,0,75,1,3.94,3,3,v England,England,Nottingham,18-Jul-24,,right_hand_bat,568,away,England,568,pace
+Test # 2541,13.0,1356971,shamar joseph,0,63,2,4.84,3,2,v England,England,Birmingham,26-Jul-24,,"left_hand_bat,right_hand_bat",658,away,England,586,pace
+Test # 2541,1.0,1356971,shamar joseph,0,9,0,9.0,4,4,v England,England,Birmingham,26-Jul-24,,,262,away,England,586,pace
+Test # 2543,14.0,1356971,shamar joseph,4,33,5,2.35,3,1,v South Africa,West Indies,Providence,15-Aug-24,,"right_hand_bat,right_hand_bat,right_hand_bat,right_hand_bat,right_hand_bat",304,home,West Indies,386,spin
+Test # 2543,18.0,1356971,shamar joseph,2,53,0,2.94,3,3,v South Africa,West Indies,Providence,15-Aug-24,,,468,home,West Indies,386,spin
+Test # 2562,17.0,1356971,shamar joseph,3,55,1,3.23,4,2,v Bangladesh,West Indies,North Sound,22-Nov-24,,right_hand_bat,719,home,West Indies,490,spin
+Test # 2562,6.0,1356971,shamar joseph,1,22,1,3.66,3,4,v Bangladesh,West Indies,North Sound,22-Nov-24,,right_hand_bat,284,home,West Indies,490,spin
+Test # 2565,15.0,1356971,shamar joseph,3,49,3,3.26,3,1,v Bangladesh,West Indies,Kingston,30-Nov-24,,"left_hand_bat,right_hand_bat,right_hand_bat",310,home,West Indies,382,spin
+Test # 2565,12.0,1356971,shamar joseph,0,80,2,6.66,3,3,v Bangladesh,West Indies,Kingston,30-Nov-24,,"left_hand_bat,right_hand_bat",471,home,West Indies,382,spin
+Test # 2589,16.0,1356971,shamar joseph,3,46,4,2.87,2,1,v Australia,West Indies,Bridgetown,25-Jun-25,,"right_hand_bat,left_hand_bat,right_hand_bat,right_hand_bat,",370,home,West Indies,514,spin
+Test # 2589,25.5,1356971,shamar joseph,5,87,5,3.36,2,3,v Australia,West Indies,Bridgetown,25-Jun-25,,"right_hand_bat,left_hand_bat,right_hand_bat,left_hand_bat,left_hand_bat,",451,home,West Indies,514,spin
+Test # 2592,15.0,1356971,shamar joseph,2,63,1,4.2,2,1,v Australia,West Indies,St George's,3-Jul-25,,left_hand_bat,539,home,West Indies,380,spin
+Test # 2592,16.0,1356971,shamar joseph,1,66,4,4.12,2,3,v Australia,West Indies,St George's,3-Jul-25,,"right_hand_bat,left_hand_bat,right_hand_bat,left_hand_bat,",386,home,West Indies,380,spin
+Test # 2595,17.3,1356971,shamar joseph,4,33,4,1.88,2,1,v Australia,West Indies,Kingston,12-Jul-25,,"right_hand_bat,left_hand_bat,right_hand_bat,left_hand_bat,",368,home,West Indies,382,spin
+Test # 2595,13.0,1356971,shamar joseph,4,34,4,2.61,2,3,v Australia,West Indies,Kingston,12-Jul-25,,"right_hand_bat,left_hand_bat,right_hand_bat,left_hand_bat",148,home,West Indies,382,spin

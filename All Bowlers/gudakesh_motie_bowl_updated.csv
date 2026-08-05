@@ -1,0 +1,22 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Country_x,Ground,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2466,1,670045,gudakesh motie,0,1,0,1,5,1,v Bangladesh,West Indies,North Sound,16-Jun-22,,,368,home,West Indies,490,spin
+Test # 2466,15,670045,gudakesh motie,2,42,0,2.8,5,3,v Bangladesh,West Indies,North Sound,16-Jun-22,,,333,home,West Indies,490,spin
+Test # 2489,33,670045,gudakesh motie,10,110,2,3.33,4,2,v Zimbabwe,Zimbabwe,Bulawayo,4-Feb-23,,"right_hand_ bat,left_hand_ bat",826,away,Zimbabwe,456,spin
+Test # 2489,24,670045,gudakesh motie,6,50,4,2.08,2,4,v Zimbabwe,Zimbabwe,Bulawayo,4-Feb-23,,"right_hand_ bat,left_hand_ bat,right_hand_ bat,left_hand_bat",337,away,Zimbabwe,456,spin
+Test # 2491,14.5,670045,gudakesh motie,4,37,7,2.49,4,1,v Zimbabwe,Zimbabwe,Bulawayo,12-Feb-23,,"right_hand_ bat,right_hand_ bat,right_hand_ bat,right_hand_ bat,right_hand_ bat,left_hand_ bat,left_hand_ bat,",407,away,Zimbabwe,456,spin
+Test # 2491,17.3,670045,gudakesh motie,1,62,6,3.54,4,3,v Zimbabwe,Zimbabwe,Bulawayo,12-Feb-23,,"left_hand_ bat,left_hand_ bat,right_hand_ bat,right_hand_ bat,right_hand_ bat,left_hand_ bat",465,away,Zimbabwe,456,spin
+Test # 2497,19,670045,gudakesh motie,3,75,3,3.94,5,1,v South Africa,South Africa,Johannesburg,8-Mar-23,,"left_hand_ bat,right_hand_ bat,left_hand_ bat",571,away,South Africa,473,pace
+Test # 2497,10,670045,gudakesh motie,1,40,0,4,6,3,v South Africa,South Africa,Johannesburg,8-Mar-23,,,427,away,South Africa,473,pace
+Test # 2523,12,670045,gudakesh motie,1,42,0,3.5,4,2,v Australia,Austrailia,Adelaide,17-Jan-24,,,471,away,Australia,491,pace
+Test # 2523,DNB,670045,gudakesh motie,-,-,-,-,-,4,v Australia,Austrailia,Adelaide,17-Jan-24,,,146,away,Australia,491,pace
+Test # 2538,16,670045,gudakesh motie,3,41,2,2.56,5,2,v England,England,Lord's,10-Jul-24,,"right_hand_ bat,left_hand_ bat",492,away,England,495,pace
+Test # 2541,19,670045,gudakesh motie,2,61,1,3.21,5,2,v England,England,Birmingham,26-Jul-24,,right_hand_ bat,658,away,England,586,pace
+Test # 2541,DNB,670045,gudakesh motie,-,-,-,-,-,4,v England,England,Birmingham,26-Jul-24,,not played,262,away,England,586,pace
+Test # 2542,28,670045,gudakesh motie,2,103,0,3.67,3,1,v South Africa,West Indies,Port of Spain,7-Aug-24,,,590,home,West Indies,478,spin
+Test # 2542,2,670045,gudakesh motie,0,13,0,6.5,5,3,v South Africa,West Indies,Port of Spain,7-Aug-24,,,374,home,West Indies,478,spin
+Test # 2543,6,670045,gudakesh motie,1,28,1,4.66,5,1,v South Africa,West Indies,Providence,15-Aug-24,,left_hand_ bat,304,home,West Indies,386,spin
+Test # 2543,22,670045,gudakesh motie,5,61,2,2.77,4,3,v South Africa,West Indies,Providence,15-Aug-24,,"right_hand_ bat,right_hand_ bat",468,home,West Indies,386,spin
+Test # 2577,15,670045,gudakesh motie,1,48,1,3.2,1,1,v Pakistan,Pakistan,Multan,17-Jan-25,shan masood,right_hand_ bat,367,away,Pakistan,504,spin
+Test # 2577,11.4,670045,gudakesh motie,0,48,1,4.11,1,3,v Pakistan,Pakistan,Multan,17-Jan-25,salman ali agha,right_hand_bat,280,away,Pakistan,504,spin
+Test # 2578,13,670045,gudakesh motie,0,49,3,3.76,1,2,v Pakistan,Pakistan,Multan,25-Jan-25,"babar azam,kamran ghulam,salman ali agha","right_hand_bat,right_hand_bat,right_hand_bat",317,away,Pakistan,504,spin
+Test # 2578,11,670045,gudakesh motie,3,35,2,3.18,1,4,v Pakistan,Pakistan,Multan,25-Jan-25,"muhammad hurraira,noman ali","right_hand_bat,left_hand_bat",377,away,Pakistan,504,spin

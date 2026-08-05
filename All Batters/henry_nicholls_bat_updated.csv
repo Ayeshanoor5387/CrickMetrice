@@ -1,0 +1,99 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2201,539511,henry nicholls,8,25,13,0,0,0,0.0,61.53,4,caught,1,New Zealand,v Australia,Wellington,2016-02-12,,,,home,533.0,pace
+Test # 2201,539511,henry nicholls,59,185,134,7,0,7,47.45762711864407,44.02,4,bowled,3,New Zealand,v Australia,Wellington,2016-02-12,,,,home,533.0,pace
+Test # 2202,539511,henry nicholls,7,24,12,1,0,1,57.14285714285714,58.33,4,lbw,1,New Zealand,v Australia,Christchurch,2016-02-20,,,,home,548.0,pace
+Test # 2202,539511,henry nicholls,2,19,10,0,0,0,0.0,20,4,caught,3,New Zealand,v Australia,Christchurch,2016-02-20,,,,home,548.0,pace
+Test # 2210,539511,henry nicholls,18,31,38,2,0,2,44.44444444444444,47.36,5,caught,2,Zimbabwe,v Zimbabwe,Bulawayo,2016-07-28,,,,away,456.0,spin
+Test # 2214,539511,henry nicholls,15,35,24,3,0,3,80.0,62.5,5,lbw,1,Zimbabwe,v Zimbabwe,Bulawayo,2016-08-06,,,,away,456.0,spin
+Test # 2214,539511,henry nicholls,DNB,-,-,-,-,0,-,-,-,-,3,Zimbabwe,v Zimbabwe,Bulawayo,2016-08-06,,,,away,456.0,spin
+Test # 2219,539511,henry nicholls,DNB,-,-,-,-,0,-,-,-,-,2,South Africa,v South Africa,Durban,2016-08-19,,,,away,450.0,pace
+Test # 2220,539511,henry nicholls,36,105,67,5,0,5,55.55555555555556,53.73,5,lbw,2,South Africa,v South Africa,Centurion,2016-08-27,,,,away,506.0,pace
+Test # 2220,539511,henry nicholls,76,254,140,12,0,12,63.1578947368421,54.28,5,caught,4,South Africa,v South Africa,Centurion,2016-08-27,,,,away,506.0,pace
+Test # 2222,539511,henry nicholls,1,23,11,0,0,0,0.0,9.09,3,bowled,2,India,v India,Eden Gardens,2016-09-30,,,,away,,
+Test # 2222,539511,henry nicholls,24,72,66,2,0,2,33.33333333333333,36.36,3,caught,4,India,v India,Eden Gardens,2016-09-30,,,,away,,
+Test # 2234,539511,henry nicholls,30,99,61,4,0,4,53.333333333333336,49.18,5,lbw,2,New Zealand,v Pakistan,Christchurch,2016-11-17,,,,home,548.0,pace
+Test # 2234,539511,henry nicholls,0*,2,0,0,0,0,-,-,4,not out,4,New Zealand,v Pakistan,Christchurch,2016-11-17,,,,home,548.0,pace
+Test # 2237,539511,henry nicholls,13,69,52,2,0,2,61.53846153846154,25,5,caught,1,New Zealand,v Pakistan,Hamilton,2016-11-25,,,,home,523.0,pace
+Test # 2237,539511,henry nicholls,26,81,59,4,0,4,61.53846153846154,44.06,5,caught,3,New Zealand,v Pakistan,Hamilton,2016-11-25,,,,home,523.0,pace
+Test # 2246,539511,henry nicholls,53,180,135,5,0,5,37.735849056603776,39.25,5,caught,2,New Zealand,v Bangladesh,Wellington,2017-01-12,,,,home,533.0,pace
+Test # 2246,539511,henry nicholls,4*,15,10,1,0,1,100.0,40,5,not out,4,New Zealand,v Bangladesh,Wellington,2017-01-12,,,,home,533.0,pace
+Test # 2248,539511,henry nicholls,98,237,149,12,0,12,48.97959183673469,65.77,5,bowled,2,New Zealand,v Bangladesh,Christchurch,2017-01-20,,,,home,548.0,pace
+Test # 2248,539511,henry nicholls,DNB,-,-,-,-,0,-,-,-,-,4,New Zealand,v Bangladesh,Christchurch,2017-01-20,,,,home,548.0,pace
+Test # 2253,539511,henry nicholls,12,34,26,2,0,2,66.66666666666666,46.15,5,caught,2,New Zealand,v South Africa,Dunedin,2017-03-08,,,,home,,
+Test # 2255,539511,henry nicholls,118,242,161,15,0,15,50.847457627118644,73.29,5,bowled,1,New Zealand,v South Africa,Wellington,2017-03-16,,,,home,533.0,pace
+Test # 2255,539511,henry nicholls,7,30,21,0,0,0,0.0,33.33,5,bowled,3,New Zealand,v South Africa,Wellington,2017-03-16,,,,home,533.0,pace
+Test # 2257,539511,henry nicholls,0,7,1,0,0,0,-,0,5,caught,2,New Zealand,v South Africa,Hamilton,2017-03-25,,,,home,523.0,pace
+Test # 2284,539511,henry nicholls,67,209,156,8,0,8,47.76119402985074,42.94,5,caught,2,New Zealand,v West Indies,Wellington,2017-12-01,,,,home,533.0,pace
+Test # 2287,539511,henry nicholls,13,44,26,1,0,1,30.76923076923077,50,5,lbw,1,New Zealand,v West Indies,Hamilton,2017-12-09,,,,home,523.0,pace
+Test # 2287,539511,henry nicholls,5,12,8,1,0,1,80.0,62.5,5,caught,3,New Zealand,v West Indies,Hamilton,2017-12-09,,,,home,523.0,pace
+Test # 2299,539511,henry nicholls,145*,407,268,18,0,18,49.6551724137931,54.1,5,not out,2,New Zealand,v England,Auckland,2018-03-22,,,,home,,
+Test # 2301,539511,henry nicholls,0,12,7,0,0,0,-,0,5,lbw,2,New Zealand,v England,Christchurch,2018-03-30,,,,home,548.0,pace
+Test # 2301,539511,henry nicholls,13,25,24,1,0,1,30.76923076923077,54.16,5,caught,4,New Zealand,v England,Christchurch,2018-03-30,,,,home,548.0,pace
+Test # 2327,539511,henry nicholls,28,-,78,4,0,4,57.14285714285714,35.89,5,caught,1,UAE,v Pakistan,Abu Dhabi,2018-11-16,,,,away,,
+Test # 2327,539511,henry nicholls,55,-,171,3,0,3,21.818181818181817,32.16,5,caught,3,UAE,v Pakistan,Abu Dhabi,2018-11-16,,,,away,,
+Test # 2330,539511,henry nicholls,0,2,2,0,0,0,-,0,5,bowled,2,UAE,v Pakistan,Dubai (DICS),2018-11-24,,,,away,,
+Test # 2330,539511,henry nicholls,77,252,187,7,1,8,44.15584415584416,41.17,5,bowled,3,UAE,v Pakistan,Dubai (DICS),2018-11-24,,,,away,,
+Test # 2332,539511,henry nicholls,1,-,13,0,0,0,0.0,7.69,5,bowled,1,UAE,v Pakistan,Abu Dhabi,2018-12-03,,,,away,,
+Test # 2332,539511,henry nicholls,126*,-,266,12,0,12,38.095238095238095,47.36,6,not out,3,UAE,v Pakistan,Abu Dhabi,2018-12-03,,,,away,,
+Test # 2335,539511,henry nicholls,50,154,101,6,0,6,48.0,49.5,5,caught,2,New Zealand,v Sri Lanka,Wellington,2018-12-15,,,,home,533.0,pace
+Test # 2336,539511,henry nicholls,1,22,10,0,0,0,0.0,10,5,bowled,1,New Zealand,v Sri Lanka,Christchurch,2018-12-26,,,,home,548.0,pace
+Test # 2336,539511,henry nicholls,162*,284,225,16,0,16,39.50617283950617,72,5,not out,3,New Zealand,v Sri Lanka,Christchurch,2018-12-26,,,,home,548.0,pace
+Test # 2349,539511,henry nicholls,53,103,81,7,0,7,52.83018867924528,65.43,5,bowled,2,New Zealand,v Bangladesh,Hamilton,2019-02-28,,,,home,523.0,pace
+Test # 2350,539511,henry nicholls,107,157,129,9,0,9,33.64485981308411,82.94,5,bowled,2,New Zealand,v Bangladesh,Wellington,2019-03-08,,,,home,533.0,pace
+Test # 2354,539511,henry nicholls,42,108,78,2,0,2,19.047619047619047,53.84,5,lbw,1,Sri Lanka,v Sri Lanka,Galle,2019-08-14,,,,away,518.0,spin
+Test # 2354,539511,henry nicholls,26,81,71,2,0,2,30.76923076923077,36.61,5,caught,3,Sri Lanka,v Sri Lanka,Galle,2019-08-14,,,,away,518.0,spin
+Test # 2356,539511,henry nicholls,15,66,46,0,0,0,0.0,32.6,5,caught,2,Sri Lanka,v Sri Lanka,Colombo (PSS),2019-08-22,,,,away,,
+Test # 2367,539511,henry nicholls,41,166,125,5,0,5,48.78048780487805,32.8,5,lbw,2,New Zealand,v England,Mount Maunganui,2019-11-21,,,,home,523.0,pace
+Test # 2371,539511,henry nicholls,16,64,48,3,0,3,75.0,33.33,5,caught,1,New Zealand,v England,Hamilton,2019-11-29,,,,home,523.0,pace
+Test # 2371,539511,henry nicholls,DNB,-,-,-,-,0,-,-,-,-,3,New Zealand,v England,Hamilton,2019-11-29,,,,home,523.0,pace
+Test # 2374,539511,henry nicholls,7,29,18,0,0,0,0.0,38.88,5,caught,2,Australia,v Australia,Perth,2019-12-12,,,,away,698.0,pace
+Test # 2374,539511,henry nicholls,21,73,54,1,0,1,19.047619047619047,38.88,5,caught,4,Australia,v Australia,Perth,2019-12-12,,,,away,698.0,pace
+Test # 2376,539511,henry nicholls,0,3,1,0,0,0,-,0,5,lbw,2,Australia,v Australia,Melbourne,2019-12-26,,,,away,260.0,pace
+Test # 2376,539511,henry nicholls,33,83,52,3,1,4,54.54545454545454,63.46,5,stumped,4,Australia,v Australia,Melbourne,2019-12-26,,,,away,260.0,pace
+Test # 2385,539511,henry nicholls,17,76,62,2,0,2,47.05882352941176,27.41,5,caught,2,New Zealand,v India,Wellington,2020-02-21,ishant sharma,right_arm_medium_fast,273.0,home,533.0,pace
+Test # 2386,539511,henry nicholls,DNB,-,-,-,-,0,-,-,-,-,4,New Zealand,v India,Wellington,2020-02-21,,,564.0,home,533.0,pace
+Test # 2387,539511,henry nicholls,14,34,27,1,0,1,28.57142857142857,51.85,5,caught,2,New Zealand,v India,Christchurch,2020-02-29,umesh yadav,right_arm_fast,689.0,home,548.0,pace
+Test # 2388,539511,henry nicholls,5*,13,13,1,0,1,80.0,38.46,5,not out,4,New Zealand,v India,Christchurch,2020-02-29,,,622.0,home,548.0,pace
+Test # 2389,539511,henry nicholls,7,49,33,1,0,1,57.14285714285714,21.21,5,caught,1,New Zealand,v West Indies,Hamilton,2020-12-03,alzarri joseph,right_arm_fast,1050.0,home,523.0,pace
+Test # 2390,539511,henry nicholls,174,425,280,21,1,22,51.724137931034484,62.14,5,caught,1,New Zealand,v West Indies,Wellington,2020-12-11,alzarri joseph,right_arm_fast,372.0,home,533.0,pace
+Test # 2391,539511,henry nicholls,56,203,137,5,0,5,35.714285714285715,40.87,5,caught,1,New Zealand,v Pakistan,Mount Maunganui,2020-12-26,yasir shah,right_arm_leg,857.0,home,523.0,pace
+Test # 2392,539511,henry nicholls,11,12,5,2,0,2,72.72727272727273,220,5,caught,3,New Zealand,v Pakistan,Mount Maunganui,2020-12-26,naseem shah,right_arm_fast,581.0,home,523.0,pace
+Test # 2393,539511,henry nicholls,157,398,291,18,1,19,49.681528662420384,53.95,5,caught,2,New Zealand,v Pakistan,Christchurch,2021-01-03,faheem ashraf,right_arm_medium_fast,631.0,home,548.0,pace
+Test # 2394,539511,henry nicholls,61,267,175,4,0,4,26.229508196721312,34.85,5,caught,1,England,v England,Lord's,2021-06-02,matthew potts,right_arm_medium_fast,500.0,away,495.0,pace
+Test # 2395,539511,henry nicholls,23,52,36,2,0,2,34.78260869565217,63.88,6,caught,3,England,v England,Lord's,2021-06-02,matthew potts,right_arm_medium_fast,644.0,away,495.0,pace
+Test # 2396,539511,henry nicholls,21,102,56,1,0,1,19.047619047619047,37.5,5,caught,2,England,v England,Birmingham,2021-06-10,stuart broad,right_arm_medium_fast,739.0,away,586.0,pace
+Test # 2397,539511,henry nicholls,DNB,-,-,-,-,0,-,-,-,-,4,England,v England,Birmingham,2021-06-10,,,728.0,away,586.0,pace
+Test # 2398,539511,henry nicholls,7,35,23,1,0,1,57.14285714285714,30.43,5,caught,2,England,v India,Southampton,2021-06-18,umesh yadav,right_arm_fast,587.0,away,559.0,pace
+Test # 2399,539511,henry nicholls,DNB,-,-,-,-,0,-,-,-,-,4,England,v India,Southampton,2021-06-18,,,744.0,away,559.0,pace
+Test # 2400,539511,henry nicholls,2,11,9,0,0,0,0.0,22.22,5,lbw,2,India,v India,Kanpur,2021-11-25,umesh yadav,right_arm_fast,627.0,away,381.0,spin
+Test # 2401,539511,henry nicholls,1,6,4,0,0,0,0.0,25,6,lbw,4,India,v India,Kanpur,2021-11-25,ravindra jadeja,left_arm_orthodox,519.0,away,381.0,spin
+Test # 2402,539511,henry nicholls,7,41,31,1,0,1,57.14285714285714,22.58,5,bowled,2,India,v India,Wankhede,2021-12-03,umesh yadav,right_arm_fast,352.0,away,487.0,spin
+Test # 2403,539511,henry nicholls,44,158,111,8,0,8,72.72727272727273,39.63,5,stumped,4,India,v India,Wankhede,2021-12-03,ravindra jadeja,left_arm_orthodox,283.0,away,487.0,spin
+Test # 2404,539511,henry nicholls,75,192,127,12,0,12,64.0,59.05,5,caught,1,New Zealand,v Bangladesh,Mount Maunganui,2022-01-01,taijul islam,left_arm_orthodox,673.0,home,523.0,pace
+Test # 2405,539511,henry nicholls,0,3,2,0,0,0,-,0,5,bowled,3,New Zealand,v Bangladesh,Mount Maunganui,2022-01-01,taijul islam,left_arm_orthodox,426.0,home,523.0,pace
+Test # 2406,539511,henry nicholls,0,20,4,0,0,0,-,0,5,caught,1,New Zealand,v Bangladesh,Christchurch,2022-01-09,mehidy hasan miraz,right_arm_off,453.0,home,548.0,pace
+Test # 2407,539511,henry nicholls,105,267,163,11,0,11,41.904761904761905,64.41,4,caught,2,New Zealand,v South Africa,Christchurch,2022-02-17,ruan de swardt,right_arm_medium_fast,504.0,home,548.0,pace
+Test # 2408,539511,henry nicholls,39,89,63,8,0,8,82.05128205128204,61.9,4,caught,2,New Zealand,v South Africa,Christchurch,2022-02-25,neil brand,left_arm_orthodox,273.0,home,548.0,pace
+Test # 2409,539511,henry nicholls,7,38,32,0,0,0,0.0,21.87,4,bowled,4,New Zealand,v South Africa,Christchurch,2022-02-25,dane piedt,right_arm_off,564.0,home,548.0,pace
+Test # 2410,539511,henry nicholls,30,82,52,4,0,4,53.333333333333336,57.69,4,caught,1,England,v England,Nottingham,2022-06-10,matthew potts,right_arm_medium_fast,689.0,away,568.0,pace
+Test # 2411,539511,henry nicholls,3,22,18,0,0,0,0.0,16.66,4,caught,3,England,v England,Nottingham,2022-06-10,matthew potts,right_arm_medium_fast,622.0,away,568.0,pace
+Test # 2412,539511,henry nicholls,19,137,99,1,0,1,21.052631578947366,19.19,5,caught,1,England,v England,Leeds,2022-06-23,stuart broad,right_arm_medium_fast,1050.0,away,646.0,pace
+Test # 2413,539511,henry nicholls,7,36,26,1,0,1,57.14285714285714,26.92,5,caught,3,England,v England,Leeds,2022-06-23,matthew potts,right_arm_medium_fast,372.0,away,646.0,pace
+Test # 2414,539511,henry nicholls,22,46,32,3,0,3,54.54545454545454,68.75,4,bowled,2,Pakistan,v Pakistan,Karachi,2022-12-26,naseem shah,right_arm_fast,857.0,away,657.0,spin
+Test # 2415,539511,henry nicholls,DNB,-,-,-,-,0,-,-,-,-,4,Pakistan,v Pakistan,Karachi,2022-12-26,,,581.0,away,657.0,spin
+Test # 2416,539511,henry nicholls,26,73,56,3,0,3,46.15384615384615,46.42,4,caught,1,Pakistan,v Pakistan,Karachi,2023-01-02,naseem shah,right_arm_fast,631.0,away,657.0,spin
+Test # 2417,539511,henry nicholls,5,42,21,1,0,1,80.0,23.8,4,caught,3,Pakistan,v Pakistan,Karachi,2023-01-02,abrar ahmed,right_arm_leg,500.0,away,657.0,spin
+Test # 2418,539511,henry nicholls,4,11,7,0,0,0,0.0,57.14,4,caught,2,New Zealand,v England,Mount Maunganui,2023-02-16,james anderson,right_arm_medium_fast,644.0,home,523.0,pace
+Test # 2419,539511,henry nicholls,7,24,20,0,0,0,0.0,35,4,caught,4,New Zealand,v England,Mount Maunganui,2023-02-16,stuart broad,right_arm_medium_fast,739.0,home,523.0,pace
+Test # 2420,539511,henry nicholls,30,79,38,5,0,5,66.66666666666666,78.94,5,caught,2,New Zealand,v England,Wellington,2023-02-24,james anderson,right_arm_medium_fast,728.0,home,533.0,pace
+Test # 2421,539511,henry nicholls,29,124,94,2,0,2,27.586206896551722,30.85,5,caught,3,New Zealand,v England,Wellington,2023-02-24,harry brook,right_arm_medium_fast,587.0,home,533.0,pace
+Test # 2422,539511,henry nicholls,2,15,6,0,0,0,0.0,33.33,4,caught,2,New Zealand,v Sri Lanka,Christchurch,2023-03-09,lahiru kumara,right_arm_fast,744.0,home,548.0,pace
+Test # 2423,539511,henry nicholls,20,38,24,1,0,1,20.0,83.33,4,caught,4,New Zealand,v Sri Lanka,Christchurch,2023-03-09,lahiru kumara,right_arm_fast,627.0,home,548.0,pace
+Test # 2424,539511,henry nicholls,200*,393,240,15,4,19,42.0,83.33,4,not out,1,New Zealand,v Sri Lanka,Wellington,2023-03-17,,,519.0,home,533.0,pace
+Test # 2425,539511,henry nicholls,19,66,42,1,1,2,52.63157894736842,45.23,4,caught,2,Bangladesh,v Bangladesh,Sylhet,2023-11-28,taijul islam,left_arm_orthodox,352.0,away,543.0,spin
+Test # 2426,539511,henry nicholls,2,12,8,0,0,0,0.0,25,4,caught,4,Bangladesh,v Bangladesh,Sylhet,2023-11-28,taijul islam,left_arm_orthodox,283.0,away,543.0,spin
+Test # 2427,539511,henry nicholls,1,9,10,0,0,0,0.0,10,4,caught,2,Bangladesh,v Bangladesh,Mirpur,2023-12-06,mehidy hasan miraz,right_arm_off,673.0,away,480.0,spin
+Test # 2428,539511,henry nicholls,3,17,10,0,0,0,0.0,30,4,lbw,4,Bangladesh,v Bangladesh,Mirpur,2023-12-06,taijul islam,left_arm_orthodox,426.0,away,480.0,spin
+Test # 2429,539511,henry nicholls,34,85,56,6,0,6,70.58823529411765,60.71,3,caught,2,Zimbabwe,v Zimbabwe,Bulawayo,2025-07-30,blessing muzarrabani,right_arm_fast,453.0,away,456.0,spin
+Test # 2430,539511,henry nicholls,4*,4,2,1,0,1,100.0,200,3,not out,4,Zimbabwe,v Zimbabwe,Bulawayo,2025-07-30,,,504.0,away,456.0,spin
+Test # 2431,539511,henry nicholls,150*,305,245,15,0,15,40.0,61.22,4,not out,2,Zimbabwe,v Zimbabwe,Bulawayo,2025-08-07,,,562.0,away,456.0,spin

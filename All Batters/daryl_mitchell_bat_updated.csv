@@ -1,0 +1,60 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2371,381743,daryl mitchell,73,250,159,8,1,9,52.05479452,45.91,7,caught,1,New Zealand,v England,Hamilton,11/29/2019,,,,home,523,pace
+Test # 2371,381743,daryl mitchell,DNB,-,-,-,-,0,-,-,-,-,3,New Zealand,v England,Hamilton,11/29/2019,,,,home,523,pace
+Test # 2394,381743,daryl mitchell,9,61,37,1,0,1,44.44444444,24.32,7,caught,1,New Zealand,v West Indies,Hamilton,12/3/2020,alzarri joseph,right_arm_fast,513.0,home,523,pace
+Test # 2395,381743,daryl mitchell,42,101,68,5,0,5,47.61904762,61.76,7,lbw,1,New Zealand,v West Indies,Wellington,12/11/2020,alzarri joseph,right_arm_fast,200.0,home,533,pace
+Test # 2400,381743,daryl mitchell,102*,146,112,8,2,10,43.1372549,91.07,7,not out,2,New Zealand,v Pakistan,Christchurch,1/3/2021,,,477.0,home,548,pace
+Test # 2423,381743,daryl mitchell,6,35,22,0,0,0,0,27.27,7,caught,2,England,v England,Birmingham,6/10/2021,james anderson,right_arm_medium_fast,256.0,away,586,pace
+Test # 2423,381743,daryl mitchell,DNB,-,-,-,-,0,-,-,-,-,4,England,v England,Birmingham,6/10/2021,,,657.0,away,586,pace
+Test # 2438,381743,daryl mitchell,8,33,11,0,0,0,0,72.72,3,lbw,2,India,v India,Wankhede,12/3/2021,umesh yadav,right_arm_fast,670.0,away,487,spin
+Test # 2438,381743,daryl mitchell,60,129,92,7,2,9,66.66666667,65.21,3,caught,4,India,v India,Wankhede,12/3/2021,ravindra jadeja,left_arm_orthodox,451.0,away,487,spin
+Test # 2447,381743,daryl mitchell,3,18,11,0,0,0,0,27.27,6,caught,1,New Zealand,v Bangladesh,Christchurch,1/9/2022,taijul islam,left_arm_orthodox,956.0,home,548,pace
+Test # 2450,381743,daryl mitchell,16,59,46,2,0,2,50,34.78,6,caught,2,New Zealand,v South Africa,Christchurch,2/17/2022,ruan de swardt,right_arm_medium_fast,653.0,home,548,pace
+Test # 2451,381743,daryl mitchell,60,196,134,8,0,8,53.33333333,44.77,5,lbw,2,New Zealand,v South Africa,Christchurch,2/25/2022,neil brand,left_arm_orthodox,339.0,home,548,pace
+Test # 2451,381743,daryl mitchell,24,98,72,2,2,4,83.33333333,33.33,5,bowled,4,New Zealand,v South Africa,Christchurch,2/25/2022,dane piedt,right_arm_off,466.0,home,548,pace
+Test # 2464,381743,daryl mitchell,13,53,35,3,0,3,92.30769231,37.14,5,bowled,1,England,v England,Lord's,6/2/2022,matthew potts,right_arm_medium_fast,310.0,away,495,pace
+Test # 2464,381743,daryl mitchell,108,307,203,12,0,12,44.44444444,53.2,5,caught,3,England,v England,Lord's,6/2/2022,matthew potts,right_arm_medium_fast,641.0,away,495,pace
+Test # 2465,381743,daryl mitchell,190,477,318,23,4,27,61.05263158,59.74,5,caught,1,England,v England,Nottingham,6/10/2022,stuart broad,right_arm_medium_fast,399.0,away,568,pace
+Test # 2465,381743,daryl mitchell,62*,223,131,4,1,5,35.48387097,47.32,5,not out,3,England,v England,Nottingham,6/10/2022,,,273.0,away,568,pace
+Test # 2467,381743,daryl mitchell,109,342,228,9,3,12,49.5412844,47.8,6,caught,1,England,v England,Leeds,6/23/2022,matthew potts,right_arm_medium_fast,564.0,away,646,pace
+Test # 2467,381743,daryl mitchell,56,207,152,9,0,9,64.28571429,36.84,6,lbw,3,England,v England,Leeds,6/23/2022,matthew potts,right_arm_medium_fast,689.0,away,646,pace
+Test # 2486,381743,daryl mitchell,42,66,47,7,1,8,80.95238095,89.36,5,caught,2,Pakistan,v Pakistan,Karachi,12/26/2022,naseem shah,right_arm_fast,622.0,away,657,spin
+Test # 2486,381743,daryl mitchell,DNB,-,-,-,-,0,-,-,-,-,4,Pakistan,v Pakistan,Karachi,12/26/2022,,,1050.0,away,657,spin
+Test # 2487,381743,daryl mitchell,3,22,14,0,0,0,0,21.42,5,bowled,1,Pakistan,v Pakistan,Karachi,1/2/2023,naseem shah,right_arm_fast,372.0,away,657,spin
+Test # 2487,381743,daryl mitchell,6*,12,8,0,0,0,0,75,7,not out,3,Pakistan,v Pakistan,Karachi,1/2/2023,,,857.0,away,657,spin
+Test # 2492,381743,daryl mitchell,0,14,10,0,0,0,-,0,6,lbw,2,New Zealand,v England,Mount Maunganui,2/16/2023,james anderson,right_arm_medium_fast,581.0,home,523,pace
+Test # 2492,381743,daryl mitchell,57*,181,101,6,2,8,63.15789474,56.43,5,not out,4,New Zealand,v England,Mount Maunganui,2/16/2023,,,631.0,home,523,pace
+Test # 2494,381743,daryl mitchell,13,51,39,1,0,1,30.76923077,33.33,6,caught,2,New Zealand,v England,Wellington,2/24/2023,james anderson,right_arm_medium_fast,500.0,home,533,pace
+Test # 2494,381743,daryl mitchell,54,85,54,5,1,6,48.14814815,100,6,caught,3,New Zealand,v England,Wellington,2/24/2023,harry brook,right_arm_medium_fast,644.0,home,533,pace
+Test # 2498,381743,daryl mitchell,102,299,193,6,2,8,35.29411765,52.84,5,caught,2,New Zealand,v Sri Lanka,Christchurch,3/9/2023,lahiru kumara,right_arm_fast,739.0,home,548,pace
+Test # 2498,381743,daryl mitchell,81,117,86,3,4,7,44.44444444,94.18,5,bowled,4,New Zealand,v Sri Lanka,Christchurch,3/9/2023,lahiru kumara,right_arm_fast,728.0,home,548,pace
+Test # 2500,381743,daryl mitchell,17,23,12,1,1,2,58.82352941,141.66,5,caught,1,New Zealand,v Sri Lanka,Wellington,3/17/2023,prabath jayasuriya,left_arm_orthodox,587.0,home,533,pace
+Test # 2516,381743,daryl mitchell,41,72,54,3,1,4,43.90243902,75.92,5,stumped,2,Bangladesh,v Bangladesh,Sylhet,11/28/2023,taijul islam,left_arm_orthodox,744.0,away,543,spin
+Test # 2516,381743,daryl mitchell,58,188,120,7,0,7,48.27586207,48.33,5,caught,4,Bangladesh,v Bangladesh,Sylhet,11/28/2023,taijul islam,left_arm_orthodox,627.0,away,543,spin
+Test # 2517,381743,daryl mitchell,18,55,39,2,0,2,44.44444444,46.15,5,caught,2,Bangladesh,v Bangladesh,Mirpur,12/6/2023,mehidy hasan miraz,right_arm_off,519.0,away,480,spin
+Test # 2517,381743,daryl mitchell,19,55,36,2,0,2,42.10526316,52.77,5,caught,4,Bangladesh,v Bangladesh,Mirpur,12/6/2023,taijul islam,left_arm_orthodox,352.0,away,480,spin
+Test # 2528,381743,daryl mitchell,34,112,75,3,1,4,52.94117647,45.33,5,caught,1,New Zealand,v South Africa,Mount Maunganui,2/4/2024,ruan de swardt,right_arm_medium_fast,283.0,home,523,pace
+Test # 2528,381743,daryl mitchell,11*,27,17,1,0,1,36.36363636,64.7,5,not out,3,New Zealand,v South Africa,Mount Maunganui,2/4/2024,,,673.0,home,523,pace
+Test # 2533,381743,daryl mitchell,11,54,37,1,0,1,36.36363636,29.72,5,caught,2,New Zealand,v Australia,Wellington,2/29/2024,nathan lyon,right_arm_off,426.0,home,533,pace
+Test # 2533,381743,daryl mitchell,38,207,130,2,0,2,21.05263158,29.23,5,caught,4,New Zealand,v Australia,Wellington,2/29/2024,josh hazlewood,right_arm_medium_fast,453.0,home,533,pace
+Test # 2535,381743,daryl mitchell,4,17,13,1,0,1,100,30.76,5,caught,1,New Zealand,v Australia,Christchurch,3/8/2024,pat cummins,right_arm_fast,504.0,home,548,pace
+Test # 2535,381743,daryl mitchell,58,137,98,6,1,7,51.72413793,59.18,5,caught,3,New Zealand,v Australia,Christchurch,3/8/2024,pat cummins,right_arm_fast,562.0,home,548,pace
+Test # 2549,381743,daryl mitchell,57,118,86,7,1,8,59.64912281,66.27,5,run out,2,Sri Lanka,v Sri Lanka,Galle,9/18/2024,,,360.0,away,518,spin
+Test # 2549,381743,daryl mitchell,8,32,26,1,0,1,50,30.76,5,bowled,4,Sri Lanka,v Sri Lanka,Galle,9/18/2024,prabath jayasuriya,left_arm_orthodox,418.0,away,518,spin
+Test # 2551,381743,daryl mitchell,13,33,15,1,1,2,76.92307692,86.66,6,caught,2,Sri Lanka,v Sri Lanka,Galle,9/26/2024,prabath jayasuriya,left_arm_orthodox,653.0,away,518,spin
+Test # 2551,381743,daryl mitchell,1,8,5,0,0,0,0,20,5,caught,3,Sri Lanka,v Sri Lanka,Galle,9/26/2024,nishan peiris,right_arm_off,645.0,away,518,spin
+Test # 2555,381743,daryl mitchell,18,61,49,2,0,2,44.44444444,36.73,5,caught,2,India,v India,Bengaluru,10/16/2024,ravindra jadeja,left_arm_orthodox,520.0,away,548,spin
+Test # 2555,381743,daryl mitchell,DNB,-,-,-,-,0,-,-,-,-,4,India,v India,Bengaluru,10/16/2024,,,690.0,away,548,spin
+Test # 2557,381743,daryl mitchell,18,76,54,0,0,0,0,33.33,5,lbw,1,India,v India,Pune,10/24/2024,jasprit bumrah,right_arm_fast,360.0,away,645,spin
+Test # 2557,381743,daryl mitchell,18,27,23,2,0,2,44.44444444,78.26,5,caught,3,India,v India,Pune,10/24/2024,jasprit bumrah,right_arm_fast,847.0,away,645,spin
+Test # 2560,381743,daryl mitchell,82,179,129,3,3,6,36.58536585,63.56,5,caught,1,India,v India,Wankhede,11/1/2024,ravindra jadeja,left_arm_orthodox,358.0,away,487,spin
+Test # 2560,381743,daryl mitchell,21,50,44,1,1,2,47.61904762,47.72,5,caught,3,India,v India,Wankhede,11/1/2024,ravindra jadeja,left_arm_orthodox,405.0,away,487,spin
+Test # 2564,381743,daryl mitchell,19,97,47,0,0,0,0,40.42,5,caught,1,New Zealand,v England,Christchurch,11/28/2024,gus atkinson,right_arm_medium_fast,686.0,home,548,pace
+Test # 2564,381743,daryl mitchell,84,282,167,12,1,13,64.28571429,50.29,5,caught,3,New Zealand,v England,Christchurch,11/28/2024,chris woakes,right_arm_medium_fast,490.0,home,548,pace
+Test # 2567,381743,daryl mitchell,6,26,12,1,0,1,66.66666667,50,5,caught,2,New Zealand,v England,Wellington,12/6/2024,brydon carse,right_arm_medium_fast,687.0,home,533,pace
+Test # 2567,381743,daryl mitchell,32,98,70,4,0,4,50,45.71,5,caught,4,New Zealand,v England,Wellington,12/6/2024,chris woakes,right_arm_medium_fast,567.0,home,533,pace
+Test # 2569,381743,daryl mitchell,14,52,32,3,0,3,85.71428571,43.75,5,caught,1,New Zealand,v England,Hamilton,12/14/2024,matthew potts,right_arm_medium_fast,435.0,home,523,pace
+Test # 2569,381743,daryl mitchell,60,112,84,7,2,9,66.66666667,71.42,6,caught,3,New Zealand,v England,Hamilton,12/14/2024,shoaib bashir,right_arm_off,624.0,home,523,pace
+Test # 2597,381743,daryl mitchell,80,224,119,5,1,6,32.5,67.22,5,bowled,2,Zimbabwe,v Zimbabwe,Bulawayo,7/30/2025,blessing muzarrabani,right_arm_fast,642.0,away,456,spin
+Test # 2597,381743,daryl mitchell,DNB,-,-,-,-,0,-,-,-,-,4,Zimbabwe,v Zimbabwe,Bulawayo,7/30/2025,,,535.0,away,456,spin
+Test # 2599,381743,daryl mitchell,DNB,-,-,-,-,0,-,-,-,-,2,Zimbabwe,v Zimbabwe,Bulawayo,8/7/2025,,,264.0,away,456,spin

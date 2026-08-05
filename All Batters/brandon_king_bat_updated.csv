@@ -1,0 +1,9 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2589,670035,brandon king,26,96,44,4,0,4,61.53846154,59.09,4,bowled,2,West Indies,v Australia,Bridgetown,25-Jun-25,hazlewood,right_arm_medium_fast,370,home,514,spin
+Test # 2589,670035,brandon king,0,1,1,0,0,0,-,0.0,4,caught,4,West Indies,v Australia,Bridgetown,25-Jun-25,hazlewood,right_arm_medium_fast,451,home,514,spin
+Test # 2592,670035,brandon king,75,213,108,8,3,11,66.66666667,69.44,4,caught,2,West Indies,v Australia,St George's,3-Jul-25,lyon,right_arm _off _spin,539,home,380,spin
+Test # 2592,670035,brandon king,14,29,19,3,0,3,85.71428571,73.68,4,bowled,4,West Indies,v Australia,St George's,3-Jul-25,cummins,right _arm _fast,386,home,380,spin
+Test # 2595,670035,brandon king,14,77,42,2,0,2,57.14285714,33.33,1,lbw,2,West Indies,v Australia,Kingston,12-Jul-25,hazlewood,right_arm_medium_fast,368,home,382,spin
+Test # 2595,670035,brandon king,0,1,1,0,0,0,-,0.0,4,bowled,4,West Indies,v Australia,Kingston,12-Jul-25,starc,left_ arm _fast,148,home,382,spin
+Test # 2600,670035,brandon king,13,18,15,3,0,3,92.30769231,86.66,4,bowled,1,India,v India,Ahmedabad,2-Oct-25,m siraj,right_arm _fast,610,away,308,spin
+Test # 2600,670035,brandon king,5,22,18,1,0,1,80,27.77,4,caught,3,India,v India,Ahmedabad,2-Oct-25,jadeja,left_arm_orthodox,146,away,308,spin

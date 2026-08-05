@@ -1,0 +1,19 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Country_x,Ground,Start Date,Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs,pace/spin
+Test # 2466,17.2,326968,michael bracewell,2,62,3,3.57,5,2,v England,England,Nottingham,10-Jun-22,"right_hand,left_hand,right_hand",738,away,England,568,pace
+Test # 2466,8.0,326968,michael bracewell,0,60,0,7.5,4,4,v England,England,Nottingham,10-Jun-22,,546,away,England,568,pace
+Test # 2469,7.0,326968,michael bracewell,0,54,1,7.71,4,2,v England,England,Leeds,23-Jun-22,left_hand,612,away,England,646,pace
+Test # 2469,15.2,326968,michael bracewell,0,109,1,7.1,3,4,v England,England,Leeds,23-Jun-22,right_hand,774,away,England,646,pace
+Test # 2481,24.0,326968,michael bracewell,6,72,2,3.0,4,1,v Pakistan,Pakistan,Karachi,26-Dec-22,"left_hand,right_hand",412,away,Pakistan,657,spin
+Test # 2481,25.0,326968,michael bracewell,5,82,2,3.28,3,3,v Pakistan,Pakistan,Karachi,26-Dec-22,"right_hand,left_hand",812,away,Pakistan,657,spin
+Test # 2485,26.0,326968,michael bracewell,3,87,0,3.34,4,2,v Pakistan,Pakistan,Karachi,02-Jan-23,,699,away,Pakistan,657,spin
+Test # 2485,20.0,326968,michael bracewell,2,75,4,3.75,4,4,v Pakistan,Pakistan,Karachi,02-Jan-23,"right_hand,left_hand,right_hand,left_hand",824,away,Pakistan,657,spin
+Test # 2489,3.0,326968,michael bracewell,0,13,0,4.33,5,1,v England,New Zealand,Mount Maunganui,16-Feb-23,,583,home,New Zealand,523,pace
+Test # 2489,19.5,326968,michael bracewell,2,68,3,3.42,5,3,v England,New Zealand,Mount Maunganui,16-Feb-23,"right_hand,left_hand,left_hand",691,home,New Zealand,523,pace
+Test # 2491,11.0,326968,michael bracewell,0,54,2,4.9,5,1,v England,New Zealand,Wellington,24-Feb-23,"left_hand,right_hand",767,home,New Zealand,533,pace
+Test # 2491,17.0,326968,michael bracewell,2,73,0,4.29,3,4,v England,New Zealand,Wellington,24-Feb-23,,413,home,New Zealand,533,pace
+Test # 2495,3.0,326968,michael bracewell,0,17,1,5.66,6,1,v Sri Lanka,New Zealand,Christchurch,09-Mar-23,left_hand,669,home,New Zealand,548,pace
+Test # 2495,8.0,326968,michael bracewell,1,27,0,3.37,6,3,v Sri Lanka,New Zealand,Christchurch,09-Mar-23,,826,home,New Zealand,548,pace
+Test # 2501,12.0,326968,michael bracewell,1,50,3,4.16,4,2,v Sri Lanka,New Zealand,Wellington,17-Mar-23,"right_hand,left_hand,right_hand",539,home,New Zealand,533,pace
+Test # 2501,42.0,326968,michael bracewell,14,100,2,2.38,3,3,v Sri Lanka,New Zealand,Wellington,17-Mar-23,"left_hand,right_hand",853,home,New Zealand,533,pace
+Test # 2599,2.0,326968,michael bracewell,0,12,0,6.0,5,1,v Zimbabwe,Zimbabwe,Bulawayo,30-Jul-25,,624,away,Zimbabwe,456,spin
+Test # 2599,15.0,326968,michael bracewell,2,42,0,2.8,3,3,v Zimbabwe,Zimbabwe,Bulawayo,30-Jul-25,,775,away,Zimbabwe,456,spin

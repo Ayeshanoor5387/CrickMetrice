@@ -1,0 +1,105 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2207,391832,roston chase,23,70,45,1,0,1,17.39130435,51.11,7,caught,2,West Indies,v India,North Sound,21-Jul-16,,,,home,490.0,spin
+Test # 2207,391832,roston chase,8,25,28,1,0,1,50,28.57,6,caught,3,West Indies,v India,North Sound,21-Jul-16,,,,home,490.0,spin
+Test # 2211,391832,roston chase,10,49,33,1,0,1,40,30.3,6,caught,1,West Indies,v India,Kingston,30-Jul-16,,,,home,382.0,spin
+Test # 2211,391832,roston chase,137*,352,269,15,1,16,48.17518248,50.92,6,not out,3,West Indies,v India,Kingston,30-Jul-16,,,,home,382.0,spin
+Test # 2215,391832,roston chase,2,15,12,0,0,0,0,16.66,6,caught,2,West Indies,v India,Gros Islet,9-Aug-16,,,,home,339.0,spin
+Test # 2215,391832,roston chase,10,52,43,0,0,0,0,23.25,5,bowled,4,West Indies,v India,Gros Islet,9-Aug-16,,,,home,339.0,spin
+Test # 2218,391832,roston chase,DNB,-,-,-,-,0,-,-,-,-,1,West Indies,v India,Port of Spain,18-Aug-16,,,,home,478.0,spin
+Test # 2224,391832,roston chase,6,11,7,1,0,1,66.66666667,85.71,6,caught,2,UAE,v Pakistan,Dubai (DICS),13-Oct-16,,,,away,,
+Test # 2224,391832,roston chase,35,127,83,3,0,3,34.28571429,42.16,6,bowled,4,UAE,v Pakistan,Dubai (DICS),13-Oct-16,,,,away,,
+Test # 2226,391832,roston chase,22,120,80,3,0,3,54.54545455,27.5,7,caught,2,UAE,v Pakistan,Abu Dhabi,21-Oct-16,,,,away,,
+Test # 2226,391832,roston chase,20,105,86,2,0,2,40,23.25,6,caught,4,UAE,v Pakistan,Abu Dhabi,21-Oct-16,,,,away,,
+Test # 2229,391832,roston chase,50,103,89,6,1,7,60,56.17,6,caught,2,UAE,v Pakistan,Sharjah,30-Oct-16,,,,away,,
+Test # 2229,391832,roston chase,2,7,6,0,0,0,0,33.33,6,caught,4,UAE,v Pakistan,Sharjah,30-Oct-16,,,,away,,
+Test # 2259,391832,roston chase,63,201,151,7,1,8,53.96825397,41.72,6,caught,1,West Indies,v Pakistan,Kingston,21-Apr-17,,,,home,382.0,spin
+Test # 2259,391832,roston chase,16*,79,50,2,0,2,50,32,7,not out,3,West Indies,v Pakistan,Kingston,21-Apr-17,,,,home,382.0,spin
+Test # 2260,391832,roston chase,131,317,210,17,0,17,51.90839695,62.38,5,caught,1,West Indies,v Pakistan,Bridgetown,30-Apr-17,,,,home,514.0,spin
+Test # 2260,391832,roston chase,23,113,83,2,0,2,34.7826087,27.71,5,caught,3,West Indies,v Pakistan,Bridgetown,30-Apr-17,,,,home,514.0,spin
+Test # 2261,391832,roston chase,69,228,155,5,0,5,28.98550725,44.51,5,bowled,2,West Indies,v Pakistan,Roseau,10-May-17,,,,home,345.0,spin
+Test # 2261,391832,roston chase,101*,366,239,12,1,13,53.46534653,42.25,5,not out,4,West Indies,v Pakistan,Roseau,10-May-17,,,,home,345.0,spin
+Test # 2270,391832,roston chase,0,10,11,0,0,0,-,0,5,bowled,2,England,v England,Birmingham,17-Aug-17,,,,away,586.0,pace
+Test # 2270,391832,roston chase,24,61,47,4,0,4,66.66666667,51.06,5,lbw,3,England,v England,Birmingham,17-Aug-17,,,,away,586.0,pace
+Test # 2271,391832,roston chase,5,24,20,1,0,1,80,25,6,caught,2,England,v England,Leeds,25-Aug-17,,,,away,646.0,pace
+Test # 2271,391832,roston chase,30,70,58,3,0,3,40,51.72,5,caught,4,England,v England,Leeds,25-Aug-17,,,,away,646.0,pace
+Test # 2274,391832,roston chase,18,50,36,4,0,4,88.88888889,50,5,bowled,1,England,v England,Lord's,7-Sep-17,,,,away,495.0,pace
+Test # 2274,391832,roston chase,3,43,20,0,0,0,0,15,5,caught,3,England,v England,Lord's,7-Sep-17,,,,away,495.0,pace
+Test # 2279,391832,roston chase,31,77,64,3,0,3,38.70967742,48.43,5,caught,1,Zimbabwe,v Zimbabwe,Bulawayo,21-Oct-17,,,,away,456.0,spin
+Test # 2279,391832,roston chase,95,209,139,8,1,9,40,68.34,5,bowled,3,Zimbabwe,v Zimbabwe,Bulawayo,21-Oct-17,,,,away,456.0,spin
+Test # 2280,391832,roston chase,32,61,45,3,1,4,56.25,71.11,6,lbw,2,Zimbabwe,v Zimbabwe,Bulawayo,29-Oct-17,,,,away,456.0,spin
+Test # 2284,391832,roston chase,5,27,16,1,0,1,80,31.25,5,caught,1,New Zealand,v New Zealand,Wellington,1-Dec-17,,,,away,533.0,pace
+Test # 2284,391832,roston chase,18,51,38,3,0,3,66.66666667,47.36,5,bowled,3,New Zealand,v New Zealand,Wellington,1-Dec-17,,,,away,533.0,pace
+Test # 2287,391832,roston chase,12,30,21,3,0,3,100,57.14,5,bowled,2,New Zealand,v New Zealand,Hamilton,9-Dec-17,,,,away,523.0,pace
+Test # 2287,391832,roston chase,64,172,98,8,0,8,50,65.3,5,caught,4,New Zealand,v New Zealand,Hamilton,9-Dec-17,,,,away,523.0,pace
+Test # 2306,391832,roston chase,38,112,83,5,0,5,52.63157895,45.78,5,caught,1,West Indies,v Sri Lanka,Port of Spain,6-Jun-18,,,,home,478.0,spin
+Test # 2306,391832,roston chase,12,61,41,1,0,1,33.33333333,29.26,5,bowled,3,West Indies,v Sri Lanka,Port of Spain,6-Jun-18,,,,home,478.0,spin
+Test # 2308,391832,roston chase,41,-,68,5,0,5,48.7804878,60.29,5,caught,2,West Indies,v Sri Lanka,Gros Islet,14-Jun-18,,,,home,339.0,spin
+Test # 2308,391832,roston chase,13,-,37,1,0,1,30.76923077,35.13,5,bowled,4,West Indies,v Sri Lanka,Gros Islet,14-Jun-18,,,,home,339.0,spin
+Test # 2309,391832,roston chase,14,-,30,2,0,2,57.14285714,46.66,5,bowled,1,West Indies,v Sri Lanka,Bridgetown,23-Jun-18,,,,home,514.0,spin
+Test # 2309,391832,roston chase,5,-,13,0,0,0,0,38.46,5,caught,3,West Indies,v Sri Lanka,Bridgetown,23-Jun-18,,,,home,514.0,spin
+Test # 2310,391832,roston chase,2,-,10,0,0,0,0,20,6,lbw,2,West Indies,v Bangladesh,North Sound,4-Jul-18,,,,home,490.0,spin
+Test # 2312,391832,roston chase,20,-,46,2,0,2,40,43.47,6,lbw,1,West Indies,v Bangladesh,Kingston,12-Jul-18,,,,home,382.0,spin
+Test # 2312,391832,roston chase,32,-,60,2,1,3,43.75,53.33,7,bowled,3,West Indies,v Bangladesh,Kingston,12-Jul-18,,,,home,382.0,spin
+Test # 2319,391832,roston chase,53,123,79,8,0,8,60.37735849,67.08,6,bowled,2,India,v India,Rajkot,4-Oct-18,,,,away,658.0,spin
+Test # 2319,391832,roston chase,20,26,24,3,0,3,60,83.33,6,caught,3,India,v India,Rajkot,4-Oct-18,,,,away,658.0,spin
+Test # 2321,391832,roston chase,106,254,189,8,1,9,35.8490566,56.08,6,bowled,1,India,v India,Hyderabad,12-Oct-18,,,,away,652.0,spin
+Test # 2321,391832,roston chase,6,46,22,0,0,0,0,27.27,6,bowled,3,India,v India,Hyderabad,12-Oct-18,,,,away,652.0,spin
+Test # 2328,391832,roston chase,31,60,43,4,0,4,51.61290323,72.09,5,caught,2,Bangladesh,v Bangladesh,Chattogram,22-Nov-18,,,,away,520.0,spin
+Test # 2328,391832,roston chase,0,3,4,0,0,0,-,0,5,lbw,4,Bangladesh,v Bangladesh,Chattogram,22-Nov-18,,,,away,520.0,spin
+Test # 2331,391832,roston chase,0,-,1,0,0,0,-,0,5,bowled,2,Bangladesh,v Bangladesh,Mirpur,30-Nov-18,,,,away,480.0,spin
+Test # 2331,391832,roston chase,3,-,9,0,0,0,0,33.33,5,caught,3,Bangladesh,v Bangladesh,Mirpur,30-Nov-18,,,,away,480.0,spin
+Test # 2342,391832,roston chase,54,144,118,5,1,6,48.14814815,45.76,5,caught,1,West Indies,v England,Bridgetown,23-Jan-19,,,,home,514.0,spin
+Test # 2342,391832,roston chase,0,3,2,0,0,0,-,0,5,caught,3,West Indies,v England,Bridgetown,23-Jan-19,,,,home,514.0,spin
+Test # 2344,391832,roston chase,4,4,3,1,0,1,100,133.33,5,bowled,2,West Indies,v England,North Sound,31-Jan-19,,,,home,490.0,spin
+Test # 2344,391832,roston chase,DNB,-,-,-,-,0,-,-,-,-,4,West Indies,v England,North Sound,31-Jan-19,,,,home,490.0,spin
+Test # 2346,391832,roston chase,0,3,1,0,0,0,-,0,5,caught,2,West Indies,v England,Gros Islet,9-Feb-19,,,,home,339.0,spin
+Test # 2346,391832,roston chase,102*,267,191,12,1,13,52.94117647,53.4,5,not out,4,West Indies,v England,Gros Islet,9-Feb-19,,,,home,339.0,spin
+Test # 2358,391832,roston chase,48,-,74,5,1,6,54.16666667,64.86,5,caught,2,West Indies,v India,North Sound,22-Aug-19,,,,home,490.0,spin
+Test # 2358,391832,roston chase,12,-,29,1,0,1,33.33333333,41.37,6,bowled,4,West Indies,v India,North Sound,22-Aug-19,,,,home,490.0,spin
+Test # 2359,391832,roston chase,0,4,1,0,0,0,-,0,5,lbw,2,West Indies,v India,Kingston,30-Aug-19,,,,home,382.0,spin
+Test # 2359,391832,roston chase,12,56,36,2,0,2,66.66666667,33.33,5,lbw,4,West Indies,v India,Kingston,30-Aug-19,,,,home,382.0,spin
+Test # 2370,391832,roston chase,2,13,7,0,0,0,0,28.57,6,caught,2,India,v Afghanistan,Lucknow,27-Nov-19,,,,away,,
+Test # 2370,391832,roston chase,DNB,-,-,-,-,0,-,-,-,-,4,India,v Afghanistan,Lucknow,27-Nov-19,,,,away,,
+Test # 2388,391832,roston chase,47,194,142,6,0,6,51.06382979,33.09,5,lbw,2,England,v England,Southampton,8-Jul-20,anderson,right_arm_medium_fast,522.0,away,559.0,pace
+Test # 2388,391832,roston chase,37,125,88,1,0,1,10.81081081,42.04,5,caught,4,England,v England,Southampton,8-Jul-20,archer,right_arm_fast,513.0,away,559.0,pace
+Test # 2389,391832,roston chase,51,137,85,7,0,7,54.90196078,60,6,lbw,2,England,v England,Manchester,16-Jul-20,woakes,right_arm_fast,756.0,away,531.0,pace
+Test # 2389,391832,roston chase,6,30,19,1,0,1,66.66666667,31.57,5,lbw,4,England,v England,Manchester,16-Jul-20,broad,right_arm_fast,327.0,away,531.0,pace
+Test # 2390,391832,roston chase,9,53,36,0,0,0,0,25,5,lbw,2,England,v England,Manchester,24-Jul-20,broad,right_arm_fast,566.0,away,531.0,pace
+Test # 2390,391832,roston chase,7,33,20,0,0,0,0,35,6,run out,4,England,v England,Manchester,24-Jul-20,bess,right_arm_fast,355.0,away,531.0,pace
+Test # 2394,391832,roston chase,11,50,29,2,0,2,72.72727273,37.93,5,lbw,2,New Zealand,v New Zealand,Hamilton,3-Dec-20,wagner,left_arm_medium_fast,657.0,away,523.0,pace
+Test # 2394,391832,roston chase,6,35,19,1,0,1,66.66666667,31.57,5,lbw,3,New Zealand,v New Zealand,Hamilton,3-Dec-20,jamieson,right_arm_medium_fast,247.0,away,523.0,pace
+Test # 2395,391832,roston chase,0,2,1,0,0,0,-,0,5,bowled,2,New Zealand,v New Zealand,Wellington,11-Dec-20,jamieson,right_arm_medium_fast,591.0,away,533.0,pace
+Test # 2395,391832,roston chase,0,13,7,0,0,0,-,0,5,caught,3,New Zealand,v New Zealand,Wellington,11-Dec-20,jamieson,right_arm_medium_fast,317.0,away,533.0,pace
+Test # 2424,391832,roston chase,8,75,54,1,0,1,50,14.81,4,caught,1,West Indies,v South Africa,Gros Islet,10-Jun-21,ngidi,right_arm_medium_fast,419.0,home,339.0,spin
+Test # 2424,391832,roston chase,62,202,156,7,1,8,54.83870968,39.74,4,bowled,3,West Indies,v South Africa,Gros Islet,10-Jun-21,maharaj,left_arm_orthodox,162.0,home,339.0,spin
+Test # 2426,391832,roston chase,4,17,10,1,0,1,100,40,4,caught,2,West Indies,v South Africa,Gros Islet,18-Jun-21,nortje,right_arm_fast,447.0,home,339.0,spin
+Test # 2426,391832,roston chase,absent,-,-,-,-,0,-,-,-,-,4,West Indies,v South Africa,Gros Islet,18-Jun-21,,,165.0,home,339.0,spin
+Test # 2430,391832,roston chase,21,86,51,3,0,3,57.14285714,41.17,4,caught,2,West Indies,v Pakistan,Kingston,12-Aug-21,hasan ali,right_arm_medium_fast,470.0,home,382.0,spin
+Test # 2430,391832,roston chase,22,104,56,3,0,3,54.54545455,39.28,4,caught,4,West Indies,v Pakistan,Kingston,12-Aug-21,faheem ashraf,right_arm_medium_fast,371.0,home,382.0,spin
+Test # 2431,391832,roston chase,10,41,24,1,1,2,100,41.66,4,bowled,2,West Indies,v Pakistan,Kingston,20-Aug-21,faheem ashraf,right_arm_medium_fast,452.0,home,382.0,spin
+Test # 2431,391832,roston chase,0,24,15,0,0,0,-,0,5,caught,4,West Indies,v Pakistan,Kingston,20-Aug-21,hasan ali,right_arm_medium_fast,219.0,home,382.0,spin
+Test # 2434,391832,roston chase,2,31,24,0,0,0,0,8.33,5,caught,2,Sri Lanka,v Sri Lanka,Galle,21-Nov-21,mendis r,right_arm_fast,616.0,away,518.0,spin
+Test # 2434,391832,roston chase,1,5,7,0,0,0,0,14.28,5,bowled,4,Sri Lanka,v Sri Lanka,Galle,21-Nov-21,embuldeniya,left_arm_orthodox,160.0,away,518.0,spin
+Test # 2437,391832,roston chase,10,42,33,2,0,2,80,30.3,5,caught,2,Sri Lanka,v Sri Lanka,Galle,29-Nov-21,mendis r,right_arm_fast,457.0,away,518.0,spin
+Test # 2437,391832,roston chase,0,3,1,0,0,0,-,0,5,caught,4,Sri Lanka,v Sri Lanka,Galle,29-Nov-21,mendis r,right_arm_medium_fast,477.0,away,518.0,spin
+Test # 2477,391832,roston chase,13,59,42,1,0,1,30.76923077,30.95,9,lbw,2,Austrailia,v Australia,Perth,30-Nov-22,cummins,right_arm_fast,881.0,away,698.0,pace
+Test # 2477,391832,roston chase,55,131,85,3,1,4,32.72727273,64.7,8,caught,4,Austrailia,v Australia,Perth,30-Nov-22,lyon,right_arm_off,515.0,away,698.0,pace
+Test # 2479,391832,roston chase,34,73,56,4,1,5,64.70588235,60.71,9,caught,2,Austrailia,v Australia,Adelaide,8-Dec-22,starc,left_arm_fast,686.0,away,491.0,pace
+Test # 2479,391832,roston chase,13,43,29,2,0,2,61.53846154,44.82,8,caught,4,Austrailia,v Australia,Adelaide,8-Dec-22,lyon,right_arm_off,496.0,away,491.0,pace
+Test # 2489,391832,roston chase,7,15,8,1,0,1,57.14285714,87.5,6,caught,1,Zimbabwe,v Zimbabwe,Bulawayo,4-Feb-23,mavuta,right_arm_leg,826.0,away,456.0,spin
+Test # 2489,391832,roston chase,14,25,14,1,0,1,28.57142857,100,5,caught,3,Zimbabwe,v Zimbabwe,Bulawayo,4-Feb-23,evans,right_arm_fast,337.0,away,456.0,spin
+Test # 2491,391832,roston chase,70,180,132,4,1,5,31.42857143,53.03,6,bowled,2,Zimbabwe,v Zimbabwe,Bulawayo,12-Feb-23,nyauchi,right_arm_medium_fast,407.0,away,456.0,spin
+Test # 2495,391832,roston chase,22,78,56,2,0,2,36.36363636,39.28,5,caught,2,South Africa,v South Africa,Centurion,28-Feb-23,rabada,right_arm _fast,554.0,away,506.0,pace
+Test # 2495,391832,roston chase,0,2,1,0,0,0,-,0,5,bowled,4,South Africa,v South Africa,Centurion,28-Feb-23,jansen,left_arm_fast,275.0,away,506.0,pace
+Test # 2497,391832,roston chase,28,75,53,3,1,4,64.28571429,52.83,5,bowled,2,South Africa,v South Africa,Johannesburg,8-Mar-23,mulder,right_arm_medium_fast,571.0,away,473.0,pace
+Test # 2497,391832,roston chase,0,9,6,0,0,0,-,0,5,bowled,4,South Africa,v South Africa,Johannesburg,8-Mar-23,maharaj,left_arm_orthodox,427.0,away,473.0,pace
+Test # 2589,391832,roston chase,44,195,108,1,1,2,22.72727273,40.74,6,lbw,2,West Indies,v Australia,Bridgetown,25-Jun-25,cummins,right_arm_fast,370.0,home,514.0,spin
+Test # 2589,391832,roston chase,2,14,10,0,0,0,0,20,5,caught,4,West Indies,v Australia,Bridgetown,25-Jun-25,hazlewood,right_arm_medium_fast,451.0,home,514.0,spin
+Test # 2592,391832,roston chase,16,97,39,1,1,2,62.5,41.02,5,lbw,2,West Indies,v Australia,St George's,3-Jul-25,hazlewood,right_arm_medium_fast,539.0,home,380.0,spin
+Test # 2592,391832,roston chase,34,113,41,1,2,3,47.05882353,82.92,5,lbw,4,West Indies,v Australia,St George's,3-Jul-25,starc,left_arm_fast,386.0,home,380.0,spin
+Test # 2595,391832,roston chase,18,119,71,1,0,1,22.22222222,25.35,3,caught,2,West Indies,v Australia,Kingston,12-Jul-25,cummins,right_arm_fast,539.0,home,382.0,spin
+Test # 2595,391832,roston chase,0,27,11,0,0,0,-,0,5,caught,4,West Indies,v Australia,Kingston,12-Jul-25,hazlewood,right_arm_medium_fast,386.0,home,382.0,spin
+Test # 2600,391832,roston chase,24,76,43,4,0,4,66.66666667,55.81,5,caught,1,India,v India,Ahmedabad,2-Oct-25,mohammed siraj,right_arm_fast,610.0,away,308.0,spin
+Test # 2600,391832,roston chase,1,5,4,0,0,0,0,25,5,bowled,3,India,v India,Ahmedabad,2-Oct-25,kuldeep yadav,left_arm_unorthodox,146.0,away,308.0,spin
+Test # 2601,391832,roston chase,0,4,7,0,0,0,-,0,5,caught,2,India,v India,Delhi,10-Oct-25,jadeja,left_arm_orthodox,766.0,away,640.0,spin
+Test # 2601,391832,roston chase,40,120,72,4,1,5,55,55.55,5,caught,3,India,v India,Delhi,10-Oct-25,kuldeep yadav,left_arm_unorthodox,514.0,away,640.0,spin

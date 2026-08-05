@@ -1,0 +1,296 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2066,303669,joe root,73,289,229,4,0,4,21.91780821917808,31.87,6,caught,1,India,v India,Nagpur,13-Dec-12,,,,away,,
+Test # 2066,303669,joe root,20*,64,56,1,1,2,50.0,35.71,6,not out,3,India,v India,Nagpur,13-Dec-12,,,,away,,
+Test # 2077,303669,joe root,4,17,11,1,0,1,100.0,36.36,6,caught,1,New Zealand,v New Zealand,Dunedin,6-Mar-13,,,,away,,
+Test # 2077,303669,joe root,0,4,2,0,0,0,-,0,7,run out,3,New Zealand,v New Zealand,Dunedin,6-Mar-13,,,,away,,
+Test # 2080,303669,joe root,10,24,20,1,0,1,40.0,50,6,caught,1,New Zealand,v New Zealand,Wellington,14-Mar-13,,,,away,533.0,pace
+Test # 2084,303669,joe root,45,254,176,4,0,4,35.55555555555556,25.56,5,bowled,2,New Zealand,v New Zealand,Auckland,22-Mar-13,,,,away,,
+Test # 2084,303669,joe root,29,107,79,2,0,2,27.586206896551722,36.7,6,lbw,4,New Zealand,v New Zealand,Auckland,22-Mar-13,,,,away,,
+Test # 2088,303669,joe root,40,180,114,4,0,4,40.0,35.08,5,caught,1,England,v New Zealand,Lord's,16-May-13,,,,home,495.0,pace
+Test # 2088,303669,joe root,71,178,120,8,0,8,45.07042253521127,59.16,4,bowled,3,England,v New Zealand,Lord's,16-May-13,,,,home,495.0,pace
+Test # 2089,303669,joe root,104,236,167,9,0,9,34.61538461538461,62.27,5,caught,1,England,v New Zealand,Leeds,24-May-13,,,,home,646.0,pace
+Test # 2089,303669,joe root,28,32,22,4,0,4,57.14285714285714,127.27,5,caught,3,England,v New Zealand,Leeds,24-May-13,,,,home,646.0,pace
+Test # 2090,303669,joe root,30,99,64,6,0,6,80.0,46.87,2,bowled,1,England,v Australia,Nottingham,10-Jul-13,,,,home,568.0,pace
+Test # 2090,303669,joe root,5,34,31,1,0,1,80.0,16.12,2,caught,3,England,v Australia,Nottingham,10-Jul-13,,,,home,568.0,pace
+Test # 2091,303669,joe root,6,28,14,1,0,1,66.66666666666666,42.85,2,lbw,1,England,v Australia,Lord's,18-Jul-13,,,,home,495.0,pace
+Test # 2091,303669,joe root,180,466,338,18,2,20,46.666666666666664,53.25,2,caught,3,England,v Australia,Lord's,18-Jul-13,,,,home,495.0,pace
+Test # 2092,303669,joe root,8,97,57,1,0,1,50.0,14.03,2,caught,2,England,v Australia,Manchester,1-Aug-13,,,,home,531.0,pace
+Test # 2092,303669,joe root,13*,95,57,1,0,1,30.76923076923077,22.8,2,not out,4,England,v Australia,Manchester,1-Aug-13,,,,home,531.0,pace
+Test # 2093,303669,joe root,16,78,52,1,0,1,25.0,30.76,2,caught,1,England,v Australia,Chester-le-Street,9-Aug-13,,,,home,,
+Test # 2093,303669,joe root,2,35,19,0,0,0,0.0,10.52,2,bowled,3,England,v Australia,Chester-le-Street,9-Aug-13,,,,home,,
+Test # 2094,303669,joe root,68,234,184,11,0,11,64.70588235294117,36.95,2,caught,2,England,v Australia,The Oval,21-Aug-13,,,,home,523.0,pace
+Test # 2094,303669,joe root,11,20,17,2,0,2,72.72727272727273,64.7,2,caught,4,England,v Australia,The Oval,21-Aug-13,,,,home,523.0,pace
+Test # 2103,303669,joe root,2,14,7,0,0,0,0.0,28.57,6,caught,2,Australia,v Australia,Brisbane,21-Nov-13,,,,away,472.0,pace
+Test # 2103,303669,joe root,26*,121,86,4,0,4,61.53846153846154,30.23,6,not out,4,Australia,v Australia,Brisbane,21-Nov-13,,,,away,472.0,pace
+Test # 2105,303669,joe root,15,114,80,1,0,1,26.666666666666668,18.75,3,caught,2,Australia,v Australia,Adelaide,5-Dec-13,,,,away,491.0,pace
+Test # 2105,303669,joe root,87,269,194,9,0,9,41.37931034482759,44.84,3,caught,4,Australia,v Australia,Adelaide,5-Dec-13,,,,away,491.0,pace
+Test # 2107,303669,joe root,4,23,16,1,0,1,100.0,25,3,caught,2,Australia,v Australia,W.A.C.A,13-Dec-13,,,,away,,
+Test # 2107,303669,joe root,19,125,88,1,0,1,21.052631578947366,21.59,3,caught,4,Australia,v Australia,W.A.C.A,13-Dec-13,,,,away,,
+Test # 2110,303669,joe root,24,116,82,2,0,2,33.33333333333333,29.26,3,caught,1,Australia,v Australia,Melbourne,26-Dec-13,,,,away,260.0,pace
+Test # 2110,303669,joe root,15,37,24,1,0,1,26.666666666666668,62.5,3,run out,3,Australia,v Australia,Melbourne,26-Dec-13,,,,away,260.0,pace
+Test # 2124,303669,joe root,200*,500,298,16,0,16,32.0,67.11,5,not out,1,England,v Sri Lanka,Lord's,12-Jun-14,,,,home,495.0,pace
+Test # 2124,303669,joe root,15,32,18,2,0,2,53.333333333333336,83.33,5,lbw,3,England,v Sri Lanka,Lord's,12-Jun-14,,,,home,495.0,pace
+Test # 2126,303669,joe root,13,48,32,2,0,2,61.53846153846154,40.62,5,caught,2,England,v Sri Lanka,Leeds,20-Jun-14,,,,home,646.0,pace
+Test # 2126,303669,joe root,31,161,108,4,0,4,51.61290322580645,28.7,5,caught,4,England,v Sri Lanka,Leeds,20-Jun-14,,,,home,646.0,pace
+Test # 2128,303669,joe root,154*,400,295,15,0,15,38.961038961038966,52.2,5,not out,2,England,v India,Nottingham,9-Jul-14,,,,home,568.0,pace
+Test # 2130,303669,joe root,13,66,50,0,0,0,0.0,26,5,lbw,2,England,v India,Lord's,17-Jul-14,,,,home,495.0,pace
+Test # 2130,303669,joe root,66,222,146,7,0,7,42.42424242424242,45.2,5,caught,4,England,v India,Lord's,17-Jul-14,,,,home,495.0,pace
+Test # 2132,303669,joe root,3,46,25,0,0,0,0.0,12,5,caught,1,England,v India,Southampton,27-Jul-14,,,,home,559.0,pace
+Test # 2132,303669,joe root,56,66,41,9,0,9,64.28571428571429,136.58,5,bowled,3,England,v India,Southampton,27-Jul-14,,,,home,559.0,pace
+Test # 2134,303669,joe root,77,219,161,7,0,7,36.36363636363637,47.82,6,caught,2,England,v India,Manchester,7-Aug-14,,,,home,531.0,pace
+Test # 2137,303669,joe root,149*,268,165,18,1,19,52.348993288590606,90.3,5,not out,2,England,v India,The Oval,15-Aug-14,,,,home,523.0,pace
+Test # 2157,303669,joe root,83,186,133,11,0,11,53.01204819277109,62.4,5,bowled,1,West Indies,v West Indies,North Sound,13-Apr-15,,,,away,490.0,spin
+Test # 2157,303669,joe root,59,134,79,5,1,6,44.06779661016949,74.68,5,bowled,3,West Indies,v West Indies,North Sound,13-Apr-15,,,,away,490.0,spin
+Test # 2158,303669,joe root,182*,333,229,17,4,21,50.54945054945055,79.47,5,not out,2,West Indies,v West Indies,St George's,21-Apr-15,,,,away,380.0,spin
+Test # 2158,303669,joe root,DNB,-,-,-,-,0,-,-,-,-,4,West Indies,v West Indies,St George's,21-Apr-15,,,,away,380.0,spin
+Test # 2160,303669,joe root,33,58,35,5,0,5,60.60606060606061,94.28,5,caught,1,West Indies,v West Indies,Bridgetown,1-May-15,,,,away,514.0,spin
+Test # 2160,303669,joe root,1,34,13,0,0,0,0.0,7.69,5,caught,3,West Indies,v West Indies,Bridgetown,1-May-15,,,,away,514.0,spin
+Test # 2162,303669,joe root,98,218,161,11,0,11,44.89795918367347,60.86,5,caught,1,England,v New Zealand,Lord's,21-May-15,,,,home,495.0,pace
+Test # 2162,303669,joe root,84,190,139,12,0,12,57.14285714285714,60.43,5,caught,3,England,v New Zealand,Lord's,21-May-15,,,,home,495.0,pace
+Test # 2163,303669,joe root,1,6,5,0,0,0,0.0,20,5,caught,2,England,v New Zealand,Leeds,29-May-15,,,,home,646.0,pace
+Test # 2163,303669,joe root,0,2,2,0,0,0,-,0,5,caught,4,England,v New Zealand,Leeds,29-May-15,,,,home,646.0,pace
+Test # 2170,303669,joe root,134,247,166,17,0,17,50.74626865671642,80.72,5,caught,1,England,v Australia,Cardiff,8-Jul-15,,,,home,,
+Test # 2170,303669,joe root,60,133,89,9,0,9,60.0,67.41,5,bowled,3,England,v Australia,Cardiff,8-Jul-15,,,,home,,
+Test # 2171,303669,joe root,1,6,4,0,0,0,0.0,25,5,caught,2,England,v Australia,Lord's,16-Jul-15,,,,home,495.0,pace
+Test # 2171,303669,joe root,17,84,44,2,0,2,47.05882352941176,38.63,5,bowled,4,England,v Australia,Lord's,16-Jul-15,,,,home,495.0,pace
+Test # 2173,303669,joe root,63,113,75,9,1,10,66.66666666666666,84,4,caught,2,England,v Australia,Birmingham,29-Jul-15,,,,home,586.0,pace
+Test # 2173,303669,joe root,38*,89,63,6,1,7,78.94736842105263,60.31,4,not out,4,England,v Australia,Birmingham,29-Jul-15,,,,home,586.0,pace
+Test # 2175,303669,joe root,130,246,176,19,1,20,63.07692307692307,73.86,4,caught,2,England,v Australia,Nottingham,6-Aug-15,,,,home,568.0,pace
+Test # 2178,303669,joe root,6,59,39,1,0,1,66.66666666666666,15.38,4,caught,2,England,v Australia,The Oval,20-Aug-15,,,,home,523.0,pace
+Test # 2178,303669,joe root,11,52,30,1,0,1,36.36363636363637,36.66,4,caught,3,England,v Australia,The Oval,20-Aug-15,,,,home,523.0,pace
+Test # 2180,303669,joe root,85,199,143,7,0,7,32.94117647058823,59.44,5,caught,2,UAE,v Pakistan,Abu Dhabi,13-Oct-15,,,,away,,
+Test # 2180,303669,joe root,33*,47,29,1,0,1,12.121212121212121,113.79,3,not out,4,UAE,v Pakistan,Abu Dhabi,13-Oct-15,,,,away,,
+Test # 2183,303669,joe root,88,227,141,12,0,12,54.54545454545454,62.41,4,caught,2,UAE,v Pakistan,Dubai (DICS),22-Oct-15,,,,away,,
+Test # 2183,303669,joe root,71,218,171,6,0,6,33.80281690140845,41.52,4,caught,4,UAE,v Pakistan,Dubai (DICS),22-Oct-15,,,,away,,
+Test # 2184,303669,joe root,4,19,14,0,0,0,0.0,28.57,4,caught,2,UAE,v Pakistan,Sharjah,1-Nov-15,,,,away,,
+Test # 2184,303669,joe root,6,32,29,0,0,0,0.0,20.68,4,lbw,4,UAE,v Pakistan,Sharjah,1-Nov-15,,,,away,,
+Test # 2196,303669,joe root,24,55,37,2,1,3,58.333333333333336,64.86,4,lbw,1,South Africa,v South Africa,Durban,26-Dec-15,,,,away,450.0,pace
+Test # 2196,303669,joe root,73,192,128,5,1,6,35.61643835616438,57.03,4,caught,3,South Africa,v South Africa,Durban,26-Dec-15,,,,away,450.0,pace
+Test # 2197,303669,joe root,50,113,79,5,0,5,40.0,63.29,4,caught,1,South Africa,v South Africa,Cape Town,2-Jan-16,,,,away,565.0,pace
+Test # 2197,303669,joe root,29,50,29,5,0,5,68.96551724137932,100,4,bowled,3,South Africa,v South Africa,Cape Town,2-Jan-16,,,,away,565.0,pace
+Test # 2199,303669,joe root,110,214,139,17,0,17,61.81818181818181,79.13,4,caught,2,South Africa,v South Africa,Johannesburg,14-Jan-16,,,,away,473.0,pace
+Test # 2199,303669,joe root,4*,16,13,0,0,0,0.0,30.76,4,not out,4,South Africa,v South Africa,Johannesburg,14-Jan-16,,,,away,473.0,pace
+Test # 2200,303669,joe root,76,192,128,11,0,11,57.89473684210527,59.37,4,caught,2,South Africa,v South Africa,Centurion,22-Jan-16,,,,away,506.0,pace
+Test # 2200,303669,joe root,20,70,56,3,0,3,60.0,35.71,4,caught,4,South Africa,v South Africa,Centurion,22-Jan-16,,,,away,506.0,pace
+Test # 2203,303669,joe root,0,11,7,0,0,0,-,0,4,caught,1,England,v Sri Lanka,Leeds,19-May-16,,,,home,646.0,pace
+Test # 2204,303669,joe root,80,153,119,5,0,5,25.0,67.22,4,caught,1,England,v Sri Lanka,Chester-le-Street,27-May-16,,,,home,,
+Test # 2204,303669,joe root,DNB,-,-,-,-,0,-,-,-,-,4,England,v Sri Lanka,Chester-le-Street,27-May-16,,,,home,,
+Test # 2205,303669,joe root,3,8,9,0,0,0,0.0,33.33,4,lbw,1,England,v Sri Lanka,Lord's,9-Jun-16,,,,home,495.0,pace
+Test # 2205,303669,joe root,4,7,5,1,0,1,100.0,80,3,bowled,3,England,v Sri Lanka,Lord's,9-Jun-16,,,,home,495.0,pace
+Test # 2206,303669,joe root,48,119,73,7,0,7,58.333333333333336,65.75,3,caught,2,England,v Pakistan,Lord's,14-Jul-16,,,,home,495.0,pace
+Test # 2206,303669,joe root,9,50,30,2,0,2,88.88888888888889,30,3,caught,4,England,v Pakistan,Lord's,14-Jul-16,,,,home,495.0,pace
+Test # 2208,303669,joe root,254,614,406,27,0,27,42.51968503937008,62.56,3,caught,1,England,v Pakistan,Manchester,22-Jul-16,,,,home,531.0,pace
+Test # 2208,303669,joe root,71*,59,48,10,0,10,56.33802816901409,147.91,3,not out,3,England,v Pakistan,Manchester,22-Jul-16,,,,home,531.0,pace
+Test # 2212,303669,joe root,3,11,6,0,0,0,0.0,50,3,caught,1,England,v Pakistan,Birmingham,3-Aug-16,,,,home,586.0,pace
+Test # 2212,303669,joe root,62,165,123,8,0,8,51.61290322580645,50.4,3,caught,3,England,v Pakistan,Birmingham,3-Aug-16,,,,home,586.0,pace
+Test # 2216,303669,joe root,26,57,39,5,0,5,76.92307692307693,66.66,3,caught,1,England,v Pakistan,The Oval,11-Aug-16,,,,home,523.0,pace
+Test # 2216,303669,joe root,39,82,46,4,0,4,41.02564102564102,84.78,3,lbw,3,England,v Pakistan,The Oval,11-Aug-16,,,,home,523.0,pace
+Test # 2225,303669,joe root,40,97,49,5,0,5,50.0,81.63,3,caught,1,Bangladesh,v Bangladesh,Chattogram,20-Oct-16,,,,away,520.0,spin
+Test # 2225,303669,joe root,1,6,4,0,0,0,0.0,25,3,lbw,3,Bangladesh,v Bangladesh,Chattogram,20-Oct-16,,,,away,520.0,spin
+Test # 2227,303669,joe root,56,155,122,4,0,4,28.57142857142857,45.9,3,lbw,2,Bangladesh,v Bangladesh,Mirpur,28-Oct-16,,,,away,480.0,spin
+Test # 2227,303669,joe root,1,4,2,0,0,0,0.0,50,3,lbw,4,Bangladesh,v Bangladesh,Mirpur,28-Oct-16,,,,away,480.0,spin
+Test # 2232,303669,joe root,124,239,180,11,1,12,40.32258064516129,68.88,3,caught,1,India,v India,Rajkot,9-Nov-16,,,,away,658.0,spin
+Test # 2232,303669,joe root,4,10,5,0,0,0,0.0,80,3,caught,3,India,v India,Rajkot,9-Nov-16,,,,away,658.0,spin
+Test # 2235,303669,joe root,53,105,98,6,0,6,45.28301886792453,54.08,3,caught,2,India,v India,Visakhapatnam,17-Nov-16,,,,away,598.0,spin
+Test # 2235,303669,joe root,25,123,107,3,0,3,48.0,23.36,3,lbw,4,India,v India,Visakhapatnam,17-Nov-16,,,,away,598.0,spin
+Test # 2238,303669,joe root,15,21,13,3,0,3,80.0,115.38,3,lbw,1,India,v India,Mohali,26-Nov-16,,,,away,463.0,spin
+Test # 2238,303669,joe root,78,251,179,6,0,6,30.76923076923077,43.57,2,caught,3,India,v India,Mohali,26-Nov-16,,,,away,463.0,spin
+Test # 2239,303669,joe root,21,39,41,1,0,1,19.047619047619047,51.21,3,caught,1,India,v India,Wankhede,8-Dec-16,,,,away,487.0,spin
+Test # 2239,303669,joe root,77,127,112,11,0,11,57.14285714285714,68.75,3,lbw,3,India,v India,Wankhede,8-Dec-16,,,,away,487.0,spin
+Test # 2241,303669,joe root,88,187,144,10,0,10,45.45454545454545,61.11,3,caught,1,India,v India,Chennai,16-Dec-16,,,,away,540.0,spin
+Test # 2241,303669,joe root,6,47,22,0,0,0,0.0,27.27,3,lbw,3,India,v India,Chennai,16-Dec-16,,,,away,540.0,spin
+Test # 2262,303669,joe root,190,375,234,27,1,28,60.0,81.19,4,caught,1,England,v South Africa,Lord's,6-Jul-17,,,,home,495.0,pace
+Test # 2262,303669,joe root,5,20,13,1,0,1,80.0,38.46,4,bowled,3,England,v South Africa,Lord's,6-Jul-17,,,,home,495.0,pace
+Test # 2264,303669,joe root,78,117,76,12,0,12,61.53846153846154,102.63,4,caught,2,England,v South Africa,Nottingham,14-Jul-17,,,,home,568.0,pace
+Test # 2264,303669,joe root,8,34,20,0,0,0,0.0,40,4,bowled,4,England,v South Africa,Nottingham,14-Jul-17,,,,home,568.0,pace
+Test # 2266,303669,joe root,29,71,56,4,0,4,55.172413793103445,51.78,4,caught,1,England,v South Africa,The Oval,27-Jul-17,,,,home,523.0,pace
+Test # 2266,303669,joe root,50,131,94,6,0,6,48.0,53.19,4,caught,3,England,v South Africa,The Oval,27-Jul-17,,,,home,523.0,pace
+Test # 2268,303669,joe root,52,135,101,6,0,6,46.15384615384615,51.48,4,lbw,1,England,v South Africa,Manchester,4-Aug-17,,,,home,531.0,pace
+Test # 2268,303669,joe root,49,140,106,6,0,6,48.97959183673469,46.22,4,bowled,3,England,v South Africa,Manchester,4-Aug-17,,,,home,531.0,pace
+Test # 2270,303669,joe root,136,287,189,22,0,22,64.70588235294117,71.95,4,bowled,1,England,v West Indies,Birmingham,17-Aug-17,,,,home,586.0,pace
+Test # 2271,303669,joe root,59,156,98,9,0,9,61.016949152542374,60.2,4,caught,1,England,v West Indies,Leeds,25-Aug-17,,,,home,646.0,pace
+Test # 2271,303669,joe root,72,187,111,15,0,15,83.33333333333334,64.86,4,caught,3,England,v West Indies,Leeds,25-Aug-17,,,,home,646.0,pace
+Test # 2274,303669,joe root,1,13,2,0,0,0,0.0,50,4,caught,2,England,v West Indies,Lord's,7-Sep-17,,,,home,495.0,pace
+Test # 2274,303669,joe root,DNB,-,-,-,-,0,-,-,-,-,4,England,v West Indies,Lord's,7-Sep-17,,,,home,495.0,pace
+Test # 2282,303669,joe root,15,79,50,1,0,1,26.666666666666668,30,4,lbw,1,Australia,v Australia,Brisbane,23-Nov-17,,,,away,472.0,pace
+Test # 2282,303669,joe root,51,159,104,5,0,5,39.21568627450981,49.03,4,lbw,3,Australia,v Australia,Brisbane,23-Nov-17,,,,away,472.0,pace
+Test # 2285,303669,joe root,9,23,10,1,0,1,44.44444444444444,90,4,caught,2,Australia,v Australia,Adelaide,2-Dec-17,,,,away,491.0,pace
+Test # 2285,303669,joe root,67,185,123,9,0,9,53.73134328358209,54.47,4,caught,4,Australia,v Australia,Adelaide,2-Dec-17,,,,away,491.0,pace
+Test # 2288,303669,joe root,20,36,23,4,0,4,80.0,86.95,4,caught,1,Australia,v Australia,W.A.C.A,14-Dec-17,,,,away,,
+Test # 2288,303669,joe root,14,34,20,3,0,3,85.71428571428571,70,4,caught,3,Australia,v Australia,W.A.C.A,14-Dec-17,,,,away,,
+Test # 2289,303669,joe root,61,193,133,7,0,7,45.90163934426229,45.86,4,caught,2,Australia,v Australia,Melbourne,26-Dec-17,,,,away,260.0,pace
+Test # 2291,303669,joe root,83,225,141,8,0,8,38.55421686746988,58.86,4,caught,1,Australia,v Australia,Sydney,4-Jan-18,,,,away,622.0,pace
+Test # 2291,303669,joe root,58*,236,167,1,0,1,6.896551724137931,34.73,4,retired notout,3,Australia,v Australia,Sydney,4-Jan-18,,,,away,622.0,pace
+Test # 2299,303669,joe root,0,9,6,0,0,0,-,0,3,bowled,1,New Zealand,v New Zealand,Auckland,22-Mar-18,,,,away,,
+Test # 2299,303669,joe root,51,191,131,5,0,5,39.21568627450981,38.93,3,caught,3,New Zealand,v New Zealand,Auckland,22-Mar-18,,,,away,,
+Test # 2301,303669,joe root,37,80,63,5,0,5,54.054054054054056,58.73,4,bowled,1,New Zealand,v New Zealand,Christchurch,30-Mar-18,,,,away,548.0,pace
+Test # 2301,303669,joe root,54,182,128,4,0,4,29.629629629629626,42.18,4,caught,3,New Zealand,v New Zealand,Christchurch,30-Mar-18,,,,away,548.0,pace
+Test # 2304,303669,joe root,4,46,24,0,0,0,0.0,16.66,3,caught,1,England,v Pakistan,Lord's,24-May-18,,,,home,495.0,pace
+Test # 2304,303669,joe root,68,187,120,8,0,8,47.05882352941176,56.66,3,lbw,3,England,v Pakistan,Lord's,24-May-18,,,,home,495.0,pace
+Test # 2305,303669,joe root,45,117,72,6,0,6,53.333333333333336,62.5,3,caught,2,England,v Pakistan,Leeds,1-Jun-18,,,,home,646.0,pace
+Test # 2314,303669,joe root,80,243,156,9,0,9,45.0,51.28,3,run out,1,England,v India,Birmingham,1-Aug-18,,,,home,586.0,pace
+Test # 2314,303669,joe root,14,48,35,1,0,1,28.57142857142857,40,3,caught,3,England,v India,Birmingham,1-Aug-18,,,,home,586.0,pace
+Test # 2315,303669,joe root,19,82,53,2,0,2,42.10526315789473,35.84,3,lbw,2,England,v India,Lord's,9-Aug-18,,,,home,495.0,pace
+Test # 2316,303669,joe root,16,68,29,2,0,2,50.0,55.17,3,caught,2,England,v India,Nottingham,18-Aug-18,,,,home,568.0,pace
+Test # 2316,303669,joe root,13,71,40,2,0,2,61.53846153846154,32.5,3,caught,4,England,v India,Nottingham,18-Aug-18,,,,home,568.0,pace
+Test # 2317,303669,joe root,4,26,14,0,0,0,0.0,28.57,3,lbw,1,England,v India,Southampton,30-Aug-18,,,,home,559.0,pace
+Test # 2317,303669,joe root,48,140,88,6,0,6,50.0,54.54,4,run out,3,England,v India,Southampton,30-Aug-18,,,,home,559.0,pace
+Test # 2318,303669,joe root,0,4,3,0,0,0,-,0,4,lbw,1,England,v India,The Oval,7-Sep-18,,,,home,523.0,pace
+Test # 2318,303669,joe root,125,264,190,12,1,13,43.2,65.78,4,caught,3,England,v India,The Oval,7-Sep-18,,,,home,523.0,pace
+Test # 2324,303669,joe root,35,-,46,5,0,5,57.14285714285714,76.08,4,bowled,1,Sri Lanka,v Sri Lanka,Galle,6-Nov-18,,,,away,518.0,spin
+Test # 2324,303669,joe root,3,-,19,0,0,0,0.0,15.78,4,caught,3,Sri Lanka,v Sri Lanka,Galle,6-Nov-18,,,,away,518.0,spin
+Test # 2326,303669,joe root,14,-,23,2,0,2,57.14285714285714,60.86,4,bowled,1,Sri Lanka,v Sri Lanka,Pallekele,14-Nov-18,,,,away,603.0,spin
+Test # 2326,303669,joe root,124,-,146,10,2,12,41.935483870967744,84.93,4,lbw,3,Sri Lanka,v Sri Lanka,Pallekele,14-Nov-18,,,,away,603.0,spin
+Test # 2329,303669,joe root,46,-,79,4,0,4,34.78260869565217,58.22,4,caught,1,Sri Lanka,v Sri Lanka,Colombo (SSC),23-Nov-18,,,,away,484.0,spin
+Test # 2329,303669,joe root,7,-,9,0,0,0,0.0,77.77,4,caught,3,Sri Lanka,v Sri Lanka,Colombo (SSC),23-Nov-18,,,,away,484.0,spin
+Test # 2342,303669,joe root,4,22,14,1,0,1,100.0,28.57,4,lbw,2,West Indies,v West Indies,Bridgetown,23-Jan-19,,,,away,514.0,spin
+Test # 2342,303669,joe root,22,64,39,3,0,3,54.54545454545454,56.41,4,caught,4,West Indies,v West Indies,Bridgetown,23-Jan-19,,,,away,514.0,spin
+Test # 2344,303669,joe root,7,31,17,1,0,1,57.14285714285714,41.17,4,caught,1,West Indies,v West Indies,North Sound,31-Jan-19,,,,away,490.0,spin
+Test # 2344,303669,joe root,7,22,13,1,0,1,57.14285714285714,53.84,4,caught,3,West Indies,v West Indies,North Sound,31-Jan-19,,,,away,490.0,spin
+Test # 2346,303669,joe root,15,78,54,2,0,2,53.333333333333336,27.77,4,caught,1,West Indies,v West Indies,Gros Islet,9-Feb-19,,,,away,339.0,spin
+Test # 2346,303669,joe root,122,317,225,10,0,10,32.78688524590164,54.22,4,caught,3,West Indies,v West Indies,Gros Islet,9-Feb-19,,,,away,339.0,spin
+Test # 2352,303669,joe root,2,15,7,0,0,0,0.0,28.57,4,lbw,1,England,v Ireland,Lord's,24-Jul-19,,,,home,495.0,pace
+Test # 2352,303669,joe root,31,93,64,3,0,3,38.70967741935484,48.43,5,caught,3,England,v Ireland,Lord's,24-Jul-19,,,,home,495.0,pace
+Test # 2353,303669,joe root,57,192,119,6,0,6,42.10526315789473,47.89,3,caught,2,England,v Australia,Birmingham,1-Aug-19,,,,home,586.0,pace
+Test # 2353,303669,joe root,28,97,57,3,0,3,42.857142857142854,49.12,3,caught,4,England,v Australia,Birmingham,1-Aug-19,,,,home,586.0,pace
+Test # 2355,303669,joe root,14,37,20,3,0,3,85.71428571428571,70,3,lbw,1,England,v Australia,Lord's,14-Aug-19,,,,home,495.0,pace
+Test # 2355,303669,joe root,0,2,1,0,0,0,-,0,3,caught,3,England,v Australia,Lord's,14-Aug-19,,,,home,495.0,pace
+Test # 2357,303669,joe root,0,8,2,0,0,0,-,0,3,caught,2,England,v Australia,Leeds,22-Aug-19,,,,home,646.0,pace
+Test # 2357,303669,joe root,77,322,205,7,0,7,36.36363636363637,37.56,3,caught,4,England,v Australia,Leeds,22-Aug-19,,,,home,646.0,pace
+Test # 2360,303669,joe root,71,255,168,10,0,10,56.33802816901409,42.26,4,lbw,2,England,v Australia,Manchester,4-Sep-19,,,,home,531.0,pace
+Test # 2360,303669,joe root,0,2,1,0,0,0,-,0,3,bowled,4,England,v Australia,Manchester,4-Sep-19,,,,home,531.0,pace
+Test # 2362,303669,joe root,57,218,141,3,0,3,21.052631578947366,40.42,3,bowled,1,England,v Australia,The Oval,12-Sep-19,,,,home,523.0,pace
+Test # 2362,303669,joe root,21,54,26,2,0,2,38.095238095238095,80.76,3,caught,3,England,v Australia,The Oval,12-Sep-19,,,,home,523.0,pace
+Test # 2367,303669,joe root,2,30,22,0,0,0,0.0,9.09,4,caught,1,New Zealand,v New Zealand,Mount Maunganui,21-Nov-19,,,,away,523.0,pace
+Test # 2367,303669,joe root,11,54,51,2,0,2,72.72727272727273,21.56,5,caught,3,New Zealand,v New Zealand,Mount Maunganui,21-Nov-19,,,,away,523.0,pace
+Test # 2371,303669,joe root,226,636,441,22,1,23,41.5929203539823,51.24,4,caught,2,New Zealand,v New Zealand,Hamilton,29-Nov-19,,,,away,523.0,pace
+Test # 2377,303669,joe root,29,84,49,5,0,5,68.96551724137932,59.18,4,caught,2,South Africa,v South Africa,Centurion,26-Dec-19,,,,away,506.0,pace
+Test # 2377,303669,joe root,48,166,101,8,0,8,66.66666666666666,47.52,4,caught,4,South Africa,v South Africa,Centurion,26-Dec-19,,,,away,506.0,pace
+Test # 2379,303669,joe root,35,62,49,5,0,5,57.14285714285714,71.42,4,caught,1,South Africa,v South Africa,Cape Town,3-Jan-20,anrich nortje,right_arm_fast,492.0,away,565.0,pace
+Test # 2379,303669,joe root,61,154,98,7,0,7,45.90163934426229,62.24,4,caught,3,South Africa,v South Africa,Cape Town,3-Jan-20,dwaine pretorius,right_arm_medium_fast,639.0,away,565.0,pace
+Test # 2380,303669,joe root,27,68,46,4,0,4,59.25925925925925,58.69,4,bowled,1,South Africa,v South Africa,Gqeberha,16-Jan-20,keshav maharaj,left_arm_orthodox,708.0,away,456.0,pace
+Test # 2382,303669,joe root,59,176,108,6,0,6,40.67796610169492,54.62,4,caught,1,South Africa,v South Africa,Johannesburg,24-Jan-20,anrich nortje,right_arm_fast,583.0,away,473.0,pace
+Test # 2382,303669,joe root,58,176,96,5,1,6,44.827586206896555,60.41,4,caught,3,South Africa,v South Africa,Johannesburg,24-Jan-20,reeza hendricks,left_arm_medium_fast,522.0,away,473.0,pace
+Test # 2389,303669,joe root,23,80,49,2,0,2,34.78260869565217,46.93,4,caught,1,England,v West Indies,Manchester,16-Jul-20,alzarri joseph,right_arm_fast,756.0,home,531.0,pace
+Test # 2389,303669,joe root,22,58,33,0,0,0,0.0,66.66,4,run out,3,England,v West Indies,Manchester,16-Jul-20,,,327.0,home,531.0,pace
+Test # 2390,303669,joe root,17,92,59,0,0,0,0.0,28.81,3,run out,1,England,v West Indies,Manchester,24-Jul-20,,,566.0,home,531.0,pace
+Test # 2390,303669,joe root,68*,77,56,8,1,9,55.88235294117647,121.42,3,not out,3,England,v West Indies,Manchester,24-Jul-20,,,355.0,home,531.0,pace
+Test # 2391,303669,joe root,14,93,58,2,0,2,57.14285714285714,24.13,3,caught,2,England,v Pakistan,Manchester,5-Aug-20,yasir shah,right_arm_leg,545.0,home,531.0,pace
+Test # 2391,303669,joe root,42,110,84,7,0,7,66.66666666666666,50,3,caught,4,England,v Pakistan,Manchester,5-Aug-20,naseem shah,right_arm_fast,446.0,home,531.0,pace
+Test # 2392,303669,joe root,9*,49,35,0,0,0,0.0,25.71,4,not out,2,England,v Pakistan,Southampton,13-Aug-20,,,346.0,home,559.0,pace
+Test # 2393,303669,joe root,29,68,51,3,0,3,41.37931034482759,56.86,4,caught,1,England,v Pakistan,Southampton,21-Aug-20,naseem shah,right_arm_fast,856.0,home,559.0,pace
+Test # 2403,303669,joe root,228,476,321,18,1,19,34.21052631578947,71.02,4,caught,2,Sri Lanka,v Sri Lanka,Galle,14-Jan-21,dilruwan perera,right_arm_off,556.0,away,518.0,spin
+Test # 2403,303669,joe root,1,6,3,0,0,0,0.0,33.33,4,run out,4,Sri Lanka,v Sri Lanka,Galle,14-Jan-21,,,435.0,away,518.0,spin
+Test # 2405,303669,joe root,186,495,309,18,0,18,38.70967741935484,60.19,4,run out,2,Sri Lanka,v Sri Lanka,Galle,22-Jan-21,,,725.0,away,518.0,spin
+Test # 2405,303669,joe root,11,30,16,1,0,1,36.36363636363637,68.75,4,bowled,4,Sri Lanka,v Sri Lanka,Galle,22-Jan-21,ramesh mendis,right_arm_off,290.0,away,518.0,spin
+Test # 2409,303669,joe root,218,536,377,19,2,21,40.36697247706422,57.82,4,lbw,1,India,v India,Chennai,5-Feb-21,shahbaz nadeem,left_arm_orthodox,915.0,away,540.0,spin
+Test # 2409,303669,joe root,40,70,32,7,0,7,70.0,125,4,lbw,3,India,v India,Chennai,5-Feb-21,jasprit bumrah,right_arm_fast,370.0,away,540.0,spin
+Test # 2411,303669,joe root,6,13,12,0,0,0,0.0,50,4,caught,2,India,v India,Chennai,13-Feb-21,axar patel,left_arm_orthodox,463.0,away,540.0,spin
+Test # 2411,303669,joe root,33,133,92,3,0,3,36.36363636363637,35.86,5,caught,4,India,v India,Chennai,13-Feb-21,axar patel,left_arm_orthodox,450.0,away,540.0,spin
+Test # 2412,303669,joe root,17,63,37,2,0,2,47.05882352941176,45.94,4,lbw,1,India,v India,Ahmedabad,24-Feb-21,ravichandran ashwin,right_arm_off,257.0,away,308.0,spin
+Test # 2412,303669,joe root,19,69,45,0,0,0,0.0,42.22,4,lbw,3,India,v India,Ahmedabad,24-Feb-21,axar patel,left_arm_orthodox,130.0,away,308.0,spin
+Test # 2414,303669,joe root,5,24,9,1,0,1,80.0,55.55,4,lbw,1,India,v India,Ahmedabad,4-Mar-21,mohammed siraj,right_arm_medium_fast,570.0,away,308.0,spin
+Test # 2414,303669,joe root,30,79,72,3,0,3,40.0,41.66,4,lbw,3,India,v India,Ahmedabad,4-Mar-21,ravichandran ashwin,right_arm_off,135.0,away,308.0,spin
+Test # 2422,303669,joe root,42,169,113,5,0,5,47.61904761904761,37.16,4,caught,2,England,v New Zealand,Lord's,2-Jun-21,tim southee,right_arm_medium_fast,653.0,home,495.0,pace
+Test # 2422,303669,joe root,40,109,71,5,0,5,50.0,56.33,4,lbw,4,England,v New Zealand,Lord's,2-Jun-21,tim southee,right_arm_medium_fast,338.0,home,495.0,pace
+Test # 2423,303669,joe root,4,13,7,1,0,1,100.0,57.14,4,caught,1,England,v New Zealand,Birmingham,10-Jun-21,neil wagner,left_arm_medium_fast,691.0,home,586.0,pace
+Test # 2423,303669,joe root,11,102,61,1,0,1,36.36363636363637,18.03,4,caught,3,England,v New Zealand,Birmingham,10-Jun-21,matt henry,right_arm_medium_fast,163.0,home,586.0,pace
+Test # 2428,303669,joe root,64,178,108,11,0,11,68.75,59.25,4,lbw,1,England,v India,Nottingham,4-Aug-21,shardul thakur,right_arm_medium_fast,461.0,home,568.0,pace
+Test # 2428,303669,joe root,109,284,172,14,0,14,51.37614678899083,63.37,4,caught,3,England,v India,Nottingham,4-Aug-21,jasprit bumrah,right_arm_fast,355.0,home,568.0,pace
+Test # 2429,303669,joe root,180*,533,321,18,0,18,40.0,56.07,4,not out,2,England,v India,Lord's,12-Aug-21,,,755.0,home,495.0,pace
+Test # 2429,303669,joe root,33,94,60,5,0,5,60.60606060606061,55,4,caught,4,England,v India,Lord's,12-Aug-21,jasprit bumrah,right_arm_fast,418.0,home,495.0,pace
+Test # 2432,303669,joe root,121,242,165,14,0,14,46.28099173553719,73.33,4,bowled,2,England,v India,Leeds,25-Aug-21,jasprit bumrah,right_arm_fast,510.0,home,646.0,pace
+Test # 2433,303669,joe root,21,52,25,4,0,4,76.19047619047619,84,4,bowled,2,England,v India,The Oval,2-Sep-21,umesh yadav,right_arm_fast,481.0,home,523.0,pace
+Test # 2433,303669,joe root,36,123,78,3,0,3,33.33333333333333,46.15,4,bowled,4,England,v India,The Oval,2-Sep-21,shardul thakur,right_arm_medium_fast,676.0,home,523.0,pace
+Test # 2440,303669,joe root,0,13,9,0,0,0,-,0,4,caught,1,Australia,v Australia,Brisbane,8-Dec-21,josh hazlewood,right_arm_medium_fast,572.0,away,472.0,pace
+Test # 2440,303669,joe root,89,246,165,10,0,10,44.9438202247191,53.93,4,caught,3,Australia,v Australia,Brisbane,8-Dec-21,cameron green,right_arm_medium_fast,317.0,away,472.0,pace
+Test # 2441,303669,joe root,62,169,116,7,0,7,45.16129032258064,53.44,4,caught,2,Australia,v Australia,Adelaide,16-Dec-21,cameron green,right_arm_medium_fast,709.0,away,491.0,pace
+Test # 2441,303669,joe root,24,99,67,1,0,1,16.666666666666664,35.82,4,caught,4,Australia,v Australia,Adelaide,16-Dec-21,mitchell starc,left_arm_fast,422.0,away,491.0,pace
+Test # 2442,303669,joe root,50,113,82,4,0,4,32.0,60.97,4,caught,1,Australia,v Australia,Melbourne,26-Dec-21,mitchell starc,left_arm_fast,452.0,away,260.0,pace
+Test # 2442,303669,joe root,28,98,59,4,0,4,57.14285714285714,47.45,4,caught,3,Australia,v Australia,Melbourne,26-Dec-21,scott boland,right_arm_medium_fast,68.0,away,260.0,pace
+Test # 2446,303669,joe root,0,14,7,0,0,0,-,0,4,caught,2,Australia,v Australia,Sydney,5-Jan-22,scott boland,right_arm_medium_fast,710.0,away,622.0,pace
+Test # 2446,303669,joe root,24,131,85,3,0,3,50.0,28.23,4,caught,4,Australia,v Australia,Sydney,5-Jan-22,scott boland,right_arm_medium_fast,535.0,away,622.0,pace
+Test # 2449,303669,joe root,34,74,46,3,0,3,35.294117647058826,73.91,4,lbw,2,Australia,v Australia,Hobart,14-Jan-22,patt cummins,right_arm_fast,491.0,away,385.0,pace
+Test # 2449,303669,joe root,11,57,31,1,0,1,36.36363636363637,35.48,4,bowled,4,Australia,v Australia,Hobart,14-Jan-22,scott boland,right_arm_medium_fast,279.0,away,385.0,pace
+Test # 2454,303669,joe root,13,30,14,3,0,3,92.3076923076923,92.85,3,bowled,1,West Indies,v West Indies,North Sound,8-Mar-22,kemar roach,right_arm_medium_fast,686.0,away,490.0,spin
+Test # 2454,303669,joe root,109,338,204,6,0,6,22.018348623853214,53.43,3,bowled,3,West Indies,v West Indies,North Sound,8-Mar-22,alzarri joseph,right_arm_fast,496.0,away,490.0,spin
+Test # 2457,303669,joe root,153,491,316,14,0,14,36.60130718954248,48.41,3,lbw,1,West Indies,v West Indies,Bridgetown,16-Mar-22,kemar roach,right_arm_medium_fast,918.0,away,514.0,spin
+Test # 2457,303669,joe root,9,17,10,1,0,1,44.44444444444444,90,3,caught,3,West Indies,v West Indies,Bridgetown,16-Mar-22,veerasammy permaul,left_arm_orthodox,320.0,away,514.0,spin
+Test # 2459,303669,joe root,0,14,9,0,0,0,-,0,3,caught,1,West Indies,v West Indies,St George's,24-Mar-22,kyle mayers,right_arm_medium_fast,501.0,away,380.0,spin
+Test # 2459,303669,joe root,5,25,12,0,0,0,0.0,41.66,3,caught,3,West Indies,v West Indies,St George's,24-Mar-22,kyle mayers,right_arm_medium_fast,148.0,away,380.0,spin
+Test # 2464,303669,joe root,11,21,15,2,0,2,72.72727272727273,73.33,4,caught,2,England,v New Zealand,Lord's,2-Jun-22,colin de grandhomme,right_arm_medium_fast,273.0,home,495.0,pace
+Test # 2464,303669,joe root,115*,328,170,12,0,12,41.73913043478261,67.64,4,not out,4,England,v New Zealand,Lord's,2-Jun-22,,,564.0,home,495.0,pace
+Test # 2465,303669,joe root,176,353,211,26,1,27,62.5,83.41,4,caught,2,England,v New Zealand,Nottingham,10-Jun-22,trent boult,right_arm_medium_fast,1092.0,home,568.0,pace
+Test # 2465,303669,joe root,3,5,4,0,0,0,0.0,75,4,caught,4,England,v New Zealand,Nottingham,10-Jun-22,trent boult,right_arm_medium_fast,583.0,home,568.0,pace
+Test # 2467,303669,joe root,5,16,9,1,0,1,80.0,55.55,4,caught,2,England,v New Zealand,Leeds,23-Jun-22,tim southee,right_arm_medium_fast,689.0,home,646.0,pace
+Test # 2467,303669,joe root,86*,186,125,11,1,12,58.139534883720934,68.8,4,not out,4,England,v New Zealand,Leeds,23-Jun-22,,,622.0,home,646.0,pace
+Test # 2470,303669,joe root,31,92,67,4,0,4,51.61290322580645,46.26,4,caught,2,England,v India,Birmingham,1-Jul-22,mohammed siraj,right_arm_medium_fast,700.0,home,586.0,pace
+Test # 2470,303669,joe root,142*,240,173,19,1,20,57.74647887323944,82.08,4,not out,4,England,v India,Birmingham,1-Jul-22,,,623.0,home,586.0,pace
+Test # 2474,303669,joe root,8,26,17,1,0,1,50.0,47.05,4,lbw,1,England,v South Africa,Lord's,17-Aug-22,marco jansen,left_arm_fast,491.0,home,495.0,pace
+Test # 2474,303669,joe root,6,26,10,0,0,0,0.0,60,4,caught,3,England,v South Africa,Lord's,17-Aug-22,lungi ngidi,right_arm_medium_fast,149.0,home,495.0,pace
+Test # 2475,303669,joe root,9,17,15,1,0,1,44.44444444444444,60,4,caught,2,England,v South Africa,Manchester,25-Aug-22,kagiso rabada,right_arm_fast,566.0,home,531.0,pace
+Test # 2476,303669,joe root,23,36,25,3,0,3,52.17391304347826,92,4,caught,2,England,v South Africa,The Oval,8-Sep-22,marco jansen,left_arm_fast,276.0,home,523.0,pace
+Test # 2476,303669,joe root,DNB,-,-,-,-,0,-,-,-,-,4,England,v South Africa,The Oval,8-Sep-22,,,299.0,home,523.0,pace
+Test # 2478,303669,joe root,23,42,31,3,0,3,52.17391304347826,74.19,4,lbw,1,Pakistan,v Pakistan,Rawalpindi,1-Dec-22,zahid mahmood,right_arm_leg,1236.0,away,545.0,spin
+Test # 2478,303669,joe root,73,102,69,6,0,6,32.87671232876712,105.79,4,caught,3,Pakistan,v Pakistan,Rawalpindi,1-Dec-22,zahid mahmood,right_arm_leg,532.0,away,545.0,spin
+Test # 2480,303669,joe root,8,23,11,0,0,0,0.0,72.72,4,lbw,1,Pakistan,v Pakistan,Multan,9-Dec-22,abrar ahmed,right_arm_leg,483.0,away,504.0,spin
+Test # 2480,303669,joe root,21,60,35,2,0,2,38.095238095238095,60,4,caught,3,Pakistan,v Pakistan,Multan,9-Dec-22,abrar ahmed,right_arm_leg,603.0,away,504.0,spin
+Test # 2483,303669,joe root,0,4,1,0,0,0,-,0,4,caught,2,Pakistan,v Pakistan,Karachi,17-Dec-22,noman ali,left_arm_orthodox,658.0,away,657.0,spin
+Test # 2483,303669,joe root,DNB,-,-,-,-,0,-,-,-,-,4,Pakistan,v Pakistan,Karachi,17-Dec-22,,,386.0,away,657.0,spin
+Test # 2492,303669,joe root,14,42,22,2,0,2,57.14285714285714,63.63,4,caught,1,New Zealand,v New Zealand,Mount Maunganui,16-Feb-23,neil wagner,left_arm_medium_fast,631.0,away,523.0,pace
+Test # 2492,303669,joe root,57,110,62,5,1,6,45.614035087719294,91.93,5,caught,3,New Zealand,v New Zealand,Mount Maunganui,16-Feb-23,michael bracewell,right_arm_off,500.0,away,523.0,pace
+Test # 2494,303669,joe root,153*,376,224,10,3,13,37.908496732026144,68.3,4,not out,1,New Zealand,v New Zealand,Wellington,24-Feb-23,,,644.0,away,533.0,pace
+Test # 2494,303669,joe root,95,183,113,8,3,11,52.63157894736842,84.07,5,caught,4,New Zealand,v New Zealand,Wellington,24-Feb-23,neil wagner,left_arm_medium_fast,739.0,away,533.0,pace
+Test # 2504,303669,joe root,56,86,59,4,1,5,39.285714285714285,94.91,4,bowled,2,England,v Ireland,Lord's,1-Jun-23,andy mcbrine,right_arm_off,696.0,home,495.0,pace
+Test # 2504,303669,joe root,DNB,-,-,-,-,0,-,-,-,-,4,England,v Ireland,Lord's,1-Jun-23,,,374.0,home,495.0,pace
+Test # 2507,303669,joe root,118*,269,152,7,4,11,44.06779661016949,77.63,4,not out,1,England,v Australia,Birmingham,16-Jun-23,,,779.0,home,586.0,pace
+Test # 2507,303669,joe root,46,79,55,5,1,6,56.52173913043478,83.63,4,stumped,3,England,v Australia,Birmingham,16-Jun-23,nathan lyon,right_arm_off,555.0,home,586.0,pace
+Test # 2508,303669,joe root,10,39,19,0,0,0,0.0,52.63,4,caught,2,England,v Australia,Lord's,28-Jun-23,mitchell starc,left_arm_fast,741.0,home,495.0,pace
+Test # 2508,303669,joe root,18,40,35,2,0,2,44.44444444444444,51.42,4,caught,4,England,v Australia,Lord's,28-Jun-23,patt cummins,right_arm_fast,606.0,home,495.0,pace
+Test # 2509,303669,joe root,19,66,45,2,0,2,42.10526315789473,42.22,4,caught,2,England,v Australia,Leeds,6-Jul-23,patt cummins,right_arm_fast,500.0,home,646.0,pace
+Test # 2509,303669,joe root,21,72,33,3,0,3,57.14285714285714,63.63,4,caught,4,England,v Australia,Leeds,6-Jul-23,patt cummins,right_arm_fast,478.0,home,646.0,pace
+Test # 2512,303669,joe root,84,163,95,8,1,9,45.23809523809524,88.42,4,bowled,2,England,v Australia,Manchester,19-Jul-23,josh hazlewood,right_arm_medium_fast,909.0,home,531.0,pace
+Test # 2515,303669,joe root,5,12,11,1,0,1,80.0,45.45,4,bowled,1,England,v Australia,The Oval,27-Jul-23,josh hazlewood,right_arm_medium_fast,578.0,home,523.0,pace
+Test # 2515,303669,joe root,91,174,106,11,1,12,54.94505494505495,85.84,4,bowled,3,England,v Australia,The Oval,27-Jul-23,todd murphy,right_arm_off,729.0,home,523.0,pace
+Test # 2525,303669,joe root,29,81,60,1,0,1,13.793103448275861,48.33,4,caught,1,India,v India,Hyderabad,25-Jan-24,ravindra jadeja,left_arm_orthodox,682.0,away,652.0,spin
+Test # 2525,303669,joe root,2,13,6,0,0,0,0.0,33.33,4,lbw,3,India,v India,Hyderabad,25-Jan-24,jasprit bumrah,right_arm_fast,622.0,away,652.0,spin
+Test # 2526,303669,joe root,5,15,10,1,0,1,80.0,50,4,caught,2,India,v India,Visakhapatnam,2-Feb-24,jasprit bumrah,right_arm_fast,649.0,away,598.0,spin
+Test # 2526,303669,joe root,16,11,10,2,1,3,87.5,160,5,caught,4,India,v India,Visakhapatnam,2-Feb-24,ravichandran ashwin,right_arm_off,547.0,away,598.0,spin
+Test # 2530,303669,joe root,18,50,31,2,0,2,44.44444444444444,58.06,4,caught,2,India,v India,Rajkot,15-Feb-24,jasprit bumrah,right_arm_fast,764.0,away,658.0,spin
+Test # 2530,303669,joe root,7,61,40,1,0,1,57.14285714285714,17.5,4,lbw,4,India,v India,Rajkot,15-Feb-24,ravindra jadeja,left_arm_orthodox,552.0,away,658.0,spin
+Test # 2531,303669,joe root,122*,362,274,10,0,10,32.78688524590164,44.52,4,not out,1,India,v India,Ranchi,23-Feb-24,,,660.0,away,498.0,spin
+Test # 2531,303669,joe root,11,36,34,0,0,0,0.0,32.35,4,lbw,3,India,v India,Ranchi,23-Feb-24,ravichandran ashwin,right_arm_off,337.0,away,498.0,spin
+Test # 2534,303669,joe root,26,82,56,4,0,4,61.53846153846154,46.42,4,lbw,1,India,v India,Dharamsala,7-Mar-24,ravindra jadeja,left_arm_orthodox,695.0,away,445.0,spin
+Test # 2534,303669,joe root,84,175,128,12,0,12,57.14285714285714,65.62,4,caught,3,India,v India,Dharamsala,7-Mar-24,kuldeep yadav,left_arm_unorthodox,195.0,away,445.0,spin
+Test # 2538,303669,joe root,68,178,114,7,0,7,41.17647058823529,59.64,4,bowled,2,England,v West Indies,Lord's,10-Jul-24,gudakesh motie,left_arm_orthodox,492.0,home,495.0,pace
+Test # 2539,303669,joe root,14,46,29,2,0,2,57.14285714285714,48.27,4,caught,1,England,v West Indies,Nottingham,18-Jul-24,jayden seales,right_arm_medium_fast,873.0,home,568.0,pace
+Test # 2539,303669,joe root,122,306,178,10,0,10,32.78688524590164,68.53,4,caught,3,England,v West Indies,Nottingham,18-Jul-24,jason holder,right_arm_medium_fast,568.0,home,568.0,pace
+Test # 2541,303669,joe root,87,194,124,7,0,7,32.18390804597701,70.16,5,lbw,2,England,v West Indies,Birmingham,26-Jul-24,gudakesh motie,left_arm_orthodox,658.0,home,586.0,pace
+Test # 2541,303669,joe root,DNB,-,-,-,-,0,-,-,-,-,4,England,v West Indies,Birmingham,26-Jul-24,,,262.0,home,586.0,pace
+Test # 2545,303669,joe root,42,84,57,4,0,4,38.095238095238095,73.68,4,caught,2,England,v Sri Lanka,Manchester,21-Aug-24,asitha fernando,right_arm_medium_fast,594.0,home,531.0,pace
+Test # 2545,303669,joe root,62*,183,128,2,0,2,12.903225806451612,48.43,4,not out,4,England,v Sri Lanka,Manchester,21-Aug-24,,,531.0,home,531.0,pace
+Test # 2546,303669,joe root,143,283,206,18,0,18,50.349650349650354,69.41,4,caught,1,England,v Sri Lanka,Lord's,29-Aug-24,milan rathnayake,right_arm_medium_fast,623.0,home,495.0,pace
+Test # 2546,303669,joe root,103,192,121,10,0,10,38.83495145631068,85.12,4,caught,3,England,v Sri Lanka,Lord's,29-Aug-24,lahiru kumara,right_arm_medium_fast,543.0,home,495.0,pace
+Test # 2548,303669,joe root,13,55,48,1,0,1,30.76923076923077,27.08,4,caught,1,England,v Sri Lanka,The Oval,6-Sep-24,lahiru kumara,right_arm_medium_fast,588.0,home,523.0,pace
+Test # 2548,303669,joe root,12,34,18,2,0,2,66.66666666666666,66.66,4,lbw,3,England,v Sri Lanka,The Oval,6-Sep-24,vishwa fernando,left_arm_medium_fast,375.0,home,523.0,pace
+Test # 2553,303669,joe root,262,601,375,17,0,17,25.954198473282442,69.86,3,lbw,2,Pakistan,v Pakistan,Multan,7-Oct-24,salman agha,right_arm_off,1379.0,away,504.0,spin
+Test # 2554,303669,joe root,34,69,54,2,0,2,23.52941176470588,62.96,4,bowled,2,Pakistan,v Pakistan,Multan,15-Oct-24,sajid khan,right_arm_off,657.0,away,504.0,spin
+Test # 2554,303669,joe root,18,42,34,1,0,1,22.22222222222222,52.94,4,lbw,4,Pakistan,v Pakistan,Multan,15-Oct-24,noman ali,left_arm_orthodox,365.0,away,504.0,spin
+Test # 2558,303669,joe root,5,9,6,0,0,0,0.0,83.33,4,lbw,1,Pakistan,v Pakistan,Rawalpindi,24-Oct-24,sajid khan,right_arm_off,611.0,away,545.0,spin
+Test # 2558,303669,joe root,33,80,52,1,0,1,12.121212121212121,63.46,4,caught,3,Pakistan,v Pakistan,Rawalpindi,24-Oct-24,noman ali,left_arm_orthodox,149.0,away,545.0,spin
+Test # 2564,303669,joe root,0,5,4,0,0,0,-,0,4,bowled,2,New Zealand,v New Zealand,Christchurch,28-Nov-24,nathan smith,right_arm_medium_fast,847.0,away,548.0,pace
+Test # 2564,303669,joe root,23*,25,15,3,1,4,78.26086956521739,153.33,4,not out,4,New Zealand,v New Zealand,Christchurch,28-Nov-24,,,358.0,away,548.0,pace
+Test # 2567,303669,joe root,3,13,7,0,0,0,0.0,42.85,4,caught,1,New Zealand,v New Zealand,Wellington,6-Dec-24,nathan smith,right_arm_medium_fast,405.0,away,533.0,pace
+Test # 2567,303669,joe root,106,208,130,11,0,11,41.509433962264154,81.53,4,caught,3,New Zealand,v New Zealand,Wellington,6-Dec-24,will o'rourke,right_arm_medium_fast,686.0,away,533.0,pace
+Test # 2569,303669,joe root,32,57,42,6,0,6,75.0,76.19,4,caught,2,New Zealand,v New Zealand,Hamilton,14-Dec-24,will o'rourke,right_arm_medium_fast,490.0,away,523.0,pace
+Test # 2569,303669,joe root,54,98,64,10,0,10,74.07407407407408,84.37,4,lbw,4,New Zealand,v New Zealand,Hamilton,14-Dec-24,mitchell santner,left_arm_orthodox,687.0,away,523.0,pace
+Test # 2584,303669,joe root,34,69,44,3,0,3,35.294117647058826,77.27,4,caught,1,England,v Zimbabwe,Nottingham,22-May-25,blessing muzarabani,right_arm_medium_fast,830.0,home,568.0,pace
+Test # 2587,303669,joe root,28,86,58,2,0,2,28.57142857142857,48.27,4,caught,2,England,v India,Leeds,20-Jun-25,jasprit bumrah,right_arm_fast,936.0,home,646.0,pace
+Test # 2587,303669,joe root,53*,155,84,6,0,6,45.28301886792453,63.09,4,not out,4,England,v India,Leeds,20-Jun-25,,,737.0,home,646.0,pace
+Test # 2591,303669,joe root,22,92,46,2,0,2,36.36363636363637,47.82,4,caught,2,England,v India,Birmingham,2-Jul-25,mohammed siraj,right_arm_medium_fast,994.0,home,586.0,pace
+Test # 2591,303669,joe root,6,29,16,1,0,1,66.66666666666666,37.5,4,bowled,4,England,v India,Birmingham,2-Jul-25,akash deep,right_arm_medium_fast,698.0,home,586.0,pace
+Test # 2594,303669,joe root,104,331,199,10,0,10,38.46153846153847,52.26,4,bowled,1,England,v India,Lord's,10-Jul-25,jasprit bumrah,right_arm_fast,774.0,home,495.0,pace
+Test # 2594,303669,joe root,40,140,96,1,0,1,10.0,41.66,4,bowled,3,England,v India,Lord's,10-Jul-25,washington sundar,right_arm_off,362.0,home,495.0,pace
+Test # 2596,303669,joe root,150,349,248,14,0,14,37.333333333333336,60.48,4,stumped,2,England,v India,Manchester,23-Jul-25,ravindra jadeja,left_arm_orthodox,1027.0,home,531.0,pace
+Test # 2598,303669,joe root,29,59,45,6,0,6,82.75862068965517,64.44,4,lbw,2,England,v India,The Oval,31-Jul-25,mohammed siraj,right_arm_medium_fast,471.0,home,523.0,pace
+Test # 2598,303669,joe root,105,243,152,12,0,12,45.714285714285715,69.07,4,caught,4,England,v India,The Oval,31-Jul-25,prasidh krishna,right_arm_medium_fast,763.0,home,523.0,pace

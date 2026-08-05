@@ -1,0 +1,26 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2471,784373,kamindu mendis,61,197,137,7,0,7,45.90163934426229,44.52,6,bowled,2,Sri Lanka,v Australia,Galle,08-Jul-22,mitchell swepson,right_arm_leg,918,home,518,spin
+Test # 2536,784373,kamindu mendis,102,176,127,11,3,14,60.78431372549019,80.31,7,caught,1,Bangladesh,v Bangladesh,Sylhet,22-Mar-24,nahid rana,right_arm_fast,468,away,543,spin
+Test # 2536,784373,kamindu mendis,164,300,237,16,6,22,60.97560975609756,69.19,8,caught,3,Bangladesh,v Bangladesh,Sylhet,22-Mar-24,taijul islam,left_arm_orthodox,600,away,543,spin
+Test # 2537,784373,kamindu mendis,92*,236,167,7,2,9,43.47826086956522,55.08,7,not out,1,Bangladesh,v Bangladesh,Chattogram,30-Mar-24,,,709,away,520,spin
+Test # 2537,784373,kamindu mendis,9,21,17,2,0,2,88.88888888888889,52.94,7,caught,3,Bangladesh,v Bangladesh,Chattogram,30-Mar-24,khaled ahmed,right_arm_medium_fast,475,away,520,spin
+Test # 2545,784373,kamindu mendis,12,25,25,1,0,1,33.33333333333333,48,7,caught,1,England,v England,Manchester,21-Aug-24,chris woakes,right_arm_medium_fast,594,away,531,pace
+Test # 2545,784373,kamindu mendis,113,275,183,15,1,16,58.4070796460177,61.74,7,caught,3,England,v England,Manchester,21-Aug-24,gus atkinson,right_arm_medium_fast,531,away,531,pace
+Test # 2546,784373,kamindu mendis,74,161,120,8,3,11,67.56756756756756,61.66,7,caught,2,England,v England,Lord's,29-Aug-24,gus atkinson,right_arm_medium_fast,623,away,495,pace
+Test # 2546,784373,kamindu mendis,4,7,5,0,0,0,0.0,80,8,caught,4,England,v England,Lord's,29-Aug-24,gus atkinson,right_arm_medium_fast,543,away,495,pace
+Test # 2548,784373,kamindu mendis,64,139,91,7,0,7,43.75,70.32,7,caught,2,England,v England,The Oval,06-Sept-24,chris woakes,right_arm_medium_fast,588,away,523,pace
+Test # 2548,784373,kamindu mendis,DNB,-,-,-,-,0,-,-,-,-,4,England,v England,The Oval,06-Sept-24,-,,375,away,523,pace
+Test # 2549,784373,kamindu mendis,114,273,173,11,0,11,38.59649122807017,65.89,5,caught,1,Sri Lanka,v New Zealand,Galle,18-Sept-24,ajaz patel,left_arm_orthodox,645,home,518,spin
+Test # 2549,784373,kamindu mendis,13,24,12,3,0,3,92.3076923076923,108.33,5,caught,3,Sri Lanka,v New Zealand,Galle,18-Sept-24,will o'rourke,right_arm_fast,520,home,518,spin
+Test # 2551,784373,kamindu mendis,182*,391,250,16,4,20,48.35164835164835,72.8,5,not out,1,Sri Lanka,v New Zealand,Galle,26-Sept-24,,,690,home,518,spin
+Test # 2563,784373,kamindu mendis,13,26,20,3,0,3,92.3076923076923,65,5,caught,2,South Africa,v South Africa,Durban,27-Nov-24,gerald coetzee,right_arm_fast,233,away,450,pace
+Test # 2563,784373,kamindu mendis,10,28,28,0,1,1,60.0,35.71,5,caught,4,South Africa,v South Africa,Durban,27-Nov-24,marco jansen,left_arm_fast,648,away,450,pace
+Test # 2566,784373,kamindu mendis,48,93,92,4,0,4,33.33333333333333,52.17,5,caught,2,South Africa,v South Africa,Gqeberha,05-Dec-24,marco jansen,left_arm_fast,686,away,456,pace
+Test # 2566,784373,kamindu mendis,35,56,35,4,1,5,62.857142857142854,100,5,caught,4,South Africa,v South Africa,Gqeberha,05-Dec-24,keshav maharaj,left_arm_orthodox,555,away,456,pace
+Test # 2579,784373,kamindu mendis,15,41,38,1,1,2,66.66666666666666,39.47,5,caught,2,Sri Lanka,v Australia,Galle,29-Jan-25,mitchell starc,left_arm_fast,819,home,518,spin
+Test # 2579,784373,kamindu mendis,32,26,26,4,1,5,68.75,123.07,5,caught,3,Sri Lanka,v Australia,Galle,29-Jan-25,matthew kuhnemann,left_arm_orthodox,247,home,518,spin
+Test # 2580,784373,kamindu mendis,13,28,21,2,0,2,61.53846153846154,61.9,5,caught,1,Sri Lanka,v Australia,Galle,06-Feb-25,travis  head,right_arm_off,671,home,518,spin
+Test # 2580,784373,kamindu mendis,14,43,35,1,0,1,28.57142857142857,40,5,caught,3,Sri Lanka,v Australia,Galle,06-Feb-25,nathan lyon,right_arm_off,306,home,518,spin
+Test # 2586,784373,kamindu mendis,87,223,148,8,1,9,43.67816091954023,58.78,5,caught,2,Sri Lanka,v Bangladesh,Galle,17-Jun-25,nayeem hasan,right_arm_off,980,home,518,spin
+Test # 2586,784373,kamindu mendis,12*,39,35,1,0,1,33.33333333333333,34.28,5,not out,4,Sri Lanka,v Bangladesh,Galle,17-Jun-25,,,357,home,518,spin
+Test # 2588,784373,kamindu mendis,33,61,41,5,0,5,60.60606060606061,80.48,6,bowled,2,Sri Lanka,v Bangladesh,Colombo (SSC),25-Jun-25,nayeem hasan,right_arm_off,705,home,484,spin

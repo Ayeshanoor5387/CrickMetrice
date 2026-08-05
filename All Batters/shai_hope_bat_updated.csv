@@ -1,0 +1,84 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2160,581379,shai hope,5,23,16,1,0,1,80,31.25,2,caught,2,West Indies,v England,Bridgetown,1-May-15,,,,home,514.0,spin
+Test # 2160,581379,shai hope,9,54,44,1,0,1,44.44444444,20.45,2,lbw,4,West Indies,v England,Bridgetown,1-May-15,,,,home,514.0,spin
+Test # 2164,581379,shai hope,36,89,54,5,0,5,55.55555556,66.66,2,caught,1,West Indies,v Australia,Roseau,3-Jun-15,,,,home,345.0,spin
+Test # 2164,581379,shai hope,2,24,14,0,0,0,0,14.28,2,caught,3,West Indies,v Australia,Roseau,3-Jun-15,,,,home,345.0,spin
+Test # 2166,581379,shai hope,26,79,63,4,0,4,61.53846154,41.26,5,caught,2,West Indies,v Australia,Kingston,11-Jun-15,,,,home,382.0,spin
+Test # 2166,581379,shai hope,16,68,36,2,0,2,50,44.44,5,bowled,4,West Indies,v Australia,Kingston,11-Jun-15,,,,home,382.0,spin
+Test # 2181,581379,shai hope,23,66,49,3,0,3,52.17391304,46.93,2,bowled,2,Sri Lanka,v Sri Lanka,Galle,14-Oct-15,,,,away,518.0,spin
+Test # 2181,581379,shai hope,6,36,32,0,0,0,0,18.75,2,bowled,3,Sri Lanka,v Sri Lanka,Galle,14-Oct-15,,,,away,518.0,spin
+Test # 2182,581379,shai hope,4,5,4,1,0,1,100,100,2,lbw,2,Sri Lanka,v Sri Lanka,Colombo (PSS),22-Oct-15,,,,away,,
+Test # 2182,581379,shai hope,35,108,72,5,0,5,57.14285714,48.61,2,stumped,4,Sri Lanka,v Sri Lanka,Colombo (PSS),22-Oct-15,,,,away,,
+Test # 2198,581379,shai hope,9,19,17,0,0,0,0,52.94,2,caught,1,Austrailia,v Australia,Sydney,3-Jan-16,,,,away,622.0,pace
+Test # 2226,581379,shai hope,11,72,60,1,0,1,36.36363636,18.33,8,bowled,2,UAE,v Pakistan,Abu Dhabi,21-Oct-16,,,,away,,
+Test # 2226,581379,shai hope,41,139,93,4,0,4,39.02439024,44.08,7,caught,4,UAE,v Pakistan,Abu Dhabi,21-Oct-16,,,,away,,
+Test # 2259,581379,shai hope,2,23,21,0,0,0,0,9.52,4,bowled,1,West Indies,v Pakistan,Kingston,21-Apr-17,,,,home,382.0,spin
+Test # 2259,581379,shai hope,6,18,14,0,0,0,0,42.85,4,lbw,3,West Indies,v Pakistan,Kingston,21-Apr-17,,,,home,382.0,spin
+Test # 2260,581379,shai hope,5,52,30,0,0,0,0,16.66,4,caught,1,West Indies,v Pakistan,Bridgetown,30-Apr-17,,,,home,514.0,spin
+Test # 2260,581379,shai hope,90,314,209,8,1,9,42.22222222,43.06,4,caught,3,West Indies,v Pakistan,Bridgetown,30-Apr-17,,,,home,514.0,spin
+Test # 2261,581379,shai hope,29,174,116,2,0,2,27.5862069,25,4,caught,2,West Indies,v Pakistan,Roseau,10-May-17,,,,home,345.0,spin
+Test # 2261,581379,shai hope,17,88,54,2,0,2,47.05882353,31.48,4,lbw,4,West Indies,v Pakistan,Roseau,10-May-17,,,,home,345.0,spin
+Test # 2270,581379,shai hope,15,55,33,3,0,3,80,45.45,4,bowled,2,England,v England,Birmingham,17-Aug-17,,,,away,586.0,pace
+Test # 2270,581379,shai hope,4,37,30,0,0,0,0,13.33,4,caught,3,England,v England,Birmingham,17-Aug-17,,,,away,586.0,pace
+Test # 2271,581379,shai hope,147,343,253,23,0,23,62.58503401,58.1,5,caught,2,England,v England,Leeds,25-Aug-17,,,,away,646.0,pace
+Test # 2271,581379,shai hope,118*,321,211,14,0,14,47.45762712,55.92,4,not out,4,England,v England,Leeds,25-Aug-17,,,,away,646.0,pace
+Test # 2274,581379,shai hope,29,79,57,7,0,7,96.55172414,50.87,4,caught,1,England,v England,Lord's,7-Sep-17,,,,away,495.0,pace
+Test # 2274,581379,shai hope,62,232,144,9,0,9,58.06451613,43.05,4,caught,3,England,v England,Lord's,7-Sep-17,,,,away,495.0,pace
+Test # 2279,581379,shai hope,90*,266,201,7,1,8,37.77777778,44.77,4,not out,1,Zimbabwe,v Zimbabwe,Bulawayo,21-Oct-17,,,,away,456.0,spin
+Test # 2279,581379,shai hope,44,168,122,4,0,4,36.36363636,36.06,4,lbw,3,Zimbabwe,v Zimbabwe,Bulawayo,21-Oct-17,,,,away,456.0,spin
+Test # 2280,581379,shai hope,40,137,101,5,0,5,50,39.6,5,bowled,2,Zimbabwe,v Zimbabwe,Bulawayo,29-Oct-17,,,,away,456.0,spin
+Test # 2284,581379,shai hope,0,8,3,0,0,0,-,0,4,caught,1,New Zealand,v New Zealand,Wellington,1-Dec-17,,,,away,533.0,pace
+Test # 2284,581379,shai hope,37,158,125,6,0,6,64.86486486,29.6,4,caught,3,New Zealand,v New Zealand,Wellington,1-Dec-17,,,,away,533.0,pace
+Test # 2287,581379,shai hope,15,44,28,2,1,3,93.33333333,53.57,4,caught,2,New Zealand,v New Zealand,Hamilton,9-Dec-17,,,,away,523.0,pace
+Test # 2287,581379,shai hope,23,65,50,4,0,4,69.56521739,46,4,caught,4,New Zealand,v New Zealand,Hamilton,9-Dec-17,,,,away,523.0,pace
+Test # 2306,581379,shai hope,44,130,70,9,0,9,81.81818182,62.85,4,caught,1,West Indies,v Sri Lanka,Port of Spain,6-Jun-18,,,,home,478.0,spin
+Test # 2306,581379,shai hope,1,18,6,0,0,0,0,16.66,4,caught,3,West Indies,v Sri Lanka,Port of Spain,6-Jun-18,,,,home,478.0,spin
+Test # 2308,581379,shai hope,19,-,41,2,0,2,42.10526316,46.34,4,caught,2,West Indies,v Sri Lanka,Gros Islet,14-Jun-18,,,,home,339.0,spin
+Test # 2308,581379,shai hope,39,-,115,4,1,5,56.41025641,33.91,4,bowled,4,West Indies,v Sri Lanka,Gros Islet,14-Jun-18,,,,home,339.0,spin
+Test # 2309,581379,shai hope,11,-,49,2,0,2,72.72727273,22.44,4,caught,1,West Indies,v Sri Lanka,Bridgetown,23-Jun-18,,,,home,514.0,spin
+Test # 2309,581379,shai hope,0,-,2,0,0,0,-,0,4,bowled,3,West Indies,v Sri Lanka,Bridgetown,23-Jun-18,,,,home,514.0,spin
+Test # 2310,581379,shai hope,67,-,127,3,1,4,26.86567164,52.75,5,caught,2,West Indies,v Bangladesh,North Sound,4-Jul-18,,,,home,490.0,spin
+Test # 2312,581379,shai hope,29,-,79,2,0,2,27.5862069,36.7,4,caught,1,West Indies,v Bangladesh,Kingston,12-Jul-18,,,,home,382.0,spin
+Test # 2312,581379,shai hope,4,-,10,0,0,0,0,40,5,lbw,3,West Indies,v Bangladesh,Kingston,12-Jul-18,,,,home,382.0,spin
+Test # 2319,581379,shai hope,10,33,22,2,0,2,80,45.45,3,bowled,2,India,v India,Rajkot,4-Oct-18,,,,away,658.0,spin
+Test # 2319,581379,shai hope,17,34,34,1,1,2,58.82352941,50,3,lbw,3,India,v India,Rajkot,4-Oct-18,,,,away,658.0,spin
+Test # 2321,581379,shai hope,36,74,68,5,0,5,55.55555556,52.94,3,lbw,1,India,v India,Hyderabad,12-Oct-18,,,,away,652.0,spin
+Test # 2321,581379,shai hope,28,59,42,4,0,4,57.14285714,66.66,3,caught,3,India,v India,Hyderabad,12-Oct-18,,,,away,652.0,spin
+Test # 2328,581379,shai hope,1,5,4,0,0,0,0,25,3,bowled,2,Bangladesh,v Bangladesh,Chattogram,22-Nov-18,,,,away,520.0,spin
+Test # 2328,581379,shai hope,3,7,6,0,0,0,0,50,3,caught,4,Bangladesh,v Bangladesh,Chattogram,22-Nov-18,,,,away,520.0,spin
+Test # 2331,581379,shai hope,10,-,30,1,0,1,40,33.33,3,bowled,2,Bangladesh,v Bangladesh,Mirpur,30-Nov-18,,,,away,480.0,spin
+Test # 2331,581379,shai hope,25,-,75,0,0,0,0,33.33,3,caught,3,Bangladesh,v Bangladesh,Mirpur,30-Nov-18,,,,away,480.0,spin
+Test # 2342,581379,shai hope,57,187,148,6,0,6,42.10526316,38.51,3,caught,1,West Indies,v England,Bridgetown,23-Jan-19,,,,home,514.0,spin
+Test # 2342,581379,shai hope,3,31,7,0,0,0,0,42.85,3,caught,3,West Indies,v England,Bridgetown,23-Jan-19,,,,home,514.0,spin
+Test # 2344,581379,shai hope,44,107,66,5,0,5,45.45454545,66.66,3,caught,2,West Indies,v England,North Sound,31-Jan-19,,,,home,490.0,spin
+Test # 2344,581379,shai hope,DNB,-,-,-,-,0,-,-,-,-,4,West Indies,v England,North Sound,31-Jan-19,,,,home,490.0,spin
+Test # 2346,581379,shai hope,1,24,9,0,0,0,0,11.11,3,caught,2,West Indies,v England,Gros Islet,9-Feb-19,,,,home,339.0,spin
+Test # 2346,581379,shai hope,14,72,46,2,0,2,57.14285714,30.43,3,caught,4,West Indies,v England,Gros Islet,9-Feb-19,,,,home,339.0,spin
+Test # 2358,581379,shai hope,24,-,65,1,0,1,16.66666667,36.92,6,caught,2,West Indies,v India,North Sound,22-Aug-19,,,,home,490.0,spin
+Test # 2358,581379,shai hope,2,-,11,0,0,0,0,18.18,7,bowled,4,West Indies,v India,North Sound,22-Aug-19,,,,home,490.0,spin
+Test # 2370,581379,shai hope,7,10,12,0,0,0,0,58.33,3,caught,2,India,v Afghanistan,Lucknow,27-Nov-19,,,,away,,
+Test # 2370,581379,shai hope,6*,7,6,1,0,1,66.66666667,100,3,not out,4,India,v Afghanistan,Lucknow,27-Nov-19,,,,away,,
+Test # 2388,581379,shai hope,16,94,64,1,0,1,25,25,3,caught,2,England,v England,Southampton,8-Jul-20,bess,right_arm_off,522.0,away,559.0,pace
+Test # 2388,581379,shai hope,9,39,23,2,0,2,88.88888889,39.13,3,bowled,4,England,v England,Southampton,8-Jul-20,wood,right_arm_fast,513.0,away,559.0,pace
+Test # 2389,581379,shai hope,25,84,71,5,0,5,80,35.21,4,caught,2,England,v England,Manchester,16-Jul-20,curran,left_arm_medium_fast,756.0,away,531.0,pace
+Test # 2389,581379,shai hope,7,35,26,1,0,1,57.14285714,26.92,3,bowled,4,England,v England,Manchester,16-Jul-20,broad,right_arm_medium_fast,327.0,away,531.0,pace
+Test # 2390,581379,shai hope,17,102,64,2,0,2,47.05882353,26.56,3,caught,2,England,v England,Manchester,24-Jul-20,anderson,right_arm_medium_fast,566.0,away,531.0,pace
+Test # 2390,581379,shai hope,31,71,38,6,0,6,77.41935484,81.57,4,caught,4,England,v England,Manchester,24-Jul-20,woakes,right_arm_medium_fast,355.0,away,531.0,pace
+Test # 2424,581379,shai hope,15,49,32,1,0,1,26.66666667,46.87,2,bowled,1,West Indies,v South Africa,Gros Islet,10-Jun-21,nortje,right_arm_medium_fast,419.0,home,339.0,spin
+Test # 2424,581379,shai hope,12,59,28,1,0,1,33.33333333,42.85,3,caught,3,West Indies,v South Africa,Gros Islet,10-Jun-21,nortje,right_arm_medium_fast,162.0,home,339.0,spin
+Test # 2426,581379,shai hope,43,147,103,4,0,4,37.20930233,41.74,3,bowled,2,West Indies,v South Africa,Gros Islet,18-Jun-21,ngidi,right_arm_medium_fast,447.0,home,339.0,spin
+Test # 2426,581379,shai hope,2,23,16,0,0,0,0,12.5,3,caught,4,West Indies,v South Africa,Gros Islet,18-Jun-21,rabada,right_arm_fast,339.0,home,339.0,spin
+Test # 2434,581379,shai hope,10,40,31,0,0,0,0,32.25,4,caught,2,Sri Lanka,v Sri Lanka,Galle,21-Nov-21,mendis,right_arm_off,616.0,away,518.0,spin
+Test # 2434,581379,shai hope,3,10,9,0,0,0,0,33.33,4,bowled,4,Sri Lanka,v Sri Lanka,Galle,21-Nov-21,mendis,right_arm_off,351.0,away,518.0,spin
+Test # 2437,581379,shai hope,22,107,89,2,0,2,36.36363636,24.71,4,lbw,2,Sri Lanka,v Sri Lanka,Galle,29-Nov-21,mendis,right_arm_off,357.0,away,518.0,spin
+Test # 2437,581379,shai hope,16,51,24,1,0,1,25,66.66,4,caught,4,Sri Lanka,v Sri Lanka,Galle,29-Nov-21,mendis,right_arm_off,477.0,away,518.0,spin
+Test # 2589,581379,shai hope,48,187,91,5,0,5,41.66666667,52.74,7,caught,2,West Indies,v Australia,Bridgetown,25-Jun-25,webster,right_arm_medium_fast,370.0,home,514.0,spin
+Test # 2589,581379,shai hope,2,35,21,0,0,0,0,9.52,6,bowled,4,West Indies,v Australia,Bridgetown,25-Jun-25,cummins,right_arm_fast,451.0,home,514.0,spin
+Test # 2592,581379,shai hope,21,73,51,2,0,2,38.0952381,41.17,6,bowled,2,West Indies,v Australia,St George's,3-Jul-25,cummins,right_arm_fast,539.0,home,380.0,spin
+Test # 2592,581379,shai hope,17,38,25,3,0,3,70.58823529,68,6,caught,4,West Indies,v Australia,St George's,3-Jul-25,hazlewood,right_arm_medium_fast,386.0,home,380.0,spin
+Test # 2595,581379,shai hope,23,56,35,3,0,3,52.17391304,65.71,6,bowled,2,West Indies,v Australia,Kingston,12-Jul-25,boland,right_arm_medium_fast,368.0,home,382.0,spin
+Test # 2595,581379,shai hope,2,2,2,0,0,0,0,100,6,lbw,4,West Indies,v Australia,Kingston,12-Jul-25,starc,left_arm_fast,148.0,home,382.0,spin
+Test # 2600,581379,shai hope,26,51,36,3,0,3,46.15384615,72.22,6,bowled,1,India,v India,Ahmedabad,2-Oct-25,kuldeep,left_arm_orthodox,610.0,away,308.0,spin
+Test # 2600,581379,shai hope,1,13,14,0,0,0,0,7.14,6,caught,3,India,v India,Ahmedabad,2-Oct-25,jadeja,left_arm_orthodox,146.0,away,308.0,spin
+Test # 2601,581379,shai hope,36,89,57,5,0,5,55.55555556,63.15,4,bowled,2,India,v India,Delhi,10-Oct-25,kuldeep,left_arm_orthodox,766.0,away,640.0,spin
+Test # 2601,581379,shai hope,103,286,214,12,2,14,58.25242718,48.13,4,bowled,3,India,v India,Delhi,10-Oct-25,m.siraj,right_arm_fast,514.0,away,640.0,spin

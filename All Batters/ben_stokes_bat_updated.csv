@@ -1,0 +1,220 @@
+Test ID,Player ID,Player Name,Runs,Mins,BF,4s,6s,Total Boundaries,% runs from boundaries,SR,Pos,Dismissal,Inns,Country_x,Opposition,Ground,Start Date,Wicket Taker (Name),Wicket Taker (Type),Total Runs,Home/Away,Average Runs,pace/spin
+Test # 2105,311158,ben stokes,1,19,12,0,0,0,0.0,8.33,6,lbw,2,Australia,v Australia,Adelaide,5-Dec-13,,,,away,491.0,pace
+Test # 2105,311158,ben stokes,28,122,90,5,0,5,71.42857142857143,31.11,6,caught,4,Australia,v Australia,Adelaide,5-Dec-13,,,,away,491.0,pace
+Test # 2107,311158,ben stokes,18,94,57,3,0,3,66.66666666666666,31.57,6,caught,2,Australia,v Australia,W.A.C.A,13-Dec-13,,,,away,,
+Test # 2107,311158,ben stokes,120,256,195,18,1,19,65.0,61.53,6,caught,4,Australia,v Australia,W.A.C.A,13-Dec-13,,,,away,,
+Test # 2110,311158,ben stokes,14,37,23,1,1,2,71.42857142857143,60.86,6,caught,1,Australia,v Australia,Melbourne,26-Dec-13,,,,away,260.0,pace
+Test # 2110,311158,ben stokes,19,68,55,1,0,1,21.052631578947366,34.54,6,caught,3,Australia,v Australia,Melbourne,26-Dec-13,,,,away,260.0,pace
+Test # 2113,311158,ben stokes,47,141,101,4,0,4,34.04255319148936,46.53,7,bowled,2,Australia,v Australia,Sydney,3-Jan-14,,,,away,622.0,pace
+Test # 2113,311158,ben stokes,32,38,16,3,2,5,75.0,200,6,bowled,4,Australia,v Australia,Sydney,3-Jan-14,,,,away,622.0,pace
+Test # 2128,311158,ben stokes,0,2,2,0,0,0,-,0,8,caught,2,England,v India,Nottingham,9-Jul-14,,,,home,568.0,pace
+Test # 2130,311158,ben stokes,0,17,8,0,0,0,-,0,9,bowled,2,England,v India,Lord's,17-Jul-14,,,,home,495.0,pace
+Test # 2130,311158,ben stokes,0,8,6,0,0,0,-,0,8,caught,4,England,v India,Lord's,17-Jul-14,,,,home,495.0,pace
+Test # 2157,311158,ben stokes,79,135,95,11,1,12,63.29113924050633,83.15,6,caught,1,West Indies,v West Indies,North Sound,13-Apr-15,,,,away,490.0,spin
+Test # 2157,311158,ben stokes,35,58,47,4,0,4,45.714285714285715,74.46,6,stumped,3,West Indies,v West Indies,North Sound,13-Apr-15,,,,away,490.0,spin
+Test # 2158,311158,ben stokes,8,27,23,0,0,0,0.0,34.78,7,caught,2,West Indies,v West Indies,St George's,21-Apr-15,,,,away,380.0,spin
+Test # 2158,311158,ben stokes,DNB,-,-,-,-,0,-,-,-,-,4,West Indies,v West Indies,St George's,21-Apr-15,,,,away,380.0,spin
+Test # 2160,311158,ben stokes,22,69,45,3,0,3,54.54545454545454,48.88,7,caught,1,West Indies,v West Indies,Bridgetown,1-May-15,,,,away,514.0,spin
+Test # 2160,311158,ben stokes,32,73,48,5,0,5,62.5,66.66,7,caught,3,West Indies,v West Indies,Bridgetown,1-May-15,,,,away,514.0,spin
+Test # 2162,311158,ben stokes,92,138,94,15,1,16,71.73913043478261,97.87,6,bowled,1,England,v New Zealand,Lord's,21-May-15,,,,home,495.0,pace
+Test # 2162,311158,ben stokes,101,109,92,15,3,18,77.22772277227723,109.78,6,caught,3,England,v New Zealand,Lord's,21-May-15,,,,home,495.0,pace
+Test # 2163,311158,ben stokes,6,21,17,0,0,0,0.0,35.29,6,caught,2,England,v New Zealand,Leeds,29-May-15,,,,home,646.0,pace
+Test # 2163,311158,ben stokes,29,61,51,5,0,5,68.96551724137932,56.86,6,caught,4,England,v New Zealand,Leeds,29-May-15,,,,home,646.0,pace
+Test # 2170,311158,ben stokes,52,98,78,6,2,8,69.23076923076923,66.66,6,bowled,1,England,v Australia,Cardiff,8-Jul-15,,,,home,,
+Test # 2170,311158,ben stokes,42,81,59,9,0,9,85.71428571428571,71.18,6,bowled,3,England,v Australia,Cardiff,8-Jul-15,,,,home,,
+Test # 2171,311158,ben stokes,87,185,128,13,1,14,66.66666666666666,67.96,6,bowled,2,England,v Australia,Lord's,16-Jul-15,,,,home,495.0,pace
+Test # 2171,311158,ben stokes,0,4,3,0,0,0,-,0,6,run out,4,England,v Australia,Lord's,16-Jul-15,,,,home,495.0,pace
+Test # 2173,311158,ben stokes,0,2,2,0,0,0,-,0,6,caught,2,England,v Australia,Birmingham,29-Jul-15,,,,home,586.0,pace
+Test # 2173,311158,ben stokes,DNB,-,-,-,-,0,-,-,-,-,4,England,v Australia,Birmingham,29-Jul-15,,,,home,586.0,pace
+Test # 2175,311158,ben stokes,5,26,10,1,0,1,80.0,50,7,caught,2,England,v Australia,Nottingham,6-Aug-15,,,,home,568.0,pace
+Test # 2178,311158,ben stokes,15,42,25,2,0,2,53.333333333333336,60,6,caught,2,England,v Australia,The Oval,20-Aug-15,,,,home,523.0,pace
+Test # 2178,311158,ben stokes,0,2,4,0,0,0,-,0,6,caught,3,England,v Australia,The Oval,20-Aug-15,,,,home,523.0,pace
+Test # 2180,311158,ben stokes,57,89,87,7,0,7,49.122807017543856,65.51,7,bowled,2,UAE,v Pakistan,Abu Dhabi,13-Oct-15,,,,away,,
+Test # 2180,311158,ben stokes,2,5,4,0,0,0,0.0,50,4,caught,4,UAE,v Pakistan,Abu Dhabi,13-Oct-15,,,,away,,
+Test # 2183,311158,ben stokes,4,21,13,0,0,0,0.0,30.76,6,caught,2,UAE,v Pakistan,Dubai (DICS),22-Oct-15,,,,away,,
+Test # 2183,311158,ben stokes,13,81,66,2,0,2,61.53846153846154,19.69,6,caught,4,UAE,v Pakistan,Dubai (DICS),22-Oct-15,,,,away,,
+Test # 2184,311158,ben stokes,0,17,10,0,0,0,-,0,11,bowled,2,UAE,v Pakistan,Sharjah,1-Nov-15,,,,away,,
+Test # 2184,311158,ben stokes,12,19,12,1,0,1,33.33333333333333,100,10,stumped,4,UAE,v Pakistan,Sharjah,1-Nov-15,,,,away,,
+Test # 2196,311158,ben stokes,21,37,34,4,0,4,76.19047619047619,61.76,6,caught,1,South Africa,v South Africa,Durban,26-Dec-15,,,,away,450.0,pace
+Test # 2196,311158,ben stokes,5,12,14,1,0,1,80.0,35.71,6,caught,3,South Africa,v South Africa,Durban,26-Dec-15,,,,away,450.0,pace
+Test # 2197,311158,ben stokes,258,338,198,30,11,41,72.09302325581395,130.3,6,run out,1,South Africa,v South Africa,Cape Town,2-Jan-16,,,,away,565.0,pace
+Test # 2197,311158,ben stokes,26,48,34,4,0,4,61.53846153846154,76.47,6,caught,3,South Africa,v South Africa,Cape Town,2-Jan-16,,,,away,565.0,pace
+Test # 2199,311158,ben stokes,58,78,54,9,1,10,72.41379310344827,107.4,6,caught,2,South Africa,v South Africa,Johannesburg,14-Jan-16,,,,away,473.0,pace
+Test # 2199,311158,ben stokes,DNB,-,-,-,-,0,-,-,-,-,4,South Africa,v South Africa,Johannesburg,14-Jan-16,,,,away,473.0,pace
+Test # 2200,311158,ben stokes,33,50,29,5,1,6,78.78787878787878,113.79,6,caught,2,South Africa,v South Africa,Centurion,22-Jan-16,,,,away,506.0,pace
+Test # 2200,311158,ben stokes,10,27,14,2,0,2,80.0,71.42,6,caught,4,South Africa,v South Africa,Centurion,22-Jan-16,,,,away,506.0,pace
+Test # 2203,311158,ben stokes,12,8,9,3,0,3,100.0,133.33,6,caught,1,England,v Sri Lanka,Leeds,19-May-16,,,,home,646.0,pace
+Test # 2208,311158,ben stokes,34,67,51,5,0,5,58.82352941176471,66.66,7,caught,1,England,v Pakistan,Manchester,22-Jul-16,,,,home,531.0,pace
+Test # 2208,311158,ben stokes,DNB,-,-,-,-,0,-,-,-,-,3,England,v Pakistan,Manchester,22-Jul-16,,,,home,531.0,pace
+Test # 2225,311158,ben stokes,18,33,34,0,1,1,33.33333333333333,52.94,6,bowled,1,Bangladesh,v Bangladesh,Chattogram,20-Oct-16,,,,away,520.0,spin
+Test # 2225,311158,ben stokes,85,186,151,6,3,9,49.411764705882355,56.29,6,lbw,3,Bangladesh,v Bangladesh,Chattogram,20-Oct-16,,,,away,520.0,spin
+Test # 2227,311158,ben stokes,0,4,4,0,0,0,-,0,6,caught,2,Bangladesh,v Bangladesh,Mirpur,28-Oct-16,,,,away,480.0,spin
+Test # 2227,311158,ben stokes,25,50,36,2,1,3,56.00000000000001,69.44,6,bowled,4,Bangladesh,v Bangladesh,Mirpur,28-Oct-16,,,,away,480.0,spin
+Test # 2232,311158,ben stokes,128,295,235,13,2,15,50.0,54.46,6,caught,1,India,v India,Rajkot,9-Nov-16,,,,away,658.0,spin
+Test # 2232,311158,ben stokes,29*,54,29,5,0,5,68.96551724137932,100,4,not out,3,India,v India,Rajkot,9-Nov-16,,,,away,658.0,spin
+Test # 2235,311158,ben stokes,70,229,157,11,0,11,62.857142857142854,44.58,6,lbw,2,India,v India,Visakhapatnam,17-Nov-16,,,,away,598.0,spin
+Test # 2235,311158,ben stokes,6,38,33,0,0,0,0.0,18.18,6,bowled,4,India,v India,Visakhapatnam,17-Nov-16,,,,away,598.0,spin
+Test # 2238,311158,ben stokes,29,56,59,5,0,5,68.96551724137932,49.15,6,stumped,1,India,v India,Mohali,26-Nov-16,,,,away,463.0,spin
+Test # 2238,311158,ben stokes,5,20,19,1,0,1,80.0,26.31,5,lbw,3,India,v India,Mohali,26-Nov-16,,,,away,463.0,spin
+Test # 2239,311158,ben stokes,31,99,92,3,0,3,38.70967741935484,33.69,6,caught,1,India,v India,Wankhede,8-Dec-16,,,,away,487.0,spin
+Test # 2239,311158,ben stokes,18,36,30,2,1,3,77.77777777777779,60,6,caught,3,India,v India,Wankhede,8-Dec-16,,,,away,487.0,spin
+Test # 2241,311158,ben stokes,6,40,32,0,0,0,0.0,18.75,6,caught,1,India,v India,Chennai,16-Dec-16,,,,away,540.0,spin
+Test # 2241,311158,ben stokes,23,73,54,4,0,4,69.56521739130434,42.59,6,caught,3,India,v India,Chennai,16-Dec-16,,,,away,540.0,spin
+Test # 2262,311158,ben stokes,56,141,108,8,1,9,67.85714285714286,51.85,6,caught,1,England,v South Africa,Lord's,6-Jul-17,,,,home,495.0,pace
+Test # 2262,311158,ben stokes,1,13,4,0,0,0,0.0,25,6,lbw,3,England,v South Africa,Lord's,6-Jul-17,,,,home,495.0,pace
+Test # 2264,311158,ben stokes,0,37,12,0,0,0,-,0,6,caught,2,England,v South Africa,Nottingham,14-Jul-17,,,,home,568.0,pace
+Test # 2264,311158,ben stokes,18,71,44,3,0,3,66.66666666666666,40.9,6,caught,4,England,v South Africa,Nottingham,14-Jul-17,,,,home,568.0,pace
+Test # 2266,311158,ben stokes,112,276,153,9,4,13,53.57142857142857,73.2,6,caught,1,England,v South Africa,The Oval,27-Jul-17,,,,home,523.0,pace
+Test # 2266,311158,ben stokes,31,65,38,2,1,3,45.16129032258064,81.57,6,bowled,3,England,v South Africa,The Oval,27-Jul-17,,,,home,523.0,pace
+Test # 2268,311158,ben stokes,58,143,96,8,0,8,55.172413793103445,60.41,6,bowled,1,England,v South Africa,Manchester,4-Aug-17,,,,home,531.0,pace
+Test # 2268,311158,ben stokes,23,85,54,5,0,5,86.95652173913044,42.59,6,caught,3,England,v South Africa,Manchester,4-Aug-17,,,,home,531.0,pace
+Test # 2270,311158,ben stokes,10,17,14,2,0,2,80.0,71.42,6,caught,1,England,v West Indies,Birmingham,17-Aug-17,,,,home,586.0,pace
+Test # 2271,311158,ben stokes,100,188,124,17,0,17,68.0,80.64,6,caught,1,England,v West Indies,Leeds,25-Aug-17,,,,home,646.0,pace
+Test # 2271,311158,ben stokes,58,136,108,11,0,11,75.86206896551724,53.7,6,caught,3,England,v West Indies,Leeds,25-Aug-17,,,,home,646.0,pace
+Test # 2274,311158,ben stokes,60,124,74,10,0,10,66.66666666666666,81.08,6,bowled,2,England,v West Indies,Lord's,7-Sep-17,,,,home,495.0,pace
+Test # 2274,311158,ben stokes,DNB,-,-,-,-,0,-,-,-,-,4,England,v West Indies,Lord's,7-Sep-17,,,,home,495.0,pace
+Test # 2299,311158,ben stokes,0,10,8,0,0,0,-,0,5,bowled,1,New Zealand,v New Zealand,Auckland,22-Mar-18,,,,away,,
+Test # 2299,311158,ben stokes,66,264,188,6,0,6,36.36363636363637,35.1,5,caught,3,New Zealand,v New Zealand,Auckland,22-Mar-18,,,,away,,
+Test # 2301,311158,ben stokes,25,88,63,4,0,4,64.0,39.68,6,caught,1,New Zealand,v New Zealand,Christchurch,30-Mar-18,,,,away,548.0,pace
+Test # 2301,311158,ben stokes,12,29,21,2,0,2,66.66666666666666,57.14,6,caught,3,New Zealand,v New Zealand,Christchurch,30-Mar-18,,,,away,548.0,pace
+Test # 2304,311158,ben stokes,38,81,64,5,1,6,68.42105263157895,59.37,6,lbw,1,England,v Pakistan,Lord's,24-May-18,,,,home,495.0,pace
+Test # 2304,311158,ben stokes,9,15,10,2,0,2,88.88888888888889,90,6,caught,3,England,v Pakistan,Lord's,24-May-18,,,,home,495.0,pace
+Test # 2314,311158,ben stokes,21,52,41,2,0,2,38.095238095238095,51.21,6,caught,1,England,v India,Birmingham,1-Aug-18,,,,home,586.0,pace
+Test # 2314,311158,ben stokes,6,21,13,0,0,0,0.0,46.15,6,caught,3,England,v India,Birmingham,1-Aug-18,,,,home,586.0,pace
+Test # 2316,311158,ben stokes,10,27,13,2,0,2,80.0,76.92,6,caught,2,England,v India,Nottingham,18-Aug-18,,,,home,568.0,pace
+Test # 2316,311158,ben stokes,62,275,187,6,0,6,38.70967741935484,33.15,5,caught,4,England,v India,Nottingham,18-Aug-18,,,,home,568.0,pace
+Test # 2317,311158,ben stokes,23,102,79,3,0,3,52.17391304347826,29.11,5,lbw,1,England,v India,Southampton,30-Aug-18,,,,home,559.0,pace
+Test # 2317,311158,ben stokes,30,157,110,2,0,2,26.666666666666668,27.27,6,caught,3,England,v India,Southampton,30-Aug-18,,,,home,559.0,pace
+Test # 2318,311158,ben stokes,11,56,40,2,0,2,72.72727272727273,27.5,6,lbw,1,England,v India,The Oval,7-Sep-18,,,,home,523.0,pace
+Test # 2318,311158,ben stokes,37,67,36,5,1,6,70.27027027027027,102.77,6,caught,3,England,v India,The Oval,7-Sep-18,,,,home,523.0,pace
+Test # 2324,311158,ben stokes,7,-,19,1,0,1,57.14285714285714,36.84,5,bowled,1,Sri Lanka,v Sri Lanka,Galle,6-Nov-18,,,,away,518.0,spin
+Test # 2324,311158,ben stokes,62,-,93,4,3,7,54.83870967741935,66.66,5,bowled,3,Sri Lanka,v Sri Lanka,Galle,6-Nov-18,,,,away,518.0,spin
+Test # 2326,311158,ben stokes,19,-,27,2,0,2,42.10526315789473,70.37,3,lbw,1,Sri Lanka,v Sri Lanka,Pallekele,14-Nov-18,,,,away,603.0,spin
+Test # 2326,311158,ben stokes,0,-,2,0,0,0,-,0,5,lbw,3,Sri Lanka,v Sri Lanka,Pallekele,14-Nov-18,,,,away,603.0,spin
+Test # 2329,311158,ben stokes,57,-,88,5,2,7,56.14035087719298,64.77,5,caught,1,Sri Lanka,v Sri Lanka,Colombo (SSC),23-Nov-18,,,,away,484.0,spin
+Test # 2329,311158,ben stokes,42,-,63,4,0,4,38.095238095238095,66.66,5,caught,3,Sri Lanka,v Sri Lanka,Colombo (SSC),23-Nov-18,,,,away,484.0,spin
+Test # 2342,311158,ben stokes,0,27,17,0,0,0,-,0,5,lbw,2,West Indies,v West Indies,Bridgetown,23-Jan-19,,,,away,514.0,spin
+Test # 2342,311158,ben stokes,34,91,82,3,1,4,52.94117647058824,41.46,5,lbw,4,West Indies,v West Indies,Bridgetown,23-Jan-19,,,,away,514.0,spin
+Test # 2344,311158,ben stokes,14,48,23,2,0,2,57.14285714285714,60.86,6,caught,1,West Indies,v West Indies,North Sound,31-Jan-19,,,,away,490.0,spin
+Test # 2344,311158,ben stokes,11,40,24,1,0,1,36.36363636363637,45.83,6,bowled,3,West Indies,v West Indies,North Sound,31-Jan-19,,,,away,490.0,spin
+Test # 2346,311158,ben stokes,79,201,175,8,0,8,40.50632911392405,45.14,6,caught,1,West Indies,v West Indies,Gros Islet,9-Feb-19,,,,away,339.0,spin
+Test # 2346,311158,ben stokes,48*,114,75,4,1,5,45.83333333333333,64,6,not out,3,West Indies,v West Indies,Gros Islet,9-Feb-19,,,,away,339.0,spin
+Test # 2353,311158,ben stokes,50,138,96,8,0,8,64.0,52.08,6,caught,2,England,v Australia,Birmingham,1-Aug-19,,,,home,586.0,pace
+Test # 2353,311158,ben stokes,6,36,28,1,0,1,66.66666666666666,21.42,6,caught,4,England,v Australia,Birmingham,1-Aug-19,,,,home,586.0,pace
+Test # 2355,311158,ben stokes,13,33,22,3,0,3,92.3076923076923,59.09,6,lbw,1,England,v Australia,Lord's,14-Aug-19,,,,home,495.0,pace
+Test # 2355,311158,ben stokes,115*,214,165,11,3,14,53.91304347826087,69.69,5,not out,3,England,v Australia,Lord's,14-Aug-19,,,,home,495.0,pace
+Test # 2357,311158,ben stokes,8,24,13,1,0,1,50.0,61.53,5,caught,2,England,v Australia,Leeds,22-Aug-19,,,,home,646.0,pace
+Test # 2357,311158,ben stokes,135*,330,219,11,8,19,68.14814814814815,61.64,5,not out,4,England,v Australia,Leeds,22-Aug-19,,,,home,646.0,pace
+Test # 2360,311158,ben stokes,26,107,62,3,0,3,46.15384615384615,41.93,6,caught,2,England,v Australia,Manchester,4-Sep-19,,,,home,531.0,pace
+Test # 2360,311158,ben stokes,1,22,17,0,0,0,0.0,5.88,5,caught,4,England,v Australia,Manchester,4-Sep-19,,,,home,531.0,pace
+Test # 2362,311158,ben stokes,20,45,36,2,0,2,40.0,55.55,4,caught,1,England,v Australia,The Oval,12-Sep-19,,,,home,523.0,pace
+Test # 2362,311158,ben stokes,67,149,115,5,2,7,47.76119402985074,58.26,4,bowled,3,England,v Australia,The Oval,12-Sep-19,,,,home,523.0,pace
+Test # 2367,311158,ben stokes,91,194,146,12,0,12,52.74725274725275,62.32,5,caught,1,New Zealand,v New Zealand,Mount Maunganui,21-Nov-19,,,,away,523.0,pace
+Test # 2367,311158,ben stokes,28,103,84,5,0,5,71.42857142857143,33.33,6,bowled,3,New Zealand,v New Zealand,Mount Maunganui,21-Nov-19,,,,away,523.0,pace
+Test # 2371,311158,ben stokes,26,78,59,4,0,4,61.53846153846154,44.06,5,caught,2,New Zealand,v New Zealand,Hamilton,29-Nov-19,,,,away,523.0,pace
+Test # 2377,311158,ben stokes,35,87,46,4,2,6,80.0,76.08,5,caught,2,South Africa,v South Africa,Centurion,26-Dec-19,,,,away,506.0,pace
+Test # 2377,311158,ben stokes,14,72,55,2,0,2,57.14285714285714,25.45,5,bowled,4,South Africa,v South Africa,Centurion,26-Dec-19,,,,away,506.0,pace
+Test # 2379,311158,ben stokes,47,108,77,6,1,7,63.829787234042556,61.03,5,caught,1,South Africa,v South Africa,Cape Town,3-Jan-20,anrich nortje,right_arm_fast,492.0,away,565.0,pace
+Test # 2379,311158,ben stokes,72,75,47,7,3,10,63.888888888888886,153.19,6,caught,3,South Africa,v South Africa,Cape Town,3-Jan-20,keshav maharaj,left_arm_orthodox,639.0,away,565.0,pace
+Test # 2380,311158,ben stokes,120,272,214,12,2,14,50.0,56.07,5,caught,1,South Africa,v South Africa,Gqeberha,16-Jan-20,dane paterson,right_arm_medium_fast,708.0,away,456.0,pace
+Test # 2382,311158,ben stokes,2,13,10,0,0,0,0.0,20,5,caught,1,South Africa,v South Africa,Johannesburg,24-Jan-20,anrich nortje,right_arm_fast,583.0,away,473.0,pace
+Test # 2382,311158,ben stokes,28,28,24,6,0,6,85.71428571428571,116.66,5,caught,3,South Africa,v South Africa,Johannesburg,24-Jan-20,reeza hendricks,right_arm_off,522.0,away,473.0,pace
+Test # 2388,311158,ben stokes,43,127,97,7,0,7,65.11627906976744,44.32,5,caught,1,England,v West Indies,Southampton,8-Jul-20,jason holder,right_arm_medium_fast,522.0,home,559.0,pace
+Test # 2388,311158,ben stokes,46,109,79,6,0,6,52.17391304347826,58.22,5,caught,3,England,v West Indies,Southampton,8-Jul-20,jason holder,right_arm_medium_fast,513.0,home,559.0,pace
+Test # 2389,311158,ben stokes,176,487,356,17,2,19,45.45454545454545,49.43,5,caught,1,England,v West Indies,Manchester,16-Jul-20,kemar roach,right_arm_medium_fast,756.0,home,531.0,pace
+Test # 2389,311158,ben stokes,78*,98,57,4,3,7,43.58974358974359,136.84,1,not out,3,England,v West Indies,Manchester,16-Jul-20,,,327.0,home,531.0,pace
+Test # 2390,311158,ben stokes,20,58,43,2,0,2,40.0,46.51,4,bowled,1,England,v West Indies,Manchester,24-Jul-20,kemar roach,right_arm_medium_fast,566.0,home,531.0,pace
+Test # 2390,311158,ben stokes,DNB,-,-,-,-,0,-,-,-,-,3,England,v West Indies,Manchester,24-Jul-20,,,355.0,home,531.0,pace
+Test # 2391,311158,ben stokes,0,11,7,0,0,0,-,0,4,bowled,2,England,v Pakistan,Manchester,5-Aug-20,mohammad abbas,right_arm_medium_fast,545.0,home,531.0,pace
+Test # 2391,311158,ben stokes,9,33,20,2,0,2,88.88888888888889,45,4,caught,4,England,v Pakistan,Manchester,5-Aug-20,yasir shah,right_arm_leg,446.0,home,531.0,pace
+Test # 2409,311158,ben stokes,82,157,118,10,3,13,70.73170731707317,69.49,5,caught,1,India,v India,Chennai,5-Feb-21,shahbaz nadeem,left_arm_orthodox,915.0,away,540.0,spin
+Test # 2409,311158,ben stokes,7,16,12,1,0,1,57.14285714285714,58.33,5,caught,3,India,v India,Chennai,5-Feb-21,ravichandran ashwin,right_arm_off,370.0,away,540.0,spin
+Test # 2411,311158,ben stokes,18,42,34,1,0,1,22.22222222222222,52.94,5,bowled,2,India,v India,Chennai,13-Feb-21,ravichandran ashwin,right_arm_off,463.0,away,540.0,spin
+Test # 2411,311158,ben stokes,8,52,51,0,0,0,0.0,15.68,6,caught,4,India,v India,Chennai,13-Feb-21,ravichandran ashwin,right_arm_off,450.0,away,540.0,spin
+Test # 2412,311158,ben stokes,6,28,24,1,0,1,66.66666666666666,25,5,lbw,1,India,v India,Ahmedabad,24-Feb-21,axar patel,left_arm_orthodox,257.0,away,308.0,spin
+Test # 2412,311158,ben stokes,25,33,34,3,0,3,48.0,73.52,5,lbw,3,India,v India,Ahmedabad,24-Feb-21,ravichandran ashwin,right_arm_off,130.0,away,308.0,spin
+Test # 2414,311158,ben stokes,55,142,121,6,2,8,65.45454545454545,45.45,5,lbw,1,India,v India,Ahmedabad,4-Mar-21,washington sundar,right_arm_off,570.0,away,308.0,spin
+Test # 2414,311158,ben stokes,2,11,9,0,0,0,0.0,22.22,5,caught,3,India,v India,Ahmedabad,4-Mar-21,axar patel,left_arm_orthodox,135.0,away,308.0,spin
+Test # 2440,311158,ben stokes,5,37,21,1,0,1,80.0,23.8,5,caught,1,Australia,v Australia,Brisbane,8-Dec-21,patt cummins,right_arm_fast,572.0,away,472.0,pace
+Test # 2440,311158,ben stokes,14,74,49,3,0,3,85.71428571428571,28.57,5,caught,3,Australia,v Australia,Brisbane,8-Dec-21,patt cummins,right_arm_fast,317.0,away,472.0,pace
+Test # 2441,311158,ben stokes,34,145,98,3,1,4,52.94117647058824,34.69,5,bowled,2,Australia,v Australia,Adelaide,16-Dec-21,cameroon green,right_arm_medium_fast,709.0,away,491.0,pace
+Test # 2441,311158,ben stokes,12,110,77,1,0,1,33.33333333333333,15.58,5,lbw,4,Australia,v Australia,Adelaide,16-Dec-21,nathan lyon,right_arm_off,422.0,away,491.0,pace
+Test # 2442,311158,ben stokes,25,89,60,2,1,3,56.00000000000001,41.66,5,caught,1,Australia,v Australia,Melbourne,26-Dec-21,cameroon green,right_arm_medium_fast,452.0,away,260.0,pace
+Test # 2442,311158,ben stokes,11,27,16,2,0,2,72.72727272727273,68.75,6,bowled,3,Australia,v Australia,Melbourne,26-Dec-21,mitchell starc,left_arm_fast,68.0,away,260.0,pace
+Test # 2446,311158,ben stokes,66,150,91,9,1,10,63.63636363636363,72.52,5,lbw,2,Australia,v Australia,Sydney,5-Jan-22,nathan lyon,right_arm_off,710.0,away,622.0,pace
+Test # 2446,311158,ben stokes,60,174,123,10,1,11,76.66666666666667,48.78,5,caught,4,Australia,v Australia,Sydney,5-Jan-22,nathan lyon,right_arm_off,535.0,away,622.0,pace
+Test # 2449,311158,ben stokes,4,20,11,1,0,1,100.0,36.36,5,caught,2,Australia,v Australia,Hobart,14-Jan-22,mitchell starc,left_arm_fast,491.0,away,385.0,pace
+Test # 2449,311158,ben stokes,5,26,15,0,0,0,0.0,33.33,5,caught,4,Australia,v Australia,Hobart,14-Jan-22,mitchell starc,left_arm_fast,279.0,away,385.0,pace
+Test # 2454,311158,ben stokes,36,151,95,4,0,4,44.44444444444444,37.89,5,bowled,1,West Indies,v West Indies,North Sound,8-Mar-22,jayden seales,right_arm_medium_fast,686.0,away,490.0,spin
+Test # 2454,311158,ben stokes,13,17,13,2,0,2,61.53846153846154,100,5,caught,3,West Indies,v West Indies,North Sound,8-Mar-22,kemar roach,right_arm_medium_fast,496.0,away,490.0,spin
+Test # 2457,311158,ben stokes,120,190,128,11,6,17,66.66666666666666,93.75,5,caught,1,West Indies,v West Indies,Bridgetown,16-Mar-22,kraigg brathwaite,right_arm_off,918.0,away,514.0,spin
+Test # 2457,311158,ben stokes,19,29,18,1,1,2,52.63157894736842,105.55,5,caught,3,West Indies,v West Indies,Bridgetown,16-Mar-22,kemar roach,right_arm_medium_fast,320.0,away,514.0,spin
+Test # 2459,311158,ben stokes,2,25,17,0,0,0,0.0,11.76,5,caught,1,West Indies,v West Indies,St George's,24-Mar-22,alzarri joseph,right_arm_fast,501.0,away,380.0,spin
+Test # 2459,311158,ben stokes,4,33,18,0,0,0,0.0,22.22,5,caught,3,West Indies,v West Indies,St George's,24-Mar-22,kyle mayers,right_arm_medium_fast,148.0,away,380.0,spin
+Test # 2464,311158,ben stokes,1,9,9,0,0,0,0.0,11.11,6,caught,2,England,v New Zealand,Lord's,2-Jun-22,tim southee,right_arm_medium_fast,273.0,home,495.0,pace
+Test # 2464,311158,ben stokes,54,142,110,5,3,8,70.37037037037037,49.09,6,caught,4,England,v New Zealand,Lord's,2-Jun-22,kyle jamison,right_arm_medium_fast,564.0,home,495.0,pace
+Test # 2465,311158,ben stokes,46,45,33,6,2,8,78.26086956521739,139.39,6,caught,2,England,v New Zealand,Nottingham,10-Jun-22,michael bracewell,right_arm_off,1092.0,home,568.0,pace
+Test # 2465,311158,ben stokes,75*,125,70,10,4,14,85.33333333333334,107.14,6,not out,4,England,v New Zealand,Nottingham,10-Jun-22,,,583.0,home,568.0,pace
+Test # 2467,311158,ben stokes,18,23,13,2,1,3,77.77777777777779,138.46,6,caught,2,England,v New Zealand,Leeds,23-Jun-22,neil wagner,left_arm_medium_fast,689.0,home,646.0,pace
+Test # 2467,311158,ben stokes,DNB,-,-,-,-,0,-,-,-,-,4,England,v New Zealand,Leeds,23-Jun-22,,,622.0,home,646.0,pace
+Test # 2470,311158,ben stokes,25,73,36,3,0,3,48.0,69.44,7,caught,2,England,v India,Birmingham,1-Jul-22,shardul thakur,right_arm_medium_fast,700.0,home,586.0,pace
+Test # 2470,311158,ben stokes,DNB,-,-,-,-,0,-,-,-,-,4,England,v India,Birmingham,1-Jul-22,,,623.0,home,586.0,pace
+Test # 2474,311158,ben stokes,20,43,30,4,0,4,80.0,66.66,6,caught,1,England,v South Africa,Lord's,17-Aug-22,anrich nortje,right_arm_fast,491.0,home,495.0,pace
+Test # 2474,311158,ben stokes,20,65,28,2,0,2,40.0,71.42,6,caught,3,England,v South Africa,Lord's,17-Aug-22,kagiso rabada,right_arm_fast,566.0,home,495.0,pace
+Test # 2475,311158,ben stokes,103,231,163,6,3,9,40.77669902912621,63.19,6,caught,2,England,v South Africa,Manchester,25-Aug-22,kagiso rabada,right_arm_fast,179.0,home,531.0,pace
+Test # 2476,311158,ben stokes,6,21,9,1,0,1,66.66666666666666,66.66,6,caught,2,England,v South Africa,The Oval,8-Sep-22,anrich nortje,right_arm_fast,276.0,home,523.0,pace
+Test # 2476,311158,ben stokes,DNB,-,-,-,-,0,-,-,-,-,4,England,v South Africa,The Oval,8-Sep-22,,,299.0,home,523.0,pace
+Test # 2478,311158,ben stokes,41,30,18,6,2,8,87.8048780487805,227.77,6,bowled,1,Pakistan,v Pakistan,Rawalpindi,1-Dec-22,naseem shah,right_arm_fast,1236.0,away,545.0,spin
+Test # 2478,311158,ben stokes,0,5,3,0,0,0,-,0,6,caught,3,Pakistan,v Pakistan,Rawalpindi,1-Dec-22,zahid mahmood,right_arm_leg,532.0,away,545.0,spin
+Test # 2480,311158,ben stokes,30,51,38,3,1,4,60.0,78.94,6,bowled,1,Pakistan,v Pakistan,Multan,9-Dec-22,abrar ahmed,right_arm_leg,483.0,away,504.0,spin
+Test # 2480,311158,ben stokes,41,84,51,1,1,2,24.390243902439025,80.39,7,caught,3,Pakistan,v Pakistan,Multan,9-Dec-22,mohammad nawaz,left_arm_orthodox,603.0,away,504.0,spin
+Test # 2483,311158,ben stokes,26,50,33,4,0,4,61.53846153846154,78.78,6,run out,2,Pakistan,v Pakistan,Karachi,17-Dec-22,,,658.0,away,657.0,spin
+Test # 2483,311158,ben stokes,35*,52,43,3,0,3,34.285714285714285,81.39,4,not out,4,Pakistan,v Pakistan,Karachi,17-Dec-22,,,386.0,away,657.0,spin
+Test # 2492,311158,ben stokes,19,49,28,3,0,3,63.1578947368421,67.85,6,caught,1,New Zealand,v New Zealand,Mount Maunganui,16-Feb-23,scott kuggeleijn,right_arm_medium_fast,631.0,away,523.0,pace
+Test # 2492,311158,ben stokes,31,48,33,3,2,5,77.41935483870968,93.93,8,stumped,3,New Zealand,v New Zealand,Mount Maunganui,16-Feb-23,michael bracewell,right_arm_off,500.0,away,523.0,pace
+Test # 2494,311158,ben stokes,27,33,28,5,0,5,74.07407407407408,96.42,6,caught,1,New Zealand,v New Zealand,Wellington,24-Feb-23,neil wagner,left_arm_medium_fast,644.0,away,533.0,pace
+Test # 2494,311158,ben stokes,33,149,116,6,0,6,72.72727272727273,28.44,7,caught,4,New Zealand,v New Zealand,Wellington,24-Feb-23,neil wagner,left_arm_medium_fast,739.0,away,533.0,pace
+Test # 2504,311158,ben stokes,DNB,-,-,-,-,0,-,-,-,-,2,England,v Ireland,Lord's,1-Jun-23,,,,home,495.0,pace
+Test # 2504,311158,ben stokes,DNB,-,-,-,-,0,-,-,-,-,4,England,v Ireland,Lord's,1-Jun-23,,,,home,495.0,pace
+Test # 2507,311158,ben stokes,1,6,8,0,0,0,0.0,12.5,6,caught,1,England,v Australia,Birmingham,16-Jun-23,josh hazlewood,right_arm_medium_fast,779.0,home,586.0,pace
+Test # 2507,311158,ben stokes,43,115,66,5,0,5,46.51162790697674,65.15,6,lbw,3,England,v Australia,Birmingham,16-Jun-23,patt cummins,right_arm_fast,555.0,home,586.0,pace
+Test # 2508,311158,ben stokes,17,63,58,1,0,1,23.52941176470588,29.31,6,caught,2,England,v Australia,Lord's,28-Jun-23,mitchell starc,left_arm_fast,741.0,home,495.0,pace
+Test # 2508,311158,ben stokes,155,300,214,9,9,18,58.06451612903226,72.42,6,caught,4,England,v Australia,Lord's,28-Jun-23,josh hazlewood,right_arm_medium_fast,606.0,home,495.0,pace
+Test # 2509,311158,ben stokes,80,166,108,6,5,11,67.5,74.07,6,caught,2,England,v Australia,Leeds,6-Jul-23,todd murphy,right_arm_off,500.0,home,646.0,pace
+Test # 2509,311158,ben stokes,13,25,15,2,0,2,61.53846153846154,86.66,6,caught,4,England,v Australia,Leeds,6-Jul-23,mitchell starc,left_arm_fast,478.0,home,646.0,pace
+Test # 2512,311158,ben stokes,51,101,74,5,0,5,39.21568627450981,68.91,6,bowled,2,England,v Australia,Manchester,19-Jul-23,patt cummins,right_arm_fast,909.0,home,531.0,pace
+Test # 2515,311158,ben stokes,3,18,16,0,0,0,0.0,18.75,6,bowled,1,England,v Australia,The Oval,27-Jul-23,mitchell starc,left_arm_fast,578.0,home,523.0,pace
+Test # 2515,311158,ben stokes,42,101,67,3,1,4,42.857142857142854,62.68,3,caught,3,England,v Australia,The Oval,27-Jul-23,todd murphy,right_arm_off,729.0,home,523.0,pace
+Test # 2525,311158,ben stokes,70,122,88,6,3,9,60.0,79.54,6,bowled,1,India,v India,Hyderabad,25-Jan-24,jasprit bumrah,right_arm_fast,682.0,away,652.0,spin
+Test # 2525,311158,ben stokes,6,31,33,0,0,0,0.0,18.18,6,bowled,3,India,v India,Hyderabad,25-Jan-24,ravichandran ashwin,right_arm_off,622.0,away,652.0,spin
+Test # 2526,311158,ben stokes,47,98,54,5,1,6,55.319148936170215,87.03,6,bowled,2,India,v India,Visakhapatnam,2-Feb-24,jasprit bumrah,right_arm_fast,649.0,away,598.0,spin
+Test # 2526,311158,ben stokes,11,49,29,1,0,1,36.36363636363637,37.93,7,run out,4,India,v India,Visakhapatnam,2-Feb-24,,,547.0,away,598.0,spin
+Test # 2530,311158,ben stokes,41,106,89,6,0,6,58.536585365853654,46.06,6,caught,2,India,v India,Rajkot,15-Feb-24,ravindra jadeja,left_arm_orthodox,764.0,away,658.0,spin
+Test # 2530,311158,ben stokes,15,53,39,1,0,1,26.666666666666668,38.46,6,lbw,4,India,v India,Rajkot,15-Feb-24,kuldeep yadav,left_arm_unorthodox,552.0,away,658.0,spin
+Test # 2531,311158,ben stokes,3,10,6,0,0,0,0.0,50,6,lbw,1,India,v India,Ranchi,23-Feb-24,ravindra jadeja,left_arm_orthodox,660.0,away,498.0,spin
+Test # 2531,311158,ben stokes,4,17,13,0,0,0,0.0,30.76,6,bowled,3,India,v India,Ranchi,23-Feb-24,kuldeep yadav,left_arm_unorthodox,337.0,away,498.0,spin
+Test # 2534,311158,ben stokes,0,12,6,0,0,0,-,0,6,lbw,1,India,v India,Dharamsala,7-Mar-24,kuldeep yadav,left_arm_unorthodox,695.0,away,445.0,spin
+Test # 2534,311158,ben stokes,2,17,10,0,0,0,0.0,20,6,bowled,3,India,v India,Dharamsala,7-Mar-24,ravichandran ashwin,right_arm_off,195.0,away,445.0,spin
+Test # 2538,311158,ben stokes,4,19,11,0,0,0,0.0,36.36,6,bowled,2,England,v West Indies,Lord's,10-Jul-24,gudakesh motie,left_arm_orthodox,492.0,home,495.0,pace
+Test # 2539,311158,ben stokes,69,121,104,8,0,8,46.3768115942029,66.34,6,caught,1,England,v West Indies,Nottingham,18-Jul-24,kavem hodge,left_arm_orthodox,873.0,home,568.0,pace
+Test # 2539,311158,ben stokes,8,22,19,1,0,1,50.0,42.1,6,caught,3,England,v West Indies,Nottingham,18-Jul-24,jayden seales,right_arm_medium_fast,568.0,home,568.0,pace
+Test # 2541,311158,ben stokes,54,105,69,5,1,6,48.148148148148145,78.26,7,caught,2,England,v West Indies,Birmingham,26-Jul-24,alzarri joseph,right_arm_fast,658.0,home,586.0,pace
+Test # 2541,311158,ben stokes,57*,36,28,9,2,11,84.21052631578947,203.57,1,not out,4,England,v West Indies,Birmingham,26-Jul-24,,,262.0,home,586.0,pace
+Test # 2554,311158,ben stokes,1,5,5,0,0,0,0.0,20,6,caught,2,Pakistan,v Pakistan,Multan,15-Oct-24,noman ali,left_arm_orthodox,657.0,away,504.0,spin
+Test # 2554,311158,ben stokes,37,52,36,4,0,4,43.24324324324324,102.77,6,stumped,4,Pakistan,v Pakistan,Multan,15-Oct-24,noman ali,left_arm_orthodox,365.0,away,504.0,spin
+Test # 2558,311158,ben stokes,12,24,22,1,0,1,33.33333333333333,54.54,6,caught,1,Pakistan,v Pakistan,Rawalpindi,24-Oct-24,sajid khan,right_arm_off,611.0,away,545.0,spin
+Test # 2558,311158,ben stokes,3,6,9,0,0,0,0.0,33.33,6,lbw,3,Pakistan,v Pakistan,Rawalpindi,24-Oct-24,noman ali,left_arm_orthodox,149.0,away,545.0,spin
+Test # 2564,311158,ben stokes,80,236,146,9,0,9,45.0,54.79,7,caught,2,New Zealand,v New Zealand,Christchurch,28-Nov-24,matt henry,right_arm_medium_fast,847.0,away,548.0,pace
+Test # 2564,311158,ben stokes,DNB,-,-,-,-,0,-,-,-,-,4,New Zealand,v New Zealand,Christchurch,28-Nov-24,,,358.0,away,548.0,pace
+Test # 2567,311158,ben stokes,2,14,15,0,0,0,0.0,13.33,7,caught,1,New Zealand,v New Zealand,Wellington,6-Dec-24,will o'rourke,right_arm_medium_fast,405.0,away,533.0,pace
+Test # 2567,311158,ben stokes,49*,66,42,1,2,3,32.6530612244898,116.66,7,not out,3,New Zealand,v New Zealand,Wellington,6-Dec-24,,,686.0,away,533.0,pace
+Test # 2569,311158,ben stokes,27,69,43,5,0,5,74.07407407407408,62.79,7,lbw,2,New Zealand,v New Zealand,Hamilton,14-Dec-24,mitchell santner,left_arm_orthodox,490.0,away,523.0,pace
+Test # 2569,311158,ben stokes,absent,-,-,-,-,0,-,-,-,-,4,New Zealand,v New Zealand,Hamilton,14-Dec-24,,,687.0,away,523.0,pace
+Test # 2584,311158,ben stokes,9,27,13,1,0,1,44.44444444444444,69.23,6,caught,1,England,v Zimbabwe,Nottingham,22-May-25,blessing muzarabani,right_arm_medium_fast,830.0,home,568.0,pace
+Test # 2587,311158,ben stokes,20,58,52,3,0,3,60.0,38.46,6,caught,2,England,v India,Leeds,20-Jun-25,mohammed siraj,right_arm_medium_fast,936.0,home,646.0,pace
+Test # 2587,311158,ben stokes,33,53,51,4,0,4,48.484848484848484,64.7,6,caught,4,England,v India,Leeds,20-Jun-25,ravindra jadeja,left_arm_orthodox,737.0,home,646.0,pace
+Test # 2591,311158,ben stokes,0,1,1,0,0,0,-,0,6,caught,2,England,v India,Birmingham,2-Jul-25,mohammed siraj,right_arm_medium_fast,994.0,home,586.0,pace
+Test # 2591,311158,ben stokes,33,94,73,6,0,6,72.72727272727273,45.2,6,lbw,4,England,v India,Birmingham,2-Jul-25,washington sundar,right_arm_off,698.0,home,586.0,pace
+Test # 2594,311158,ben stokes,44,128,110,4,0,4,36.36363636363637,40,6,bowled,1,England,v India,Lord's,10-Jul-25,jasprit bumrah,right_arm_fast,774.0,home,495.0,pace
+Test # 2594,311158,ben stokes,33,137,96,3,0,3,36.36363636363637,34.37,6,bowled,3,England,v India,Lord's,10-Jul-25,washington sundar,right_arm_off,362.0,home,495.0,pace
+Test # 2596,311158,ben stokes,141,329,198,11,3,14,43.97163120567376,71.21,6,caught,2,England,v India,Manchester,23-Jul-25,ravindra jadeja,left_arm_orthodox,1027.0,home,531.0,pace

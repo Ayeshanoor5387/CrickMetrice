@@ -1,0 +1,42 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Country_x,Ground,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2471,36.0,422871,prabath jayasuriya,3,118,6,3.27,4,1,v Australia,Sri Lanka,Galle,08-Jul-22,,"right_hand , left_hand , right_hand , left_hand , left_hand , right_hand",918,home,Sri Lanka,518,spin
+Test # 2471,16.0,422871,prabath jayasuriya,2,59,6,3.68,4,3,v Australia,Sri Lanka,Galle,08-Jul-22,,"left_hand ,right_hand , right_hand ,right_hand , left_hand ,right_hand",151,home,Sri Lanka,518,spin
+Test # 2472,39.0,422871,prabath jayasuriya,10,82,5,2.1,3,2,v Pakistan,Sri Lanka,Galle,16-Jul-22,"abdullah shafique , azhar ali , salman agha ,mohammad nawaz , shaheen shah afridi","right_hand , right_hand ,right_hand , left_hand , left_hand",440,home,Sri Lanka,518,spin
+Test # 2472,56.2,422871,prabath jayasuriya,10,135,4,2.39,2,4,v Pakistan,Sri Lanka,Galle,16-Jul-22,"azhar ali ,babar azam ,, mohammad rizwan, salman agha","right_hand , right_hand ,right_hand , right_hand",681,home,Sri Lanka,518,spin
+Test # 2473,37.0,422871,prabath jayasuriya,10,80,3,2.16,2,2,v Pakistan,Sri Lanka,Galle,24-Jul-22,"babar azam ,salman agha ,hasan ali","right_hand , right_hand ,right_hand",609,home,Sri Lanka,518,spin
+Test # 2473,32.0,422871,prabath jayasuriya,5,117,5,3.65,2,4,v Pakistan,Sri Lanka,Galle,24-Jul-22,"abdullah shafique, babar azam, mohammad rizwan, salman agha ,yasir shah","right_hand , right_hand ,right_hand , right_hand ,right_hand",621,home,Sri Lanka,518,spin
+Test # 2498,10.0,422871,prabath jayasuriya,1,46,1,4.6,6,2,v New Zealand,New Zealand,Christchurch,09-Mar-23,,left_hand,728,away,New Zealand,548,pace
+Test # 2498,19.0,422871,prabath jayasuriya,1,92,2,4.84,3,4,v New Zealand,New Zealand,Christchurch,09-Mar-23,,"left_hand , left_hand",587,away,New Zealand,548,pace
+Test # 2500,21.0,422871,prabath jayasuriya,1,86,1,4.09,5,1,v New Zealand,New Zealand,Wellington,17-Mar-23,,right_hand,744,away,New Zealand,533,pace
+Test # 2502,23.0,422871,prabath jayasuriya,10,52,7,2.26,3,2,v Ireland,Sri Lanka,Galle,16-Apr-23,,"right_hand , right_hand ,right_hand , right_hand ,right_hand ,right_hand ,right_hand",734,home,Sri Lanka,518,spin
+Test # 2502,24.1,422871,prabath jayasuriya,6,56,3,2.31,1,3,v Ireland,Sri Lanka,Galle,16-Apr-23,,"right_hand , right_hand ,right_hand",168,home,Sri Lanka,518,spin
+Test # 2503,58.3,422871,prabath jayasuriya,13,174,5,2.97,3,1,v Ireland,Sri Lanka,Galle,24-Apr-23,,"right_hand , right_hand ,right_hand , left_hand ,right_hand",1196,home,Sri Lanka,518,spin
+Test # 2503,32.0,422871,prabath jayasuriya,9,88,2,2.75,2,3,v Ireland,Sri Lanka,Galle,24-Apr-23,,"right_hand , right_hand",202,home,Sri Lanka,518,spin
+Test # 2511,35.0,422871,prabath jayasuriya,3,145,3,4.14,3,2,v Pakistan,Sri Lanka,Galle,16-Jul-23,"abdullah shafique , babar azam , sarfaraz ahmed","right_hand , right_hand ,right_hand",773,home,Sri Lanka,518,spin
+Test # 2511,14.5,422871,prabath jayasuriya,0,56,4,3.77,3,4,v Pakistan,Sri Lanka,Galle,16-Jul-23,"abdullah shafique , shan masood ,babar azam , sarfaraz ahmed","right_hand , left_hand ,right_hand , right_hand",412,home,Sri Lanka,518,spin
+Test # 2514,53.0,422871,prabath jayasuriya,11,194,2,3.66,4,2,v Pakistan,Sri Lanka,Colombo (SSC),24-Jul-23,"abdullah shafique , babar azam","right_hand , right_hand",742,home,Sri Lanka,484,spin
+Test # 2527,25.0,422871,prabath jayasuriya,7,67,3,2.68,4,1,v Afghanistan,Sri Lanka,Colombo (SSC),02-Feb-24,,"right_hand , right_hand ,right_hand",634,home,Sri Lanka,484,spin
+Test # 2527,47.0,422871,prabath jayasuriya,10,107,5,2.27,4,3,v Afghanistan,Sri Lanka,Colombo (SSC),02-Feb-24,,"right_hand , left_hand ,right_hand , right_hand ,right_hand",352,home,Sri Lanka,484,spin
+Test # 2536,7.0,422871,prabath jayasuriya,1,33,0,4.71,4,2,v Bangladesh,Bangladesh,Sylhet,22-Mar-24,,,468,away,Bangladesh,543,spin
+Test # 2536,9.0,422871,prabath jayasuriya,1,37,0,4.11,4,4,v Bangladesh,Bangladesh,Sylhet,22-Mar-24,,,600,away,Bangladesh,543,spin
+Test # 2537,24.0,422871,prabath jayasuriya,4,65,2,2.7,4,2,v Bangladesh,Bangladesh,Chattogram,30-Mar-24,,"left_hand ,right_hand",709,away,Bangladesh,520,spin
+Test # 2537,27.0,422871,prabath jayasuriya,2,99,2,3.66,4,4,v Bangladesh,Bangladesh,Chattogram,30-Mar-24,,"right_hand , left_hand",475,away,Bangladesh,520,spin
+Test # 2545,31.0,422871,prabath jayasuriya,5,85,3,2.74,2,2,v England,England,Manchester,21-Aug-24,,"right_hand , right_hand ,right_hand",594,away,England,531,pace
+Test # 2545,25.2,422871,prabath jayasuriya,4,98,2,3.86,3,4,v England,England,Manchester,21-Aug-24,,"right_hand ,right_hand",531,away,England,531,pace
+Test # 2546,29.0,422871,prabath jayasuriya,2,96,1,3.31,4,1,v England,England,Lord's,29-Aug-24,,left_hand,623,away,England,495,pace
+Test # 2546,20.0,422871,prabath jayasuriya,2,105,2,5.25,4,3,v England,England,Lord's,29-Aug-24,,"right_hand ,right_hand",543,away,England,495,pace
+Test # 2549,40.0,422871,prabath jayasuriya,5,136,4,3.4,5,2,v New Zealand,Sri Lanka,Galle,18-Sept-24,,"left_hand , left_hand  , left_hand , right_hand",645,home,Sri Lanka,518,spin
+Test # 2549,30.4,422871,prabath jayasuriya,7,68,5,2.21,3,4,v New Zealand,Sri Lanka,Galle,18-Sept-24,,"right_hand , left_hand ,right_hand , right_hand ,right_hand",520,home,Sri Lanka,518,spin
+Test # 2551,18.0,422871,prabath jayasuriya,6,42,6,2.33,3,2,v New Zealand,Sri Lanka,Galle,26-Sept-24,,"left_hand , right_hand , right_hand ,right_hand , right_hand ,right_hand",690,home,Sri Lanka,518,spin
+Test # 2551,34.0,422871,prabath jayasuriya,2,139,3,4.08,2,3,v New Zealand,Sri Lanka,Galle,26-Sept-24,,"right_hand ,right_hand , left_hand",360,home,Sri Lanka,518,spin
+Test # 2563,5.0,422871,prabath jayasuriya,1,24,2,4.8,5,1,v South Africa,South Africa,Durban,27-Nov-24,,"right_hand ,right_hand",233,away,South Africa,450,pace
+Test # 2563,40.0,422871,prabath jayasuriya,2,132,2,3.3,4,3,v South Africa,South Africa,Durban,27-Nov-24,,"left_hand , right_hand",648,away,South Africa,450,pace
+Test # 2566,31.0,422871,prabath jayasuriya,4,84,1,2.7,4,1,v South Africa,South Africa,Gqeberha,05-Dec-24,,right_hand,686,away,South Africa,456,pace
+Test # 2566,34.0,422871,prabath jayasuriya,2,129,5,3.79,4,3,v South Africa,South Africa,Gqeberha,05-Dec-24,,"left_hand  , left_hand , right_hand , right_hand ,right_hand",555,away,South Africa,456,pace
+Test # 2579,60.0,422871,prabath jayasuriya,8,193,3,3.21,3,1,v Australia,Sri Lanka,Galle,29-Jan-25,,"left_hand , left_hand , right_hand",819,home,Sri Lanka,518,spin
+Test # 2580,38.0,422871,prabath jayasuriya,6,151,5,3.97,4,2,v Australia,Sri Lanka,Galle,06-Feb-25,,"right_hand,  right_hand, left_hand ,  right_hand, left_hand",671,home,Sri Lanka,518,spin
+Test # 2580,6.0,422871,prabath jayasuriya,1,20,1,3.33,3,4,v Australia,Sri Lanka,Galle,06-Feb-25,,left_hand,306,home,Sri Lanka,518,spin
+Test # 2586,48.0,422871,prabath jayasuriya,2,154,0,3.2,4,1,v Bangladesh,Sri Lanka,Galle,17-Jun-25,,,980,home,Sri Lanka,518,spin
+Test # 2586,29.0,422871,prabath jayasuriya,3,92,1,3.17,2,3,v Bangladesh,Sri Lanka,Galle,17-Jun-25,,right_hand,357,home,Sri Lanka,518,spin
+Test # 2588,11.0,422871,prabath jayasuriya,0,36,0,3.27,4,1,v Bangladesh,Sri Lanka,Colombo (SSC),25-Jun-25,,,705,home,Sri Lanka,484,spin
+Test # 2588,18.0,422871,prabath jayasuriya,2,56,5,3.11,3,3,v Bangladesh,Sri Lanka,Colombo (SSC),25-Jun-25,,"left_hand ,  right_hand, right_hand, right_hand, left_hand",133,home,Sri Lanka,484,spin

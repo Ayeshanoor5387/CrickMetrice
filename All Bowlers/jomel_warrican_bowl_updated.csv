@@ -1,0 +1,42 @@
+Test ID,Overs,Player ID,Player Name,Mdns,Runs,Wkts,Econ,Pos,Inns,Opposition,Country_x,Ground,Start Date,Victim Name(s),Victim Type(s),Total Runs,Home/Away,Country_y,Average Runs_x,pace/spin
+Test # 2182,20,432214,jomel warrican,2,67,4,3.35,4,1,v Sri Lanka,Sri Lanka,Colombo (PSS),22-Oct-15,,,,away,,,
+Test # 2182,25,432214,jomel warrican,2,62,2,2.48,4,3,v Sri Lanka,Sri Lanka,Colombo (PSS),22-Oct-15,,,,away,,,
+Test # 2193,28,432214,jomel warrican,1,158,3,5.64,5,1,v Australia,Austrailia,Hobart,10-Dec-15,,,,away,Australia,385.0,pace
+Test # 2195,26,432214,jomel warrican,2,113,0,4.34,5,1,v Australia,Austrailia,Melbourne,26-Dec-15,,,,away,Australia,260.0,pace
+Test # 2195,8,432214,jomel warrican,0,47,0,5.87,5,3,v Australia,Austrailia,Melbourne,26-Dec-15,,,,away,Australia,260.0,pace
+Test # 2198,15,432214,jomel warrican,1,62,2,4.13,4,2,v Australia,Austrailia,Sydney,3-Jan-16,,,,away,Australia,622.0,pace
+Test # 2321,31,432214,jomel warrican,7,84,2,2.7,3,2,v India,India,Hyderabad,12-Oct-18,,,,away,India,652.0,spin
+Test # 2321,4,432214,jomel warrican,0,17,0,4.25,2,4,v India,India,Hyderabad,12-Oct-18,,,,away,India,652.0,spin
+Test # 2328,21.4,432214,jomel warrican,6,62,4,2.86,4,1,v Bangladesh,Bangladesh,Chattogram,22-Nov-18,,,,away,Bangladesh,520.0,spin
+Test # 2328,16,432214,jomel warrican,2,43,2,2.68,2,3,v Bangladesh,Bangladesh,Chattogram,22-Nov-18,,,,away,Bangladesh,520.0,spin
+Test # 2331,38,432214,jomel warrican,5,91,2,2.39,4,1,v Bangladesh,Bangladesh,Mirpur,30-Nov-18,,,,away,Bangladesh,480.0,spin
+Test # 2370,13,432214,jomel warrican,1,35,1,2.69,4,1,v Afghanistan,India,Lucknow,27-Nov-19,,,,away,,,
+Test # 2370,12,432214,jomel warrican,3,31,0,2.58,3,3,v Afghanistan,India,Lucknow,27-Nov-19,,,,away,,,
+Test # 2407,48,432214,jomel warrican,8,133,4,2.77,5,1,v Bangladesh,Bangladesh,Chattogram,3-Feb-21,,"left_ hand _bat,right_ hand _bat,left_ hand_ bat,right _hand_ bat",689.0,away,Bangladesh,520.0,spin
+Test # 2407,17.5,432214,jomel warrican,0,57,3,3.19,4,3,v Bangladesh,Bangladesh,Chattogram,3-Feb-21,,,618.0,away,Bangladesh,520.0,spin
+Test # 2410,13,432214,jomel warrican,2,48,0,3.69,5,2,v Bangladesh,Bangladesh,Mirpur,11-Feb-21,,,705.0,away,Bangladesh,480.0,spin
+Test # 2410,16.3,432214,jomel warrican,4,47,3,2.84,4,4,v Bangladesh,Bangladesh,Mirpur,11-Feb-21,,"right _hand_ bat,left_ hand_ bat,right _hand_ bat",330.0,away,Bangladesh,480.0,spin
+Test # 2430,1,432214,jomel warrican,0,4,0,4,6,1,v Pakistan,West Indies,Kingston,12-Aug-21,,,470.0,home,West Indies,382.0,spin
+Test # 2430,7,432214,jomel warrican,2,28,0,4,5,3,v Pakistan,West Indies,Kingston,12-Aug-21,,,371.0,home,West Indies,382.0,spin
+Test # 2434,32,432214,jomel warrican,5,87,3,2.71,5,1,v Sri Lanka,Sri Lanka,Galle,21-Nov-21,,"right _hand_bat,right _hand_bat,right _hand_bat",616.0,away,Sri Lanka,518.0,spin
+Test # 2434,9,432214,jomel warrican,1,42,2,4.66,4,3,v Sri Lanka,Sri Lanka,Galle,21-Nov-21,,"right _hand_ bat,right _hand_ bat,",351.0,away,Sri Lanka,518.0,spin
+Test # 2437,18.3,432214,jomel warrican,5,50,4,2.7,6,1,v Sri Lanka,Sri Lanka,Galle,29-Nov-21,,"right _hand _bat,right _hand _bat,right _hand _bat,right _hand _bat,",457.0,away,Sri Lanka,518.0,spin
+Test # 2437,29,432214,jomel warrican,5,76,0,2.62,3,3,v Sri Lanka,Sri Lanka,Galle,29-Nov-21,,,477.0,away,Sri Lanka,518.0,spin
+Test # 2510,45,432214,jomel warrican,4,106,1,2.35,4,2,v India,West Indies,Roseau,12-Jul-23,,"right _hand _bat,",571.0,home,West Indies,345.0,spin
+Test # 2513,39,432214,jomel warrican,7,89,3,2.28,4,1,v India,West Indies,Port of Spain,20-Jul-23,,"right _hand _bat,right _hand _bat,right _hand _bat,",693.0,home,West Indies,478.0,spin
+Test # 2513,6,432214,jomel warrican,0,36,1,6,5,3,v India,West Indies,Port of Spain,20-Jul-23,,left _hand _bat,257.0,home,West Indies,478.0,spin
+Test # 2542,22,432214,jomel warrican,2,69,4,3.13,5,1,v South Africa,West Indies,Port of Spain,7-Aug-24,,"left _hand _bat,right _hand_ bat,right _hand_ bat,left _hand _bat",590.0,home,West Indies,478.0,spin
+Test # 2542,9,432214,jomel warrican,0,57,2,6.33,2,3,v South Africa,West Indies,Port of Spain,7-Aug-24,,"left _hand _bat,right _hand_ bat",374.0,home,West Indies,478.0,spin
+Test # 2543,8,432214,jomel warrican,1,19,0,2.37,4,1,v South Africa,West Indies,Providence,15-Aug-24,,,304.0,home,West Indies,386.0,spin
+Test # 2543,9,432214,jomel warrican,2,21,2,2.33,5,3,v South Africa,West Indies,Providence,15-Aug-24,,"left _hand _bat,right _hand_bat",468.0,home,West Indies,386.0,spin
+Test # 2577,20.5,432214,jomel warrican,3,69,3,3.31,5,1,v Pakistan,Pakistan,Multan,17-Jan-25,"salman ali agha,sajid khan,khurram shahzad","right_hand_bat,right_hand_bat,right_hand_bat,",367.0,away,Pakistan,504.0,spin
+Test # 2577,18,432214,jomel warrican,3,32,7,1.77,4,3,v Pakistan,Pakistan,Multan,17-Jan-25,"kamran ghulam,saud shakeel,noma ali","right_hand_bat,left_hand_bat,left_hand_bat,",280.0,away,Pakistan,504.0,spin
+Test # 2578,17,432214,jomel warrican,4,43,4,2.52,3,2,v Pakistan,Pakistan,Multan,25-Jan-25,"saud shakeel,muhammad rizwan,noman ali,abrar ahmed","left_hand_bat,right_hand_bat,left_hand_bat,right_hand_bat,",317.0,away,Pakistan,504.0,spin
+Test # 2578,16,432214,jomel warrican,4,27,5,1.68,3,4,v Pakistan,Pakistan,Multan,25-Jan-25,"sajid khan, mohammad rizwan, kashif ali, kamran ghulam, agha salman","right _hand_bat,right _hand_bat,right _hand_bat,right _hand_bat,right hand bat",377.0,away,Pakistan,504.0,spin
+Test # 2589,DNB,432214,jomel warrican,-,-,-,-,-,1,v Australia,West Indies,Bridgetown,25-Jun-25,,,370.0,home,West Indies,514.0,spin
+Test # 2589,8,432214,jomel warrican,2,18,0,2.25,5,3,v Australia,West Indies,Bridgetown,25-Jun-25,,,451.0,home,West Indies,514.0,spin
+Test # 2595,12,432214,jomel warrican,4,33,0,2.75,5,1,v Australia,West Indies,Kingston,12-Jul-25,,.,539.0,home,West Indies,382.0,spin
+Test # 2595,DNB,432214,jomel warrican,-,-,-,-,-,3,v Australia,West Indies,Kingston,12-Jul-25,,not played,386.0,home,West Indies,382.0,spin
+Test # 2600,29,432214,jomel warrican,5,102,1,3.51,4,2,v India,India,Ahmedabad,2-Oct-25,,right _hand _bat,610.0,away,India,308.0,spin
+Test # 2601,34,432214,jomel warrican,6,98,3,2.88,5,1,v India,India,Delhi,10-Oct-25,,"right _hand_bat,left_ hand_ bat,right_ hand _bat",766.0,away,India,640.0,spin
+Test # 2601,15.2,432214,jomel warrican,4,39,1,2.54,2,4,v India,India,Delhi,10-Oct-25,,left_ hand _bat,514.0,away,India,640.0,spin
